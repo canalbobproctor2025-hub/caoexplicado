@@ -1,0 +1,8 @@
+.env
+postagem/fila/
+postagem/envio/
+node_modules/
+out/
+audios/
+*.mp3
+*.wav
