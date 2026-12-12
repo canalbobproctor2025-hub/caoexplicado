@@ -14,10 +14,15 @@ Página no Instagram com 5 Reels por dia, feitos 100% pelo Claude Code em estilo
 - [x] Pasta criada, modelos copiados, `.gitignore` e `.env`
 - [x] Instagram profissional + Página do Facebook (usuário)
 - [x] App da Meta: reaproveitado o "Airfryer Todo Dia Publicador" (id 1667018381777844); id e chave no `.env`
-- [ ] Token (`configurar caoexplicado` + `verificar`)
-- [ ] Repositório privado no GitHub + segredos `IG_USER_ID` e `IG_TOKEN`
+- [x] Token da Página (não expira) no `.env`
+- [x] Repositório privado `canalbobproctor2025-hub/caoexplicado` + segredos `IG_USER_ID` e `IG_TOKEN`
+- [x] Teste `verificar` / `simular` no GitHub Actions (fila vazia = horários rodam sem postar)
+- [x] Identidade: `identidade/foto-perfil.svg/.png` (mascote cachorro com balão "?"), `identidade/bio.txt`
+  (PNG gerado com Edge headless; o ffmpeg daqui não lê SVG)
 - [ ] Pipeline Remotion gravando na fila + capa própria
-- [ ] Teste `verificar` / `simular` no GitHub Actions
+
+Paleta: roxo #8A3FFC→#3A0CA3, amarelo #FFD166/#FFA620, laranja #FF7A1A, rosa #FF4D8D,
+azul #2EE6FF/#1F9BFF, verde #3DDC84, contorno #2B1055.
 
 ## Narração
 Dark Planner ou Darkvi. Cota de 50 áudios/dia compartilhada entre os canais. Nunca gerar áudio de teste.
