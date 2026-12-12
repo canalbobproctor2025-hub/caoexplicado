@@ -19,7 +19,18 @@ Página no Instagram com 5 Reels por dia, feitos 100% pelo Claude Code em estilo
 - [x] Teste `verificar` / `simular` no GitHub Actions (fila vazia = horários rodam sem postar)
 - [x] Identidade: `identidade/foto-perfil.svg/.png` (mascote cachorro com balão "?"), `identidade/bio.txt`
   (PNG gerado com Edge headless; o ffmpeg daqui não lê SVG)
-- [ ] Pipeline Remotion gravando na fila + capa própria
+- [x] 1º Reel `lote01/01-nariz-superpoder` na fila da nuvem (sai no horário das 14h de 12/12/2026)
+
+## Produzir um Reel (modelo "Você sabia?", composição `VoceSabia`)
+1. JSON em `videos/<nome>.json` (`gancho`, `emoji`, 3 `fatos`, `pergunta`, `narracao` = gancho + 1 por fato + final,
+   `musica`, `legenda`). Números da narração por extenso. Conferir fatos de saúde/comportamento.
+2. `python scripts/narrar.py videos/<nome>.json` (1 áudio do Dark Planner, voz Alexa; preenche `audio`/`duracoes`).
+3. `python scripts/render.py videos/<nome>.json` → `out/<nome>.mp4` (-14 LUFS, ≈4,5 Mbps).
+4. Fila: copiar para `postagem/fila/<lote>/NN-<nome>.mp4`, capa com
+   `npx remotion still src/index.ts Capa <mesmo>.png --props=videos/<nome>.json`, legenda em `<mesmo>.txt`.
+5. `python scripts/postar_ig.py nuvem` → commit + push. Testar: `gh workflow run postar.yml -f acao=simular`.
+- Código: `src/VoceSabia.tsx`, `src/Capa.tsx`, `src/tema.ts`. Mascote sem fundo: `public/mascote.svg`.
+- Próximos: mais modelos (Raça em 30 s, Mito ou verdade, Top 5, Linguagem canina) e produção em lote.
 
 Paleta: roxo #8A3FFC→#3A0CA3, amarelo #FFD166/#FFA620, laranja #FF7A1A, rosa #FF4D8D,
 azul #2EE6FF/#1F9BFF, verde #3DDC84, contorno #2B1055.
