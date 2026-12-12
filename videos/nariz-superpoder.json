@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O nariz do seu cachorro é um superpoder!",
+  "emoji": "👃",
+  "fatos": [
+    {
+      "emoji": "🔍",
+      "titulo": "Digital única",
+      "texto": "O desenho do focinho de cada cachorro é único, igual à nossa impressão digital."
+    },
+    {
+      "emoji": "🚀",
+      "titulo": "Olfato turbo",
+      "texto": "O olfato dele é de 10 mil a 100 mil vezes mais sensível que o nosso."
+    },
+    {
+      "emoji": "🧭",
+      "titulo": "Cheiro em estéreo",
+      "texto": "Cada narina cheira separado, e assim ele descobre de que lado vem o cheiro."
+    }
+  ],
+  "pergunta": "Qual desses você já sabia? Comenta aí!",
+  "narracao": [
+    "Você sabia que o nariz do seu cachorro é um verdadeiro superpoder?",
+    "Primeiro: o desenho do focinho de cada cachorro é único, igualzinho à nossa impressão digital.",
+    "Segundo: o olfato dele é de dez mil a cem mil vezes mais sensível que o nosso.",
+    "E terceiro: cada narina cheira separado, e é assim que ele descobre de que lado vem o cheiro.",
+    "Qual desses você já sabia? Comenta aí e segue o Cão Explicado pra entender seu cão todo dia!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "O nariz do seu cachorro é um SUPERPODER! 👃🐶\n\n🔍 O desenho do focinho é único, como a nossa impressão digital\n🚀 O olfato é de 10 mil a 100 mil vezes mais sensível que o nosso\n🧭 Cada narina cheira separado, e assim ele sabe de que lado vem o cheiro\n\nQual desses você já sabia? Comenta aí! 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/nariz-superpoder.mp3",
+  "duracoes": [
+    137,
+    247,
+    197,
+    219,
+    246
+  ]
+}

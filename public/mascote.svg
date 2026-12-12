@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="720" viewBox="190 170 780 720">
+  <defs>
+    <radialGradient id="fundo" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#8A3FFC"/>
+      <stop offset="1" stop-color="#3A0CA3"/>
+    </radialGradient>
+    <radialGradient id="cara" cx="45%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#FFA620"/>
+    </radialGradient>
+    <linearGradient id="orelha" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7A1A"/>
+      <stop offset="1" stop-color="#E8590C"/>
+    </linearGradient>
+    <linearGradient id="balao" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2EE6FF"/>
+      <stop offset="1" stop-color="#1F9BFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- orelhas -->
+  <g stroke="#2B1055" stroke-width="16" stroke-linejoin="round">
+    <path d="M330 380 C230 380 190 520 230 660 C250 730 330 730 350 650 C365 580 380 470 400 420 Z" fill="url(#orelha)"/>
+    <path d="M750 380 C850 380 890 520 850 660 C830 730 750 730 730 650 C715 580 700 470 680 420 Z" fill="url(#orelha)"/>
+  </g>
+
+  <!-- cabeça -->
+  <path d="M540 300 C700 300 790 400 790 560 C790 740 680 860 540 860 C400 860 290 740 290 560 C290 400 380 300 540 300 Z"
+        fill="url(#cara)" stroke="#2B1055" stroke-width="16"/>
+  <!-- mancha no olho -->
+  <path d="M600 410 C680 400 730 460 720 530 C700 560 640 560 610 520 C585 485 580 430 600 410 Z" fill="#FF8A1F" opacity="0.85"/>
+
+  <!-- bochechas -->
+  <ellipse cx="385" cy="640" rx="40" ry="26" fill="#FF4D8D" opacity="0.55"/>
+  <ellipse cx="695" cy="640" rx="40" ry="26" fill="#FF4D8D" opacity="0.55"/>
+
+  <!-- olhos -->
+  <g stroke="#2B1055" stroke-width="12">
+    <ellipse cx="455" cy="500" rx="52" ry="60" fill="#FFFFFF"/>
+    <ellipse cx="640" cy="500" rx="52" ry="60" fill="#FFFFFF"/>
+  </g>
+  <circle cx="468" cy="512" r="30" fill="#2B1055"/>
+  <circle cx="653" cy="512" r="30" fill="#2B1055"/>
+  <circle cx="480" cy="498" r="11" fill="#FFFFFF"/>
+  <circle cx="665" cy="498" r="11" fill="#FFFFFF"/>
+  <!-- sobrancelha curiosa -->
+  <path d="M400 415 Q450 385 500 410" fill="none" stroke="#2B1055" stroke-width="14" stroke-linecap="round"/>
+  <path d="M595 400 Q645 360 700 395" fill="none" stroke="#2B1055" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- focinho -->
+  <ellipse cx="548" cy="680" rx="150" ry="115" fill="#FFF3D6" stroke="#2B1055" stroke-width="14"/>
+  <path d="M500 610 C500 580 600 580 600 610 C600 650 560 668 550 668 C540 668 500 650 500 610 Z" fill="#2B1055"/>
+  <ellipse cx="528" cy="602" rx="18" ry="9" fill="#FFFFFF" opacity="0.7"/>
+  <!-- boca e língua -->
+  <path d="M550 668 L550 700" stroke="#2B1055" stroke-width="12" stroke-linecap="round"/>
+  <path d="M480 705 Q515 745 550 705 Q585 745 620 705" fill="none" stroke="#2B1055" stroke-width="12" stroke-linecap="round"/>
+  <path d="M525 730 C525 800 575 800 575 730 Z" fill="#FF4D8D" stroke="#2B1055" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M550 735 L550 772" stroke="#C2185B" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- balão de pergunta -->
+  <g transform="rotate(12 815 300)">
+    <path d="M700 200 H900 A40 40 0 0 1 940 240 V350 A40 40 0 0 1 900 390 H800 L750 440 L760 390 H740 A40 40 0 0 1 700 350 V240 A40 40 0 0 1 740 200 Z"
+          fill="url(#balao)" stroke="#2B1055" stroke-width="14" stroke-linejoin="round"/>
+    <text x="820" y="365" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="170" fill="#FFFFFF" stroke="#2B1055" stroke-width="8" paint-order="stroke">?</text>
+  </g>
+</svg>

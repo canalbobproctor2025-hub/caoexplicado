@@ -6,3 +6,6 @@ out/
 audios/
 *.mp3
 *.wav
+node_modules/
+out/
+public/audio/
