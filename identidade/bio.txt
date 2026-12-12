@@ -1,0 +1,8 @@
+NOME (campo "Nome", ajuda na busca):
+Cão Explicado | Tudo sobre cães
+
+BIO (até 150 caracteres):
+🐶 Tudo sobre cachorros, explicado
+🧠 Raças, saúde, curiosidades e comportamento
+🎬 5 vídeos novos todo dia
+👇 Segue e entenda seu cão
