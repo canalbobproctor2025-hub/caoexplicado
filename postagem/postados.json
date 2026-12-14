@@ -17,8 +17,12 @@
   "tentativas": 1
  },
  "lote02/02-visao": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18070551164632637",
+  "container_em": 1797272166.0855067,
+  "link": "https://www.instagram.com/reel/Dg8EzteNDeD/",
+  "media_id": "18104080178446967",
+  "publicado_em": "2026-12-14T15:16:13",
+  "status": "publicado",
   "tentativas": 1
  }
 }
