@@ -170,6 +170,8 @@ def preparar(chave, mp4, capa):
 def erro_api(r):
     try:
         e = r.json().get("error", {})
+        if not e.get("message"):
+            return f"HTTP {r.status_code}: {r.text[:300]}"
         return f"HTTP {r.status_code}: {e.get('message')} (code {e.get('code')}, subcode {e.get('error_subcode')})"
     except Exception:
         return f"HTTP {r.status_code}: {r.text[:300]}"
