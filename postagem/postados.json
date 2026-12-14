@@ -15,5 +15,10 @@
   "publicado_em": "2026-12-14T14:08:17",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote02/02-visao": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
