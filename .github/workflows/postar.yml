@@ -3,18 +3,25 @@
 name: Postar Reel
 
 on:
+  # 2 disparos por horário (o GitHub às vezes pula um); fora da hora cheia, que é a mais congestionada.
+  # O robô (comando "agendado") só posta se aquele horário ainda não teve post.
   schedule:
-    - cron: "0 11 * * *"   # 08:00
-    - cron: "30 14 * * *"  # 11:30
-    - cron: "0 17 * * *"   # 14:00
-    - cron: "0 21 * * *"   # 18:00
-    - cron: "0 0 * * *"    # 21:00
+    - cron: "7 11 * * *"    # 08:00 (08h07)
+    - cron: "37 11 * * *"   #       (08h37, 2ª chance)
+    - cron: "37 14 * * *"   # 11:30 (11h37)
+    - cron: "7 15 * * *"    #       (12h07, 2ª chance)
+    - cron: "7 17 * * *"    # 14:00 (14h07)
+    - cron: "37 17 * * *"   #       (14h37, 2ª chance)
+    - cron: "7 21 * * *"    # 18:00 (18h07)
+    - cron: "37 21 * * *"   #       (18h37, 2ª chance)
+    - cron: "7 0 * * *"     # 21:00 (21h07)
+    - cron: "37 0 * * *"    #       (21h37, 2ª chance)
   workflow_dispatch:
     inputs:
       acao:
         description: "O que fazer"
         type: choice
-        options: [postar, verificar, simular, status]
+        options: [postar, agendado, verificar, simular, status]
         default: postar
 
 concurrency:
@@ -37,7 +44,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Postar
-        run: python scripts/postar_ig.py ${{ github.event.inputs.acao || 'postar' }}
+        run: python scripts/postar_ig.py ${{ github.event.inputs.acao || 'agendado' }}
         env:
           IG_NUVEM: "1"
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -48,7 +55,7 @@ jobs:
         run: |
           git config user.name "postagem-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add postagem/ || true
+          git add postagem/postados.json postagem/log.txt
           git commit -m "postagem: registro $(date '+%d/%m %H:%M')" || exit 0
           git pull --rebase
           git push

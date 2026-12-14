@@ -11,6 +11,7 @@ Comandos:
   python scripts/postar_ig.py status                   # fila e publicados
   python scripts/postar_ig.py simular                  # mostra o próximo post (não posta)
   python scripts/postar_ig.py nuvem                    # prepara (capa + ≤25 MB) e sobe a fila no Release do GitHub
+  python scripts/postar_ig.py agendado                 # posta se o horário atual ainda não teve post (cron)
   python scripts/postar_ig.py postar                   # posta o próximo (é o que o GitHub Actions roda)
 
 .env (só no PC, nunca no git): FB_APP_ID, FB_APP_SECRET, IG_TOKEN, IG_USER_ID, IG_MODO=facebook.
@@ -311,6 +312,25 @@ def nuvem():
     print("Pronto. Agora: git add -A && git commit -m 'fila' && git push")
 
 
+HORARIOS = os.environ.get("HORARIOS", "08:00,11:30,14:00,18:00,21:00").split(",")  # Brasília (TZ do workflow)
+
+
+def agendado():
+    """Chamado pelos disparos agendados. O GitHub atrasa ou pula disparos, então o robô recupera:
+    posta se hoje saíram menos posts do que horários já passados, com no mínimo 50 min entre posts."""
+    agora = datetime.now()
+    hoje = agora.strftime("%Y-%m-%d")
+    devidos = sum(1 for h in HORARIOS if agora.strftime("%H:%M") >= h)
+    datas = sorted(v["publicado_em"] for v in ler_json(REGISTRO).values() if v.get("publicado_em"))
+    feitos = sum(1 for d in datas if d.startswith(hoje))
+    if feitos >= devidos:
+        return print(f"Em dia: {feitos} post(s) hoje para {devidos} horário(s) já passados.")
+    if datas and (agora - datetime.fromisoformat(datas[-1])).total_seconds() < 50 * 60:
+        return print("Último post há menos de 50 min: espero o próximo disparo.")
+    print(f"Atrasado: {feitos} post(s) hoje para {devidos} horário(s). Postando.")
+    postar()
+
+
 def postar():
     reg = ler_json(REGISTRO)
     pend = pendentes(reg)
@@ -354,7 +374,7 @@ def postar():
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     acoes = {"configurar": configurar, "verificar": verificar, "status": status,
-             "simular": simular, "nuvem": nuvem, "postar": postar}
+             "simular": simular, "nuvem": nuvem, "postar": postar, "agendado": agendado}
     if cmd not in acoes:
         sys.exit(__doc__)
     try:
