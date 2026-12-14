@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Cachorros com profissão!",
+  "emoji": "🦺",
+  "fatos": [
+    {
+      "emoji": "🦮",
+      "titulo": "Guia",
+      "texto": "Cães guia ajudam pessoas cegas a andar com mais segurança e independência."
+    },
+    {
+      "emoji": "🔍",
+      "titulo": "Resgate",
+      "texto": "Cães de busca encontram pessoas desaparecidas usando o faro."
+    },
+    {
+      "emoji": "❤️",
+      "titulo": "Terapia",
+      "texto": "Cães de terapia levam conforto a hospitais, escolas e casas de repouso."
+    }
+  ],
+  "pergunta": "Qual trabalho o seu cão faria?",
+  "narracao": [
+    "Cachorros com profissão!",
+    "Primeiro: cães guia ajudam pessoas cegas a andar com mais segurança e independência.",
+    "Segundo: cães de busca encontram pessoas desaparecidas usando o faro.",
+    "E terceiro: cães de terapia levam conforto a hospitais, escolas e casas de repouso.",
+    "Qual trabalho o seu cão faria? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Cachorros com profissão! 🦺🐶\n\n🦮 Cães guia ajudam pessoas cegas a andar com mais segurança e independência.\n🔍 Cães de busca encontram pessoas desaparecidas usando o faro.\n❤️ Cães de terapia levam conforto a hospitais, escolas e casas de repouso.\n\nQual trabalho o seu cão faria? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/31-trabalho.mp3",
+  "duracoes": [
+    92,
+    237,
+    202,
+    234,
+    197
+  ]
+}

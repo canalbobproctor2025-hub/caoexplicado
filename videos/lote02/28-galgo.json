@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O cachorro mais veloz do mundo!",
+  "emoji": "💨",
+  "fatos": [
+    {
+      "emoji": "🏎️",
+      "titulo": "Velocidade",
+      "texto": "O galgo inglês pode chegar perto dos setenta quilômetros por hora."
+    },
+    {
+      "emoji": "💓",
+      "titulo": "Feito para correr",
+      "texto": "Peito fundo, coração grande e pernas longas ajudam na arrancada."
+    },
+    {
+      "emoji": "🛋️",
+      "titulo": "Preguiçoso",
+      "texto": "Em casa, ele adora passar horas dormindo no sofá."
+    }
+  ],
+  "pergunta": "Seu cão é corredor ou preguiçoso?",
+  "narracao": [
+    "O cachorro mais veloz do mundo!",
+    "Primeiro: o galgo inglês pode chegar perto dos setenta quilômetros por hora.",
+    "Segundo: peito fundo, coração grande e pernas longas ajudam na arrancada.",
+    "E terceiro: em casa, ele adora passar horas dormindo no sofá.",
+    "Seu cão é corredor ou preguiçoso? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "O cachorro mais veloz do mundo! 💨🐶\n\n🏎️ O galgo inglês pode chegar perto dos setenta quilômetros por hora.\n💓 Peito fundo, coração grande e pernas longas ajudam na arrancada.\n🛋️ Em casa, ele adora passar horas dormindo no sofá.\n\nSeu cão é corredor ou preguiçoso? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/28-galgo.mp3",
+  "duracoes": [
+    108,
+    208,
+    219,
+    190,
+    260
+  ]
+}

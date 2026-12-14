@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O que significa a lambida do seu cão?",
+  "emoji": "👅",
+  "fatos": [
+    {
+      "emoji": "🥰",
+      "titulo": "Carinho",
+      "texto": "Lamber é um jeito de cumprimentar, demonstrar afeto e chamar a sua atenção."
+    },
+    {
+      "emoji": "🍼",
+      "titulo": "Desde filhote",
+      "texto": "Filhotes lambem o focinho da mãe para pedir comida e cuidado."
+    },
+    {
+      "emoji": "😬",
+      "titulo": "Lamber o focinho",
+      "texto": "Se ele lambe o próprio focinho várias vezes, pode estar nervoso ou desconfortável."
+    }
+  ],
+  "pergunta": "Onde o seu cão mais gosta de lamber?",
+  "narracao": [
+    "O que significa a lambida do seu cão?",
+    "Primeiro: lamber é um jeito de cumprimentar, demonstrar afeto e chamar a sua atenção.",
+    "Segundo: filhotes lambem o focinho da mãe para pedir comida e cuidado.",
+    "E terceiro: se ele lambe o próprio focinho várias vezes, pode estar nervoso ou desconfortável.",
+    "Onde o seu cão mais gosta de lamber? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "O que significa a lambida do seu cão? 👅🐶\n\n🥰 Lamber é um jeito de cumprimentar, demonstrar afeto e chamar a sua atenção.\n🍼 Filhotes lambem o focinho da mãe para pedir comida e cuidado.\n😬 Se ele lambe o próprio focinho várias vezes, pode estar nervoso ou desconfortável.\n\nOnde o seu cão mais gosta de lamber? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/05-lambidas.mp3",
+  "duracoes": [
+    104,
+    249,
+    192,
+    259,
+    201
+  ]
+}

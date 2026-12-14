@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Raças com características muito curiosas!",
+  "emoji": "🧬",
+  "fatos": [
+    {
+      "emoji": "🎤",
+      "titulo": "Basenji",
+      "texto": "O basenji quase não late. Ele faz um som parecido com um canto tirolês."
+    },
+    {
+      "emoji": "💙",
+      "titulo": "Língua azul",
+      "texto": "O chow chow e o shar pei são famosos pela língua azulada."
+    },
+    {
+      "emoji": "✋",
+      "titulo": "Seis dedos",
+      "texto": "O lundehund, da Noruega, tem pelo menos seis dedos em cada pata."
+    }
+  ],
+  "pergunta": "Qual dessas raças você conhece?",
+  "narracao": [
+    "Raças com características muito curiosas!",
+    "Primeiro: o basenji quase não late. Ele faz um som parecido com um canto tirolês.",
+    "Segundo: o chow chow e o shar pei são famosos pela língua azulada.",
+    "E terceiro: o lundehund, da Noruega, tem pelo menos seis dedos em cada pata.",
+    "Qual dessas raças você conhece? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Raças com características muito curiosas! 🧬🐶\n\n🎤 O basenji quase não late. Ele faz um som parecido com um canto tirolês.\n💙 O chow chow e o shar pei são famosos pela língua azulada.\n✋ O lundehund, da Noruega, tem pelo menos seis dedos em cada pata.\n\nQual dessas raças você conhece? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/20-racas-curiosas.mp3",
+  "duracoes": [
+    137,
+    225,
+    225,
+    223,
+    252
+  ]
+}

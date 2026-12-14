@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Cachorro também precisa escovar os dentes!",
+  "emoji": "🪥",
+  "fatos": [
+    {
+      "emoji": "😷",
+      "titulo": "Mau hálito",
+      "texto": "Bafo forte não é normal e pode ser sinal de doença na gengiva."
+    },
+    {
+      "emoji": "🚫",
+      "titulo": "Pasta certa",
+      "texto": "Nunca use pasta de gente. Existe pasta feita para cães."
+    },
+    {
+      "emoji": "📅",
+      "titulo": "Rotina",
+      "texto": "O ideal é escovar todo dia, começando aos poucos e com muito carinho."
+    }
+  ],
+  "pergunta": "Você já escovou os dentes do seu cão?",
+  "narracao": [
+    "Cachorro também precisa escovar os dentes!",
+    "Primeiro: bafo forte não é normal e pode ser sinal de doença na gengiva.",
+    "Segundo: nunca use pasta de gente. Existe pasta feita para cães.",
+    "E terceiro: o ideal é escovar todo dia, começando aos poucos e com muito carinho.",
+    "Você já escovou os dentes do seu cão? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Cachorro também precisa escovar os dentes! 🪥🐶\n\n😷 Bafo forte não é normal e pode ser sinal de doença na gengiva.\n🚫 Nunca use pasta de gente. Existe pasta feita para cães.\n📅 O ideal é escovar todo dia, começando aos poucos e com muito carinho.\n\nVocê já escovou os dentes do seu cão? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/44-escovar-dentes.mp3",
+  "duracoes": [
+    113,
+    209,
+    205,
+    226,
+    265
+  ]
+}

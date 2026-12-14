@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Por que o cachorro cava tanto?",
+  "emoji": "🕳️",
+  "fatos": [
+    {
+      "emoji": "🦴",
+      "titulo": "Guardar tesouro",
+      "texto": "Os ancestrais enterravam comida para comer depois, e o instinto ficou."
+    },
+    {
+      "emoji": "❄️",
+      "titulo": "Cama fresquinha",
+      "texto": "Cavar a terra ajuda a achar um lugar mais fresco para deitar."
+    },
+    {
+      "emoji": "🧩",
+      "titulo": "Falta do que fazer",
+      "texto": "Cavar demais pode ser tédio. Passeios e brincadeiras ajudam muito."
+    }
+  ],
+  "pergunta": "Seu cão já enterrou alguma coisa?",
+  "narracao": [
+    "Por que o cachorro cava tanto?",
+    "Primeiro: os ancestrais enterravam comida para comer depois, e o instinto ficou.",
+    "Segundo: cavar a terra ajuda a achar um lugar mais fresco para deitar.",
+    "E terceiro: cavar demais pode ser tédio. Passeios e brincadeiras ajudam muito.",
+    "Seu cão já enterrou alguma coisa? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Por que o cachorro cava tanto? 🕳️🐶\n\n🦴 Os ancestrais enterravam comida para comer depois, e o instinto ficou.\n❄️ Cavar a terra ajuda a achar um lugar mais fresco para deitar.\n🧩 Cavar demais pode ser tédio. Passeios e brincadeiras ajudam muito.\n\nSeu cão já enterrou alguma coisa? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/17-cavar.mp3",
+  "duracoes": [
+    108,
+    209,
+    194,
+    232,
+    179
+  ]
+}

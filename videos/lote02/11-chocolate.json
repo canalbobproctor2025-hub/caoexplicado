@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Chocolate pode envenenar o seu cão!",
+  "emoji": "🍫",
+  "fatos": [
+    {
+      "emoji": "☠️",
+      "titulo": "O vilão",
+      "texto": "O chocolate tem teobromina, uma substância que o cachorro demora muito para eliminar."
+    },
+    {
+      "emoji": "⚠️",
+      "titulo": "Quanto mais escuro",
+      "texto": "Chocolate amargo e cacau puro são ainda mais perigosos."
+    },
+    {
+      "emoji": "📞",
+      "titulo": "Comeu?",
+      "texto": "Se ele comer, ligue para o veterinário na hora, sem esperar os sintomas."
+    }
+  ],
+  "pergunta": "Você já sabia disso? Conta aí!",
+  "narracao": [
+    "Chocolate pode envenenar o seu cão!",
+    "Primeiro: o chocolate tem teobromina, uma substância que o cachorro demora muito para eliminar.",
+    "Segundo: chocolate amargo e cacau puro são ainda mais perigosos.",
+    "E terceiro: se ele comer, ligue para o veterinário na hora, sem esperar os sintomas.",
+    "Você já sabia disso? Conta aí! Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Chocolate pode envenenar o seu cão! 🍫🐶\n\n☠️ O chocolate tem teobromina, uma substância que o cachorro demora muito para eliminar.\n⚠️ Chocolate amargo e cacau puro são ainda mais perigosos.\n📞 Se ele comer, ligue para o veterinário na hora, sem esperar os sintomas.\n\nVocê já sabia disso? Conta aí! 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/11-chocolate.mp3",
+  "duracoes": [
+    111,
+    255,
+    208,
+    238,
+    234
+  ]
+}

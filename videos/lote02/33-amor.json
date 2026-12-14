@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Sinais de que seu cão te ama!",
+  "emoji": "💞",
+  "fatos": [
+    {
+      "emoji": "👁️",
+      "titulo": "Olhar calmo",
+      "texto": "A troca de olhares tranquila aumenta o hormônio do afeto nos dois."
+    },
+    {
+      "emoji": "🧍",
+      "titulo": "Encostar",
+      "texto": "Quando ele se encosta em você, geralmente está buscando segurança e carinho."
+    },
+    {
+      "emoji": "👟",
+      "titulo": "Sua roupa",
+      "texto": "Deitar na sua roupa é um jeito de ficar pertinho do seu cheiro."
+    }
+  ],
+  "pergunta": "Qual desses sinais o seu cão faz?",
+  "narracao": [
+    "Sinais de que seu cão te ama!",
+    "Primeiro: a troca de olhares tranquila aumenta o hormônio do afeto nos dois.",
+    "Segundo: quando ele se encosta em você, geralmente está buscando segurança e carinho.",
+    "E terceiro: deitar na sua roupa é um jeito de ficar pertinho do seu cheiro.",
+    "Qual desses sinais o seu cão faz? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Sinais de que seu cão te ama! 💞🐶\n\n👁️ A troca de olhares tranquila aumenta o hormônio do afeto nos dois.\n🧍 Quando ele se encosta em você, geralmente está buscando segurança e carinho.\n👟 Deitar na sua roupa é um jeito de ficar pertinho do seu cheiro.\n\nQual desses sinais o seu cão faz? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/33-amor.mp3",
+  "duracoes": [
+    108,
+    209,
+    231,
+    202,
+    186
+  ]
+}

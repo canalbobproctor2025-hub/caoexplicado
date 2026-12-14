@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O jeito certo de ensinar o cão!",
+  "emoji": "🎓",
+  "fatos": [
+    {
+      "emoji": "🍖",
+      "titulo": "Recompensa",
+      "texto": "Premie o que ele faz certo, com petisco, carinho ou brincadeira."
+    },
+    {
+      "emoji": "🚫",
+      "titulo": "Sem castigo",
+      "texto": "Gritos e castigos podem gerar medo e piorar o comportamento."
+    },
+    {
+      "emoji": "⏱️",
+      "titulo": "Treino curto",
+      "texto": "Sessões curtinhas e divertidas, repetidas sempre, funcionam muito melhor."
+    }
+  ],
+  "pergunta": "O que você quer ensinar ao seu cão?",
+  "narracao": [
+    "O jeito certo de ensinar o cão!",
+    "Primeiro: premie o que ele faz certo, com petisco, carinho ou brincadeira.",
+    "Segundo: gritos e castigos podem gerar medo e piorar o comportamento.",
+    "E terceiro: sessões curtinhas e divertidas, repetidas sempre, funcionam muito melhor.",
+    "O que você quer ensinar ao seu cão? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "O jeito certo de ensinar o cão! 🎓🐶\n\n🍖 Premie o que ele faz certo, com petisco, carinho ou brincadeira.\n🚫 Gritos e castigos podem gerar medo e piorar o comportamento.\n⏱️ Sessões curtinhas e divertidas, repetidas sempre, funcionam muito melhor.\n\nO que você quer ensinar ao seu cão? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/49-adestramento.mp3",
+  "duracoes": [
+    116,
+    200,
+    211,
+    239,
+    201
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Husky siberiano, o cão da neve!",
+  "emoji": "❄️",
+  "fatos": [
+    {
+      "emoji": "👁️",
+      "titulo": "Olhos diferentes",
+      "texto": "Muitos têm olhos azuis, ou um olho de cada cor."
+    },
+    {
+      "emoji": "🧥",
+      "titulo": "Casaco duplo",
+      "texto": "A pelagem tem duas camadas, que protegem do frio intenso."
+    },
+    {
+      "emoji": "🛷",
+      "titulo": "Maratonista",
+      "texto": "Foi criado para puxar trenós por longas distâncias, então tem muita energia."
+    }
+  ],
+  "pergunta": "Você teria um husky?",
+  "narracao": [
+    "Husky siberiano, o cão da neve!",
+    "Primeiro: muitos têm olhos azuis, ou um olho de cada cor.",
+    "Segundo: a pelagem tem duas camadas, que protegem do frio intenso.",
+    "E terceiro: foi criado para puxar trenós por longas distâncias, então tem muita energia.",
+    "Você teria um husky? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Husky siberiano, o cão da neve! ❄️🐶\n\n👁️ Muitos têm olhos azuis, ou um olho de cada cor.\n🧥 A pelagem tem duas camadas, que protegem do frio intenso.\n🛷 Foi criado para puxar trenós por longas distâncias, então tem muita energia.\n\nVocê teria um husky? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/25-husky.mp3",
+  "duracoes": [
+    112,
+    183,
+    207,
+    253,
+    170
+  ]
+}

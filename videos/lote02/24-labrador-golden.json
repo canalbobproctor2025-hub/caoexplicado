@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Labrador e golden: dupla do amor!",
+  "emoji": "🦮",
+  "fatos": [
+    {
+      "emoji": "🍁",
+      "titulo": "Labrador",
+      "texto": "Apesar do nome, o labrador tem origem na ilha de Terra Nova, no Canadá."
+    },
+    {
+      "emoji": "🦆",
+      "titulo": "Golden",
+      "texto": "O golden retriever foi desenvolvido na Escócia para buscar aves na caça."
+    },
+    {
+      "emoji": "🤝",
+      "titulo": "Ajudantes",
+      "texto": "Os dois estão entre as raças mais usadas como cães guia."
+    }
+  ],
+  "pergunta": "Você é time labrador ou time golden?",
+  "narracao": [
+    "Labrador e golden: dupla do amor!",
+    "Primeiro: apesar do nome, o labrador tem origem na ilha de Terra Nova, no Canadá.",
+    "Segundo: o golden retriever foi desenvolvido na Escócia para buscar aves na caça.",
+    "E terceiro: os dois estão entre as raças mais usadas como cães guia.",
+    "Você é time labrador ou time golden? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Labrador e golden: dupla do amor! 🦮🐶\n\n🍁 Apesar do nome, o labrador tem origem na ilha de Terra Nova, no Canadá.\n🦆 O golden retriever foi desenvolvido na Escócia para buscar aves na caça.\n🤝 Os dois estão entre as raças mais usadas como cães guia.\n\nVocê é time labrador ou time golden? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/24-labrador-golden.mp3",
+  "duracoes": [
+    119,
+    233,
+    212,
+    200,
+    267
+  ]
+}

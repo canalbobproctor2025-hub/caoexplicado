@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Rabo abanando nem sempre é alegria!",
+  "emoji": "🐕",
+  "fatos": [
+    {
+      "emoji": "🚩",
+      "titulo": "Alto e duro",
+      "texto": "Rabo alto, rígido e balançando rápido pode ser sinal de alerta."
+    },
+    {
+      "emoji": "🙈",
+      "titulo": "Entre as pernas",
+      "texto": "Rabo encolhido entre as pernas costuma indicar medo ou insegurança."
+    },
+    {
+      "emoji": "🚁",
+      "titulo": "Helicóptero",
+      "texto": "Rabo solto, rodando junto com o corpo todo, é pura felicidade."
+    }
+  ],
+  "pergunta": "Como o seu cão abana o rabo quando te vê?",
+  "narracao": [
+    "Rabo abanando nem sempre é alegria!",
+    "Primeiro: rabo alto, rígido e balançando rápido pode ser sinal de alerta.",
+    "Segundo: rabo encolhido entre as pernas costuma indicar medo ou insegurança.",
+    "E terceiro: rabo solto, rodando junto com o corpo todo, é pura felicidade.",
+    "Como o seu cão abana o rabo quando te vê? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Rabo abanando nem sempre é alegria! 🐕🐶\n\n🚩 Rabo alto, rígido e balançando rápido pode ser sinal de alerta.\n🙈 Rabo encolhido entre as pernas costuma indicar medo ou insegurança.\n🚁 Rabo solto, rodando junto com o corpo todo, é pura felicidade.\n\nComo o seu cão abana o rabo quando te vê? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/04-rabo.mp3",
+  "duracoes": [
+    121,
+    217,
+    211,
+    250,
+    282
+  ]
+}

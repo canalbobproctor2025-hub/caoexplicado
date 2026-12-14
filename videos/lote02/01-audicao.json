@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Seu cão escuta o que você nem imagina!",
+  "emoji": "👂",
+  "fatos": [
+    {
+      "emoji": "📡",
+      "titulo": "Sons super agudos",
+      "texto": "Ele ouve sons muito agudos, que o ouvido humano não consegue perceber."
+    },
+    {
+      "emoji": "🎯",
+      "titulo": "Orelhas móveis",
+      "texto": "Cada orelha tem vários músculos e se mexe sozinha para achar de onde vem o som."
+    },
+    {
+      "emoji": "🚗",
+      "titulo": "Ele te reconhece",
+      "texto": "Muitos cães reconhecem o barulho do carro do tutor antes de ele chegar."
+    }
+  ],
+  "pergunta": "Seu cão escuta até a geladeira abrindo?",
+  "narracao": [
+    "Seu cão escuta o que você nem imagina!",
+    "Primeiro: ele ouve sons muito agudos, que o ouvido humano não consegue perceber.",
+    "Segundo: cada orelha tem vários músculos e se mexe sozinha para achar de onde vem o som.",
+    "E terceiro: muitos cães reconhecem o barulho do carro do tutor antes de ele chegar.",
+    "Seu cão escuta até a geladeira abrindo? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Seu cão escuta o que você nem imagina! 👂🐶\n\n📡 Ele ouve sons muito agudos, que o ouvido humano não consegue perceber.\n🎯 Cada orelha tem vários músculos e se mexe sozinha para achar de onde vem o som.\n🚗 Muitos cães reconhecem o barulho do carro do tutor antes de ele chegar.\n\nSeu cão escuta até a geladeira abrindo? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/01-audicao.mp3",
+  "duracoes": [
+    127,
+    210,
+    266,
+    231,
+    202
+  ]
+}

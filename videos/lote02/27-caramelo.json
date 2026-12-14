@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O vira-lata caramelo é patrimônio do coração!",
+  "emoji": "🟠",
+  "fatos": [
+    {
+      "emoji": "🌟",
+      "titulo": "Ícone brasileiro",
+      "texto": "O caramelo virou um dos símbolos mais queridos do Brasil."
+    },
+    {
+      "emoji": "🧬",
+      "titulo": "Mistura boa",
+      "texto": "A mistura de genes pode diminuir o risco de algumas doenças hereditárias."
+    },
+    {
+      "emoji": "🏠",
+      "titulo": "Adote",
+      "texto": "Adotar um vira lata muda a vida dele, e a sua também."
+    }
+  ],
+  "pergunta": "Você tem um caramelo? Mostra aí!",
+  "narracao": [
+    "O vira-lata caramelo é patrimônio do coração!",
+    "Primeiro: o caramelo virou um dos símbolos mais queridos do Brasil.",
+    "Segundo: a mistura de genes pode diminuir o risco de algumas doenças hereditárias.",
+    "E terceiro: adotar um vira lata muda a vida dele, e a sua também.",
+    "Você tem um caramelo? Mostra aí! Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "O vira-lata caramelo é patrimônio do coração! 🟠🐶\n\n🌟 O caramelo virou um dos símbolos mais queridos do Brasil.\n🧬 A mistura de genes pode diminuir o risco de algumas doenças hereditárias.\n🏠 Adotar um vira lata muda a vida dele, e a sua também.\n\nVocê tem um caramelo? Mostra aí! 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/27-caramelo.mp3",
+  "duracoes": [
+    135,
+    185,
+    217,
+    206,
+    217
+  ]
+}

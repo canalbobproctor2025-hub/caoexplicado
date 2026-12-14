@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Banho demais faz mal ao cão?",
+  "emoji": "🛁",
+  "fatos": [
+    {
+      "emoji": "🧴",
+      "titulo": "Pele sensível",
+      "texto": "Banhos em excesso podem ressecar a pele e tirar a proteção natural."
+    },
+    {
+      "emoji": "🐶",
+      "titulo": "Produto certo",
+      "texto": "Use xampu próprio para cães, e não o de gente."
+    },
+    {
+      "emoji": "🌬️",
+      "titulo": "Bem seco",
+      "texto": "Seque bem o pelo, porque umidade favorece fungos e mau cheiro."
+    }
+  ],
+  "pergunta": "Seu cão ama ou foge do banho?",
+  "narracao": [
+    "Banho demais faz mal ao cão?",
+    "Primeiro: banhos em excesso podem ressecar a pele e tirar a proteção natural.",
+    "Segundo: use xampu próprio para cães, e não o de gente.",
+    "E terceiro: seque bem o pelo, porque umidade favorece fungos e mau cheiro.",
+    "Seu cão ama ou foge do banho? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Banho demais faz mal ao cão? 🛁🐶\n\n🧴 Banhos em excesso podem ressecar a pele e tirar a proteção natural.\n🐶 Use xampu próprio para cães, e não o de gente.\n🌬️ Seque bem o pelo, porque umidade favorece fungos e mau cheiro.\n\nSeu cão ama ou foge do banho? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/43-banho.mp3",
+  "duracoes": [
+    94,
+    209,
+    166,
+    215,
+    219
+  ]
+}

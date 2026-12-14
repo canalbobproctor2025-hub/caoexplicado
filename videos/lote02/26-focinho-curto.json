@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Cães de focinho curto precisam de cuidado!",
+  "emoji": "🐽",
+  "fatos": [
+    {
+      "emoji": "😮‍💨",
+      "titulo": "Respiração",
+      "texto": "Pug, buldogue e outros de focinho curto respiram com mais dificuldade."
+    },
+    {
+      "emoji": "🔥",
+      "titulo": "Superaquecem",
+      "texto": "Eles se refrescam pior, então evite calor forte e exercício puxado."
+    },
+    {
+      "emoji": "🩺",
+      "titulo": "Ronco alto",
+      "texto": "Falta de ar, cansaço fácil ou engasgo pedem consulta com o veterinário."
+    }
+  ],
+  "pergunta": "Seu cão ronca? Comenta aí!",
+  "narracao": [
+    "Cães de focinho curto precisam de cuidado!",
+    "Primeiro: pug, buldogue e outros de focinho curto respiram com mais dificuldade.",
+    "Segundo: eles se refrescam pior, então evite calor forte e exercício puxado.",
+    "E terceiro: falta de ar, cansaço fácil ou engasgo pedem consulta com o veterinário.",
+    "Seu cão ronca? Comenta aí! Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Cães de focinho curto precisam de cuidado! 🐽🐶\n\n😮‍💨 Pug, buldogue e outros de focinho curto respiram com mais dificuldade.\n🔥 Eles se refrescam pior, então evite calor forte e exercício puxado.\n🩺 Falta de ar, cansaço fácil ou engasgo pedem consulta com o veterinário.\n\nSeu cão ronca? Comenta aí! 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/26-focinho-curto.mp3",
+  "duracoes": [
+    120,
+    232,
+    222,
+    240,
+    193
+  ]
+}

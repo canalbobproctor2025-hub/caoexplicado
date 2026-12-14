@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Deixa o seu cão cheirar no passeio!",
+  "emoji": "👃",
+  "fatos": [
+    {
+      "emoji": "📰",
+      "titulo": "Jornal do bairro",
+      "texto": "Cheirando, ele descobre quem passou por ali e o que aconteceu."
+    },
+    {
+      "emoji": "🧠",
+      "titulo": "Cansa a mente",
+      "texto": "Farejar exercita o cérebro e ajuda o cão a relaxar."
+    },
+    {
+      "emoji": "⏱️",
+      "titulo": "Sem pressa",
+      "texto": "Reserve um tempo do passeio só para ele explorar os cheiros."
+    }
+  ],
+  "pergunta": "Quanto tempo dura o passeio do seu cão?",
+  "narracao": [
+    "Deixa o seu cão cheirar no passeio!",
+    "Primeiro: cheirando, ele descobre quem passou por ali e o que aconteceu.",
+    "Segundo: farejar exercita o cérebro e ajuda o cão a relaxar.",
+    "E terceiro: reserve um tempo do passeio só para ele explorar os cheiros.",
+    "Quanto tempo dura o passeio do seu cão? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Deixa o seu cão cheirar no passeio! 👃🐶\n\n📰 Cheirando, ele descobre quem passou por ali e o que aconteceu.\n🧠 Farejar exercita o cérebro e ajuda o cão a relaxar.\n⏱️ Reserve um tempo do passeio só para ele explorar os cheiros.\n\nQuanto tempo dura o passeio do seu cão? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/48-farejar.mp3",
+  "duracoes": [
+    114,
+    202,
+    174,
+    212,
+    271
+  ]
+}

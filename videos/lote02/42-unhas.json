@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Unha grande incomoda o cachorro!",
+  "emoji": "💅",
+  "fatos": [
+    {
+      "emoji": "🔊",
+      "titulo": "Tec tec",
+      "texto": "Se as unhas fazem barulho no piso, provavelmente passou da hora de cortar."
+    },
+    {
+      "emoji": "🦴",
+      "titulo": "Postura",
+      "texto": "Unhas longas mudam o jeito de pisar e podem causar desconforto."
+    },
+    {
+      "emoji": "🩸",
+      "titulo": "Devagar",
+      "texto": "Corte só a pontinha, porque dentro da unha passam vasos e nervos."
+    }
+  ],
+  "pergunta": "Seu cão deixa cortar as unhas?",
+  "narracao": [
+    "Unha grande incomoda o cachorro!",
+    "Primeiro: se as unhas fazem barulho no piso, provavelmente passou da hora de cortar.",
+    "Segundo: unhas longas mudam o jeito de pisar e podem causar desconforto.",
+    "E terceiro: corte só a pontinha, porque dentro da unha passam vasos e nervos.",
+    "Seu cão deixa cortar as unhas? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Unha grande incomoda o cachorro! 💅🐶\n\n🔊 Se as unhas fazem barulho no piso, provavelmente passou da hora de cortar.\n🦴 Unhas longas mudam o jeito de pisar e podem causar desconforto.\n🩸 Corte só a pontinha, porque dentro da unha passam vasos e nervos.\n\nSeu cão deixa cortar as unhas? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/42-unhas.mp3",
+  "duracoes": [
+    110,
+    203,
+    227,
+    234,
+    189
+  ]
+}

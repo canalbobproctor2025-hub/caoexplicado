@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O bigode do cachorro não é enfeite!",
+  "emoji": "🐶",
+  "fatos": [
+    {
+      "emoji": "📡",
+      "titulo": "Sensores",
+      "texto": "Os bigodes têm muitos nervos na raiz e funcionam como sensores de toque."
+    },
+    {
+      "emoji": "🌬️",
+      "titulo": "No escuro",
+      "texto": "Eles ajudam a perceber objetos e correntes de ar bem perto do rosto."
+    },
+    {
+      "emoji": "✂️",
+      "titulo": "Não precisa cortar",
+      "texto": "Cortar tira parte dessa informação, então o melhor é deixar."
+    }
+  ],
+  "pergunta": "Seu cão tem bigodão ou bigodinho?",
+  "narracao": [
+    "O bigode do cachorro não é enfeite!",
+    "Primeiro: os bigodes têm muitos nervos na raiz e funcionam como sensores de toque.",
+    "Segundo: eles ajudam a perceber objetos e correntes de ar bem perto do rosto.",
+    "E terceiro: cortar tira parte dessa informação, então o melhor é deixar.",
+    "Seu cão tem bigodão ou bigodinho? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "O bigode do cachorro não é enfeite! 🐶🐶\n\n📡 Os bigodes têm muitos nervos na raiz e funcionam como sensores de toque.\n🌬️ Eles ajudam a perceber objetos e correntes de ar bem perto do rosto.\n✂️ Cortar tira parte dessa informação, então o melhor é deixar.\n\nSeu cão tem bigodão ou bigodinho? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/36-bigodes.mp3",
+  "duracoes": [
+    116,
+    243,
+    208,
+    220,
+    253
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O bocejo do seu cão diz muita coisa!",
+  "emoji": "🥱",
+  "fatos": [
+    {
+      "emoji": "😮",
+      "titulo": "Contagioso",
+      "texto": "Estudos mostram que alguns cães bocejam ao ver o tutor bocejando."
+    },
+    {
+      "emoji": "😟",
+      "titulo": "Nem sempre é sono",
+      "texto": "Bocejar em momento de tensão pode ser um sinal de estresse."
+    },
+    {
+      "emoji": "🕊️",
+      "titulo": "Para acalmar",
+      "texto": "Muitos usam o bocejo para acalmar a si mesmos e evitar confusão."
+    }
+  ],
+  "pergunta": "Seu cão boceja quando você boceja?",
+  "narracao": [
+    "O bocejo do seu cão diz muita coisa!",
+    "Primeiro: estudos mostram que alguns cães bocejam ao ver o tutor bocejando.",
+    "Segundo: bocejar em momento de tensão pode ser um sinal de estresse.",
+    "E terceiro: muitos usam o bocejo para acalmar a si mesmos e evitar confusão.",
+    "Seu cão boceja quando você boceja? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "O bocejo do seu cão diz muita coisa! 🥱🐶\n\n😮 Estudos mostram que alguns cães bocejam ao ver o tutor bocejando.\n😟 Bocejar em momento de tensão pode ser um sinal de estresse.\n🕊️ Muitos usam o bocejo para acalmar a si mesmos e evitar confusão.\n\nSeu cão boceja quando você boceja? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/14-bocejo.mp3",
+  "duracoes": [
+    122,
+    208,
+    194,
+    209,
+    198
+  ]
+}

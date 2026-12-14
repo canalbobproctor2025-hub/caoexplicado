@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Os segredos das patinhas do cachorro!",
+  "emoji": "🐾",
+  "fatos": [
+    {
+      "emoji": "🍿",
+      "titulo": "Cheiro de salgadinho",
+      "texto": "Esse cheirinho vem de bactérias comuns que vivem entre os dedos."
+    },
+    {
+      "emoji": "🛡️",
+      "titulo": "Amortecedor",
+      "texto": "As almofadinhas absorvem o impacto e protegem as patas no chão."
+    },
+    {
+      "emoji": "🩺",
+      "titulo": "Lambendo demais",
+      "texto": "Se ele lambe ou morde muito as patas, leve ao veterinário."
+    }
+  ],
+  "pergunta": "A pata do seu cão tem cheiro de salgadinho?",
+  "narracao": [
+    "Os segredos das patinhas do cachorro!",
+    "Primeiro: esse cheirinho vem de bactérias comuns que vivem entre os dedos.",
+    "Segundo: as almofadinhas absorvem o impacto e protegem as patas no chão.",
+    "E terceiro: se ele lambe ou morde muito as patas, leve ao veterinário.",
+    "A pata do seu cão tem cheiro de salgadinho? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Os segredos das patinhas do cachorro! 🐾🐶\n\n🍿 Esse cheirinho vem de bactérias comuns que vivem entre os dedos.\n🛡️ As almofadinhas absorvem o impacto e protegem as patas no chão.\n🩺 Se ele lambe ou morde muito as patas, leve ao veterinário.\n\nA pata do seu cão tem cheiro de salgadinho? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/10-patas.mp3",
+  "duracoes": [
+    120,
+    203,
+    211,
+    209,
+    219
+  ]
+}

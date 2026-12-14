@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Comidas que o cachorro nunca deve comer!",
+  "emoji": "🚫",
+  "fatos": [
+    {
+      "emoji": "🍇",
+      "titulo": "Uva e passa",
+      "texto": "Uva e uva passa podem causar problema grave nos rins."
+    },
+    {
+      "emoji": "🧅",
+      "titulo": "Cebola e alho",
+      "texto": "Cebola e alho podem destruir os glóbulos vermelhos e causar anemia."
+    },
+    {
+      "emoji": "🍬",
+      "titulo": "Xilitol",
+      "texto": "O adoçante xilitol pode derrubar o açúcar do sangue dele muito rápido."
+    }
+  ],
+  "pergunta": "Qual dessas você não sabia?",
+  "narracao": [
+    "Comidas que o cachorro nunca deve comer!",
+    "Primeiro: uva e uva passa podem causar problema grave nos rins.",
+    "Segundo: cebola e alho podem destruir os glóbulos vermelhos e causar anemia.",
+    "E terceiro: o adoçante xilitol pode derrubar o açúcar do sangue dele muito rápido.",
+    "Qual dessas você não sabia? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Comidas que o cachorro nunca deve comer! 🚫🐶\n\n🍇 Uva e uva passa podem causar problema grave nos rins.\n🧅 Cebola e alho podem destruir os glóbulos vermelhos e causar anemia.\n🍬 O adoçante xilitol pode derrubar o açúcar do sangue dele muito rápido.\n\nQual dessas você não sabia? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/12-proibidos.mp3",
+  "duracoes": [
+    117,
+    184,
+    207,
+    223,
+    240
+  ]
+}

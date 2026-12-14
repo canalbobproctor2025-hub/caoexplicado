@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Uma cachorrinha foi para o espaço!",
+  "emoji": "🚀",
+  "fatos": [
+    {
+      "emoji": "🛰️",
+      "titulo": "Laika",
+      "texto": "Em mil novecentos e cinquenta e sete, Laika foi o primeiro animal a orbitar a Terra."
+    },
+    {
+      "emoji": "🐕",
+      "titulo": "Vira lata",
+      "texto": "Ela era uma cadela sem raça definida, encontrada nas ruas de Moscou."
+    },
+    {
+      "emoji": "🕯️",
+      "titulo": "Não voltou",
+      "texto": "A missão não previa retorno, e por isso ela é lembrada até hoje."
+    }
+  ],
+  "pergunta": "Você já tinha ouvido falar da Laika?",
+  "narracao": [
+    "Uma cachorrinha foi para o espaço!",
+    "Primeiro: em mil novecentos e cinquenta e sete, Laika foi o primeiro animal a orbitar a Terra.",
+    "Segundo: ela era uma cadela sem raça definida, encontrada nas ruas de Moscou.",
+    "E terceiro: a missão não previa retorno, e por isso ela é lembrada até hoje.",
+    "Você já tinha ouvido falar da Laika? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Uma cachorrinha foi para o espaço! 🚀🐶\n\n🛰️ Em mil novecentos e cinquenta e sete, Laika foi o primeiro animal a orbitar a Terra.\n🐕 Ela era uma cadela sem raça definida, encontrada nas ruas de Moscou.\n🕯️ A missão não previa retorno, e por isso ela é lembrada até hoje.\n\nVocê já tinha ouvido falar da Laika? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/30-laika.mp3",
+  "duracoes": [
+    111,
+    273,
+    207,
+    234,
+    200
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Filhotes nascem sem ver e sem ouvir!",
+  "emoji": "🍼",
+  "fatos": [
+    {
+      "emoji": "🙈",
+      "titulo": "Olhos fechados",
+      "texto": "Os olhinhos costumam abrir por volta de duas semanas de vida."
+    },
+    {
+      "emoji": "🔇",
+      "titulo": "Ouvidos fechados",
+      "texto": "A audição começa a funcionar pouco depois, entre a segunda e a terceira semana."
+    },
+    {
+      "emoji": "🌎",
+      "titulo": "Hora de socializar",
+      "texto": "Até uns três meses e meio, conhecer pessoas e sons com cuidado faz muita diferença."
+    }
+  ],
+  "pergunta": "Com quantos meses o seu cão chegou?",
+  "narracao": [
+    "Filhotes nascem sem ver e sem ouvir!",
+    "Primeiro: os olhinhos costumam abrir por volta de duas semanas de vida.",
+    "Segundo: a audição começa a funcionar pouco depois, entre a segunda e a terceira semana.",
+    "E terceiro: até uns três meses e meio, conhecer pessoas e sons com cuidado faz muita diferença.",
+    "Com quantos meses o seu cão chegou? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Filhotes nascem sem ver e sem ouvir! 🍼🐶\n\n🙈 Os olhinhos costumam abrir por volta de duas semanas de vida.\n🔇 A audição começa a funcionar pouco depois, entre a segunda e a terceira semana.\n🌎 Até uns três meses e meio, conhecer pessoas e sons com cuidado faz muita diferença.\n\nCom quantos meses o seu cão chegou? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/07-filhotes.mp3",
+  "duracoes": [
+    106,
+    195,
+    235,
+    264,
+    217
+  ]
+}

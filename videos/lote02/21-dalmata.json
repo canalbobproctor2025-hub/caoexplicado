@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Dálmata nasce sem pintas!",
+  "emoji": "⚪",
+  "fatos": [
+    {
+      "emoji": "🤍",
+      "titulo": "Branquinho",
+      "texto": "O filhote de dálmata nasce praticamente todo branco."
+    },
+    {
+      "emoji": "⚫",
+      "titulo": "Pintas chegando",
+      "texto": "As pintas começam a aparecer nas primeiras semanas de vida."
+    },
+    {
+      "emoji": "👂",
+      "titulo": "Audição",
+      "texto": "A raça tem maior risco de surdez, por isso vale testar cedo com o veterinário."
+    }
+  ],
+  "pergunta": "Você conhece algum dálmata?",
+  "narracao": [
+    "Dálmata nasce sem pintas!",
+    "Primeiro: o filhote de dálmata nasce praticamente todo branco.",
+    "Segundo: as pintas começam a aparecer nas primeiras semanas de vida.",
+    "E terceiro: a raça tem maior risco de surdez, por isso vale testar cedo com o veterinário.",
+    "Você conhece algum dálmata? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Dálmata nasce sem pintas! ⚪🐶\n\n🤍 O filhote de dálmata nasce praticamente todo branco.\n⚫ As pintas começam a aparecer nas primeiras semanas de vida.\n👂 A raça tem maior risco de surdez, por isso vale testar cedo com o veterinário.\n\nVocê conhece algum dálmata? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/21-dalmata.mp3",
+  "duracoes": [
+    101,
+    187,
+    183,
+    231,
+    168
+  ]
+}

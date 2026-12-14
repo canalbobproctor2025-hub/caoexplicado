@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O olhar pidão tem explicação!",
+  "emoji": "🥺",
+  "fatos": [
+    {
+      "emoji": "💪",
+      "titulo": "Músculo especial",
+      "texto": "Os cães têm um músculo que levanta a sobrancelha, bem mais forte que o dos lobos."
+    },
+    {
+      "emoji": "👶",
+      "titulo": "Cara de bebê",
+      "texto": "Esse movimento deixa os olhos maiores, parecidos com os de um filhote."
+    },
+    {
+      "emoji": "🧬",
+      "titulo": "Evolução",
+      "texto": "Pesquisadores acreditam que a convivência com humanos favoreceu essa expressão."
+    }
+  ],
+  "pergunta": "Seu cão faz esse olhar para ganhar o quê?",
+  "narracao": [
+    "O olhar pidão tem explicação!",
+    "Primeiro: os cães têm um músculo que levanta a sobrancelha, bem mais forte que o dos lobos.",
+    "Segundo: esse movimento deixa os olhos maiores, parecidos com os de um filhote.",
+    "E terceiro: pesquisadores acreditam que a convivência com humanos favoreceu essa expressão.",
+    "Seu cão faz esse olhar para ganhar o quê? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "O olhar pidão tem explicação! 🥺🐶\n\n💪 Os cães têm um músculo que levanta a sobrancelha, bem mais forte que o dos lobos.\n👶 Esse movimento deixa os olhos maiores, parecidos com os de um filhote.\n🧬 Pesquisadores acreditam que a convivência com humanos favoreceu essa expressão.\n\nSeu cão faz esse olhar para ganhar o quê? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/35-olhar-pidao.mp3",
+  "duracoes": [
+    101,
+    230,
+    206,
+    241,
+    232
+  ]
+}

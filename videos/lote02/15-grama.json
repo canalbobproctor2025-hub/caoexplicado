@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Por que o cachorro come grama?",
+  "emoji": "🌿",
+  "fatos": [
+    {
+      "emoji": "🐕",
+      "titulo": "É comum",
+      "texto": "Muitos cães saudáveis comem grama, e a maioria nem vomita depois."
+    },
+    {
+      "emoji": "😋",
+      "titulo": "Gosto ou tédio",
+      "texto": "Pode ser pelo sabor, pela textura ou simplesmente por não ter o que fazer."
+    },
+    {
+      "emoji": "⚠️",
+      "titulo": "Atenção",
+      "texto": "Cuidado com grama com veneno. E se houver vômito frequente, procure o veterinário."
+    }
+  ],
+  "pergunta": "Seu cão é um comedor de grama?",
+  "narracao": [
+    "Por que o cachorro come grama?",
+    "Primeiro: muitos cães saudáveis comem grama, e a maioria nem vomita depois.",
+    "Segundo: pode ser pelo sabor, pela textura ou simplesmente por não ter o que fazer.",
+    "E terceiro: cuidado com grama com veneno. E se houver vômito frequente, procure o veterinário.",
+    "Seu cão é um comedor de grama? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Por que o cachorro come grama? 🌿🐶\n\n🐕 Muitos cães saudáveis comem grama, e a maioria nem vomita depois.\n😋 Pode ser pelo sabor, pela textura ou simplesmente por não ter o que fazer.\n⚠️ Cuidado com grama com veneno. E se houver vômito frequente, procure o veterinário.\n\nSeu cão é um comedor de grama? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/15-grama.mp3",
+  "duracoes": [
+    91,
+    206,
+    224,
+    269,
+    210
+  ]
+}

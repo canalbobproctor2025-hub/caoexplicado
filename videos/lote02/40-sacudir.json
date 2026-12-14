@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Por que o cachorro se sacode todo?",
+  "emoji": "💦",
+  "fatos": [
+    {
+      "emoji": "🚿",
+      "titulo": "Secar",
+      "texto": "Sacudindo, ele joga fora boa parte da água do pelo em poucos segundos."
+    },
+    {
+      "emoji": "😮‍💨",
+      "titulo": "Aliviar tensão",
+      "texto": "Sacudir o corpo seco pode ser um jeito de relaxar depois de um susto."
+    },
+    {
+      "emoji": "👂",
+      "titulo": "Atenção",
+      "texto": "Se ele só chacoalha a cabeça o tempo todo, pode ser problema no ouvido."
+    }
+  ],
+  "pergunta": "Seu cão te dá banho quando se sacode?",
+  "narracao": [
+    "Por que o cachorro se sacode todo?",
+    "Primeiro: sacudindo, ele joga fora boa parte da água do pelo em poucos segundos.",
+    "Segundo: sacudir o corpo seco pode ser um jeito de relaxar depois de um susto.",
+    "E terceiro: se ele só chacoalha a cabeça o tempo todo, pode ser problema no ouvido.",
+    "Seu cão te dá banho quando se sacode? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Por que o cachorro se sacode todo? 💦🐶\n\n🚿 Sacudindo, ele joga fora boa parte da água do pelo em poucos segundos.\n😮‍💨 Sacudir o corpo seco pode ser um jeito de relaxar depois de um susto.\n👂 Se ele só chacoalha a cabeça o tempo todo, pode ser problema no ouvido.\n\nSeu cão te dá banho quando se sacode? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/40-sacudir.mp3",
+  "duracoes": [
+    115,
+    205,
+    199,
+    224,
+    259
+  ]
+}

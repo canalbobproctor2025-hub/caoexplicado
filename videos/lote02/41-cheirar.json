@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Por que os cães se cheiram por trás?",
+  "emoji": "🍑",
+  "fatos": [
+    {
+      "emoji": "🪪",
+      "titulo": "Apresentação",
+      "texto": "Ali existem glândulas com um cheiro próprio, como se fosse um documento."
+    },
+    {
+      "emoji": "ℹ️",
+      "titulo": "Informações",
+      "texto": "Pelo cheiro, um cão descobre coisas como sexo e estado do outro."
+    },
+    {
+      "emoji": "🤝",
+      "titulo": "Deixe conhecer",
+      "texto": "Se os dois estiverem calmos, esse cumprimento é educação entre cachorros."
+    }
+  ],
+  "pergunta": "Seu cão é muito sociável no passeio?",
+  "narracao": [
+    "Por que os cães se cheiram por trás?",
+    "Primeiro: ali existem glândulas com um cheiro próprio, como se fosse um documento.",
+    "Segundo: pelo cheiro, um cão descobre coisas como sexo e estado do outro.",
+    "E terceiro: se os dois estiverem calmos, esse cumprimento é educação entre cachorros.",
+    "Seu cão é muito sociável no passeio? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Por que os cães se cheiram por trás? 🍑🐶\n\n🪪 Ali existem glândulas com um cheiro próprio, como se fosse um documento.\nℹ️ Pelo cheiro, um cão descobre coisas como sexo e estado do outro.\n🤝 Se os dois estiverem calmos, esse cumprimento é educação entre cachorros.\n\nSeu cão é muito sociável no passeio? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/41-cheirar.mp3",
+  "duracoes": [
+    106,
+    206,
+    208,
+    242,
+    195
+  ]
+}

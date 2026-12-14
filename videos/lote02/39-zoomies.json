@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "A crise da corrida maluca!",
+  "emoji": "🌪️",
+  "fatos": [
+    {
+      "emoji": "⚡",
+      "titulo": "Energia",
+      "texto": "Aquela corrida desembestada é um jeito de soltar energia acumulada."
+    },
+    {
+      "emoji": "🛁",
+      "titulo": "Depois do banho",
+      "texto": "É muito comum depois do banho, de um cochilo ou no fim do dia."
+    },
+    {
+      "emoji": "✅",
+      "titulo": "É normal",
+      "texto": "Só afaste móveis perigosos e evite piso escorregadio para ele não se machucar."
+    }
+  ],
+  "pergunta": "Quando o seu cão tem essa crise?",
+  "narracao": [
+    "A crise da corrida maluca!",
+    "Primeiro: aquela corrida desembestada é um jeito de soltar energia acumulada.",
+    "Segundo: é muito comum depois do banho, de um cochilo ou no fim do dia.",
+    "E terceiro: só afaste móveis perigosos e evite piso escorregadio para ele não se machucar.",
+    "Quando o seu cão tem essa crise? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "A crise da corrida maluca! 🌪️🐶\n\n⚡ Aquela corrida desembestada é um jeito de soltar energia acumulada.\n🛁 É muito comum depois do banho, de um cochilo ou no fim do dia.\n✅ Só afaste móveis perigosos e evite piso escorregadio para ele não se machucar.\n\nQuando o seu cão tem essa crise? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/39-zoomies.mp3",
+  "duracoes": [
+    93,
+    200,
+    207,
+    270,
+    209
+  ]
+}

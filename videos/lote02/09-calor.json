@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Cachorro quase não sua!",
+  "emoji": "🥵",
+  "fatos": [
+    {
+      "emoji": "👅",
+      "titulo": "Ofegar",
+      "texto": "Ele se refresca principalmente ofegando, com a língua para fora."
+    },
+    {
+      "emoji": "🐾",
+      "titulo": "Suor nas patas",
+      "texto": "As glândulas de suor que ajudam um pouco ficam nas almofadinhas das patas."
+    },
+    {
+      "emoji": "☀️",
+      "titulo": "Chão quente",
+      "texto": "Encoste a mão no chão: se você não aguentar, a pata dele também não."
+    }
+  ],
+  "pergunta": "O que o seu cão faz no calorão?",
+  "narracao": [
+    "Cachorro quase não sua!",
+    "Primeiro: ele se refresca principalmente ofegando, com a língua para fora.",
+    "Segundo: as glândulas de suor que ajudam um pouco ficam nas almofadinhas das patas.",
+    "E terceiro: encoste a mão no chão: se você não aguentar, a pata dele também não.",
+    "O que o seu cão faz no calorão? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Cachorro quase não sua! 🥵🐶\n\n👅 Ele se refresca principalmente ofegando, com a língua para fora.\n🐾 As glândulas de suor que ajudam um pouco ficam nas almofadinhas das patas.\n☀️ Encoste a mão no chão: se você não aguentar, a pata dele também não.\n\nO que o seu cão faz no calorão? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/09-calor.mp3",
+  "duracoes": [
+    88,
+    209,
+    230,
+    241,
+    199
+  ]
+}

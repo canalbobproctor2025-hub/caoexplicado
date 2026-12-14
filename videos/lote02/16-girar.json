@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Por que ele gira antes de deitar?",
+  "emoji": "🌀",
+  "fatos": [
+    {
+      "emoji": "🌾",
+      "titulo": "Arrumar a cama",
+      "texto": "É um instinto antigo de amassar o mato para preparar o lugar."
+    },
+    {
+      "emoji": "🔎",
+      "titulo": "Segurança",
+      "texto": "Girando, ele também dá uma olhada em volta antes de relaxar."
+    },
+    {
+      "emoji": "🛏️",
+      "titulo": "Conforto",
+      "texto": "Ele se ajeita na melhor posição. Se girar demais e sentir dor, leve ao veterinário."
+    }
+  ],
+  "pergunta": "Quantas voltas o seu cão dá antes de deitar?",
+  "narracao": [
+    "Por que ele gira antes de deitar?",
+    "Primeiro: é um instinto antigo de amassar o mato para preparar o lugar.",
+    "Segundo: girando, ele também dá uma olhada em volta antes de relaxar.",
+    "E terceiro: ele se ajeita na melhor posição. Se girar demais e sentir dor, leve ao veterinário.",
+    "Quantas voltas o seu cão dá antes de deitar? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Por que ele gira antes de deitar? 🌀🐶\n\n🌾 É um instinto antigo de amassar o mato para preparar o lugar.\n🔎 Girando, ele também dá uma olhada em volta antes de relaxar.\n🛏️ Ele se ajeita na melhor posição. Se girar demais e sentir dor, leve ao veterinário.\n\nQuantas voltas o seu cão dá antes de deitar? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/16-girar.mp3",
+  "duracoes": [
+    95,
+    192,
+    203,
+    291,
+    271
+  ]
+}

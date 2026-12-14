@@ -33,6 +33,11 @@ Página no Instagram com 5 Reels por dia, feitos 100% pelo Claude Code em estilo
 - Código: `src/VoceSabia.tsx`, `src/Capa.tsx`, `src/tema.ts`. Mascote sem fundo: `public/mascote.svg`.
 - Próximos: mais modelos (Raça em 30 s, Mito ou verdade, Top 5, Linguagem canina) e produção em lote.
 
+## Lote com 1 áudio só (padrão para volume)
+Roteiros em `videos/<lote>.txt` (formato no topo de `videos/lote02.txt`; bandeiras não aparecem como emoji). Depois:
+`python scripts/lote.py roteiros|narrar|cortar|render <lote>` → `python scripts/postar_ig.py nuvem` → commit + push.
+`narrar` gasta 1 áudio; `render` é retomável. lote02 = 50 Reels (dez/2026); não repetir esses temas.
+
 Paleta: roxo #8A3FFC→#3A0CA3, amarelo #FFD166/#FFA620, laranja #FF7A1A, rosa #FF4D8D,
 azul #2EE6FF/#1F9BFF, verde #3DDC84, contorno #2B1055.
 

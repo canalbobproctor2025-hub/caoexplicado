@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O que o seu cão faz sozinho em casa?",
+  "emoji": "🏠",
+  "fatos": [
+    {
+      "emoji": "🛋️",
+      "titulo": "Destruição",
+      "texto": "Roer móveis quando está só pode ser tédio ou ansiedade, e não vingança."
+    },
+    {
+      "emoji": "🧸",
+      "titulo": "Distração",
+      "texto": "Deixe brinquedos recheáveis e mordedores antes de sair."
+    },
+    {
+      "emoji": "🚪",
+      "titulo": "Saída calma",
+      "texto": "Evite despedidas demoradas e acostume ele a ficar só aos poucos."
+    }
+  ],
+  "pergunta": "Seu cão já aprontou quando ficou sozinho?",
+  "narracao": [
+    "O que o seu cão faz sozinho em casa?",
+    "Primeiro: roer móveis quando está só pode ser tédio ou ansiedade, e não vingança.",
+    "Segundo: deixe brinquedos recheáveis e mordedores antes de sair.",
+    "E terceiro: evite despedidas demoradas e acostume ele a ficar só aos poucos.",
+    "Seu cão já aprontou quando ficou sozinho? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "O que o seu cão faz sozinho em casa? 🏠🐶\n\n🛋️ Roer móveis quando está só pode ser tédio ou ansiedade, e não vingança.\n🧸 Deixe brinquedos recheáveis e mordedores antes de sair.\n🚪 Evite despedidas demoradas e acostume ele a ficar só aos poucos.\n\nSeu cão já aprontou quando ficou sozinho? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/50-sozinho.mp3",
+  "duracoes": [
+    109,
+    231,
+    195,
+    232,
+    224
+  ]
+}

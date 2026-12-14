@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Nunca deixe o cão sozinho no carro!",
+  "emoji": "🚗",
+  "fatos": [
+    {
+      "emoji": "🌡️",
+      "titulo": "Forno",
+      "texto": "Um carro fechado esquenta muito em poucos minutos, mesmo com uma fresta aberta."
+    },
+    {
+      "emoji": "💺",
+      "titulo": "Preso com segurança",
+      "texto": "Leve ele na caixa de transporte ou com cinto próprio para cães."
+    },
+    {
+      "emoji": "🪟",
+      "titulo": "Cabeça fora",
+      "texto": "Com a cabeça para fora, ele pode se ferir ou receber sujeira nos olhos."
+    }
+  ],
+  "pergunta": "Seu cão gosta de passear de carro?",
+  "narracao": [
+    "Nunca deixe o cão sozinho no carro!",
+    "Primeiro: um carro fechado esquenta muito em poucos minutos, mesmo com uma fresta aberta.",
+    "Segundo: leve ele na caixa de transporte ou com cinto próprio para cães.",
+    "E terceiro: com a cabeça para fora, ele pode se ferir ou receber sujeira nos olhos.",
+    "Seu cão gosta de passear de carro? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Nunca deixe o cão sozinho no carro! 🚗🐶\n\n🌡️ Um carro fechado esquenta muito em poucos minutos, mesmo com uma fresta aberta.\n💺 Leve ele na caixa de transporte ou com cinto próprio para cães.\n🪟 Com a cabeça para fora, ele pode se ferir ou receber sujeira nos olhos.\n\nSeu cão gosta de passear de carro? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/46-carro.mp3",
+  "duracoes": [
+    108,
+    238,
+    213,
+    222,
+    194
+  ]
+}

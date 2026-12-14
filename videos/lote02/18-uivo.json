@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Por que os cachorros uivam?",
+  "emoji": "🐺",
+  "fatos": [
+    {
+      "emoji": "📣",
+      "titulo": "Mensagem longe",
+      "texto": "O uivo é um chamado que viaja longe, herança dos lobos."
+    },
+    {
+      "emoji": "🚨",
+      "titulo": "Sirenes",
+      "texto": "Muitos uivam com sirene, como se estivessem respondendo outro cão."
+    },
+    {
+      "emoji": "💔",
+      "titulo": "Solidão",
+      "texto": "Se ele uiva sempre que fica sozinho, pode estar sofrendo com a sua ausência."
+    }
+  ],
+  "pergunta": "Seu cão uiva para alguma música?",
+  "narracao": [
+    "Por que os cachorros uivam?",
+    "Primeiro: o uivo é um chamado que viaja longe, herança dos lobos.",
+    "Segundo: muitos uivam com sirene, como se estivessem respondendo outro cão.",
+    "E terceiro: se ele uiva sempre que fica sozinho, pode estar sofrendo com a sua ausência.",
+    "Seu cão uiva para alguma música? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Por que os cachorros uivam? 🐺🐶\n\n📣 O uivo é um chamado que viaja longe, herança dos lobos.\n🚨 Muitos uivam com sirene, como se estivessem respondendo outro cão.\n💔 Se ele uiva sempre que fica sozinho, pode estar sofrendo com a sua ausência.\n\nSeu cão uiva para alguma música? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/18-uivo.mp3",
+  "duracoes": [
+    90,
+    201,
+    210,
+    235,
+    207
+  ]
+}

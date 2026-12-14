@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Vacina em dia salva vidas!",
+  "emoji": "💉",
+  "fatos": [
+    {
+      "emoji": "🛡️",
+      "titulo": "Proteção",
+      "texto": "As vacinas múltiplas protegem contra doenças graves, como cinomose e parvovirose."
+    },
+    {
+      "emoji": "🐕",
+      "titulo": "Raiva",
+      "texto": "A antirrábica protege o cão e também a sua família."
+    },
+    {
+      "emoji": "🩺",
+      "titulo": "Calendário",
+      "texto": "Quem define as doses e os reforços é o veterinário. Guarde a carteirinha."
+    }
+  ],
+  "pergunta": "A vacina do seu cão está em dia?",
+  "narracao": [
+    "Vacina em dia salva vidas!",
+    "Primeiro: as vacinas múltiplas protegem contra doenças graves, como cinomose e parvovirose.",
+    "Segundo: a antirrábica protege o cão e também a sua família.",
+    "E terceiro: quem define as doses e os reforços é o veterinário. Guarde a carteirinha.",
+    "A vacina do seu cão está em dia? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Vacina em dia salva vidas! 💉🐶\n\n🛡️ As vacinas múltiplas protegem contra doenças graves, como cinomose e parvovirose.\n🐕 A antirrábica protege o cão e também a sua família.\n🩺 Quem define as doses e os reforços é o veterinário. Guarde a carteirinha.\n\nA vacina do seu cão está em dia? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/45-vacinas.mp3",
+  "duracoes": [
+    89,
+    255,
+    178,
+    250,
+    177
+  ]
+}

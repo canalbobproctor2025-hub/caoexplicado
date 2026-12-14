@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Cachorro sente ciúmes?",
+  "emoji": "😤",
+  "fatos": [
+    {
+      "emoji": "🔬",
+      "titulo": "Ciência",
+      "texto": "Estudos viram comportamentos parecidos com ciúme quando o tutor dá atenção a outro."
+    },
+    {
+      "emoji": "🙋",
+      "titulo": "Se mete no meio",
+      "texto": "Empurrar, latir ou se enfiar entre vocês são reações comuns."
+    },
+    {
+      "emoji": "⚖️",
+      "titulo": "Como lidar",
+      "texto": "Não brigue. Recompense a calma e dê atenção a todos com equilíbrio."
+    }
+  ],
+  "pergunta": "Seu cão é ciumento?",
+  "narracao": [
+    "Cachorro sente ciúmes?",
+    "Primeiro: estudos viram comportamentos parecidos com ciúme quando o tutor dá atenção a outro.",
+    "Segundo: empurrar, latir ou se enfiar entre vocês são reações comuns.",
+    "E terceiro: não brigue. Recompense a calma e dê atenção a todos com equilíbrio.",
+    "Seu cão é ciumento? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Cachorro sente ciúmes? 😤🐶\n\n🔬 Estudos viram comportamentos parecidos com ciúme quando o tutor dá atenção a outro.\n🙋 Empurrar, latir ou se enfiar entre vocês são reações comuns.\n⚖️ Não brigue. Recompense a calma e dê atenção a todos com equilíbrio.\n\nSeu cão é ciumento? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/34-ciumes.mp3",
+  "duracoes": [
+    81,
+    266,
+    229,
+    230,
+    165
+  ]
+}

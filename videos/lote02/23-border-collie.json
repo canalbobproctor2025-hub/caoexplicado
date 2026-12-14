@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O gênio do mundo canino!",
+  "emoji": "🧠",
+  "fatos": [
+    {
+      "emoji": "🏆",
+      "titulo": "Muito esperto",
+      "texto": "O border collie é considerado uma das raças mais inteligentes do mundo."
+    },
+    {
+      "emoji": "🧸",
+      "titulo": "Recorde",
+      "texto": "Uma cadela chamada Chaser aprendeu o nome de mais de mil brinquedos."
+    },
+    {
+      "emoji": "🐑",
+      "titulo": "Olhar de pastor",
+      "texto": "Ele controla as ovelhas até com o olhar, e precisa de muita atividade."
+    }
+  ],
+  "pergunta": "Que truque o seu cão já aprendeu?",
+  "narracao": [
+    "O gênio do mundo canino!",
+    "Primeiro: o border collie é considerado uma das raças mais inteligentes do mundo.",
+    "Segundo: uma cadela chamada Chaser aprendeu o nome de mais de mil brinquedos.",
+    "E terceiro: ele controla as ovelhas até com o olhar, e precisa de muita atividade.",
+    "Que truque o seu cão já aprendeu? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "O gênio do mundo canino! 🧠🐶\n\n🏆 O border collie é considerado uma das raças mais inteligentes do mundo.\n🧸 Uma cadela chamada Chaser aprendeu o nome de mais de mil brinquedos.\n🐑 Ele controla as ovelhas até com o olhar, e precisa de muita atividade.\n\nQue truque o seu cão já aprendeu? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/23-border-collie.mp3",
+  "duracoes": [
+    98,
+    218,
+    213,
+    237,
+    224
+  ]
+}

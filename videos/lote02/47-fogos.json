@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Como ajudar o cão com medo de fogos!",
+  "emoji": "🎆",
+  "fatos": [
+    {
+      "emoji": "🏠",
+      "titulo": "Refúgio",
+      "texto": "Prepare um cantinho fechado, com cama, brinquedo e o seu cheiro."
+    },
+    {
+      "emoji": "🔊",
+      "titulo": "Abafe o som",
+      "texto": "Feche janelas e ligue uma música ou a televisão."
+    },
+    {
+      "emoji": "🤗",
+      "titulo": "Sem bronca",
+      "texto": "Não brigue com o medo. Fique calmo, por perto, e peça ajuda ao veterinário."
+    }
+  ],
+  "pergunta": "Seu cão tem medo de fogos?",
+  "narracao": [
+    "Como ajudar o cão com medo de fogos!",
+    "Primeiro: prepare um cantinho fechado, com cama, brinquedo e o seu cheiro.",
+    "Segundo: feche janelas e ligue uma música ou a televisão.",
+    "E terceiro: não brigue com o medo. Fique calmo, por perto, e peça ajuda ao veterinário.",
+    "Seu cão tem medo de fogos? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Como ajudar o cão com medo de fogos! 🎆🐶\n\n🏠 Prepare um cantinho fechado, com cama, brinquedo e o seu cheiro.\n🔊 Feche janelas e ligue uma música ou a televisão.\n🤗 Não brigue com o medo. Fique calmo, por perto, e peça ajuda ao veterinário.\n\nSeu cão tem medo de fogos? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/47-fogos.mp3",
+  "duracoes": [
+    112,
+    219,
+    160,
+    264,
+    215
+  ]
+}

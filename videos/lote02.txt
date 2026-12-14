@@ -1,0 +1,251 @@
+# slug | emoji | gancho | pergunta   e depois 3 linhas: emoji | titulo | texto (falado e mostrado no card)
+
+= audicao | 👂 | Seu cão escuta o que você nem imagina! | Seu cão escuta até a geladeira abrindo?
+📡 | Sons super agudos | Ele ouve sons muito agudos, que o ouvido humano não consegue perceber.
+🎯 | Orelhas móveis | Cada orelha tem vários músculos e se mexe sozinha para achar de onde vem o som.
+🚗 | Ele te reconhece | Muitos cães reconhecem o barulho do carro do tutor antes de ele chegar.
+
+= visao | 👀 | Cachorro enxerga em preto e branco? | Qual brinquedo o seu cão enxerga melhor?
+🎨 | Tem cor, sim | Não é preto e branco: o cachorro enxerga principalmente tons de azul e amarelo.
+🌙 | Visão noturna | Com pouca luz, ele enxerga bem melhor do que a gente.
+⚡ | Radar de movimento | Ele percebe muito rápido qualquer coisa que se mexe, mesmo de longe.
+
+= sonhos | 😴 | Seu cachorro também sonha! | Seu cão late ou corre dormindo?
+💭 | Sono profundo | Os cães têm a fase do sono em que os sonhos acontecem, parecida com a nossa.
+🏃 | Patinhas correndo | Quando ele mexe as patas ou resmunga dormindo, provavelmente está sonhando.
+🛏️ | Dorminhocos | Um cão adulto costuma dormir de doze a catorze horas por dia.
+
+= rabo | 🐕 | Rabo abanando nem sempre é alegria! | Como o seu cão abana o rabo quando te vê?
+🚩 | Alto e duro | Rabo alto, rígido e balançando rápido pode ser sinal de alerta.
+🙈 | Entre as pernas | Rabo encolhido entre as pernas costuma indicar medo ou insegurança.
+🚁 | Helicóptero | Rabo solto, rodando junto com o corpo todo, é pura felicidade.
+
+= lambidas | 👅 | O que significa a lambida do seu cão? | Onde o seu cão mais gosta de lamber?
+🥰 | Carinho | Lamber é um jeito de cumprimentar, demonstrar afeto e chamar a sua atenção.
+🍼 | Desde filhote | Filhotes lambem o focinho da mãe para pedir comida e cuidado.
+😬 | Lamber o focinho | Se ele lambe o próprio focinho várias vezes, pode estar nervoso ou desconfortável.
+
+= cabeca-inclinada | 🤔 | Por que o cão inclina a cabeça? | Que palavra faz o seu cão virar a cabeça?
+👂 | Ouvir melhor | Inclinar a cabeça pode ajudar a localizar e entender melhor o som.
+👀 | Ver seu rosto | Também pode ajudar a enxergar o seu rosto, sem o focinho atrapalhando.
+🗣️ | Palavra conhecida | Muitos fazem isso quando ouvem algo importante, como passeio ou petisco.
+
+= filhotes | 🍼 | Filhotes nascem sem ver e sem ouvir! | Com quantos meses o seu cão chegou?
+🙈 | Olhos fechados | Os olhinhos costumam abrir por volta de duas semanas de vida.
+🔇 | Ouvidos fechados | A audição começa a funcionar pouco depois, entre a segunda e a terceira semana.
+🌎 | Hora de socializar | Até uns três meses e meio, conhecer pessoas e sons com cuidado faz muita diferença.
+
+= dentes | 🦷 | Quantos dentes tem um cachorro? | Seu cão já destruiu algum chinelo?
+🐶 | Filhote | O filhote tem vinte e oito dentes de leite, bem fininhos.
+🐕 | Adulto | O cão adulto tem quarenta e dois dentes, dez a mais que um adulto humano.
+🧸 | Fase de morder | Na troca dos dentes ele morde tudo. Ofereça brinquedos próprios para mastigar.
+
+= calor | 🥵 | Cachorro quase não sua! | O que o seu cão faz no calorão?
+👅 | Ofegar | Ele se refresca principalmente ofegando, com a língua para fora.
+🐾 | Suor nas patas | As glândulas de suor que ajudam um pouco ficam nas almofadinhas das patas.
+☀️ | Chão quente | Encoste a mão no chão: se você não aguentar, a pata dele também não.
+
+= patas | 🐾 | Os segredos das patinhas do cachorro! | A pata do seu cão tem cheiro de salgadinho?
+🍿 | Cheiro de salgadinho | Esse cheirinho vem de bactérias comuns que vivem entre os dedos.
+🛡️ | Amortecedor | As almofadinhas absorvem o impacto e protegem as patas no chão.
+🩺 | Lambendo demais | Se ele lambe ou morde muito as patas, leve ao veterinário.
+
+= chocolate | 🍫 | Chocolate pode envenenar o seu cão! | Você já sabia disso? Conta aí!
+☠️ | O vilão | O chocolate tem teobromina, uma substância que o cachorro demora muito para eliminar.
+⚠️ | Quanto mais escuro | Chocolate amargo e cacau puro são ainda mais perigosos.
+📞 | Comeu? | Se ele comer, ligue para o veterinário na hora, sem esperar os sintomas.
+
+= proibidos | 🚫 | Comidas que o cachorro nunca deve comer! | Qual dessas você não sabia?
+🍇 | Uva e passa | Uva e uva passa podem causar problema grave nos rins.
+🧅 | Cebola e alho | Cebola e alho podem destruir os glóbulos vermelhos e causar anemia.
+🍬 | Xilitol | O adoçante xilitol pode derrubar o açúcar do sangue dele muito rápido.
+
+= frutas | 🍉 | Frutas e legumes que o cão pode comer! | Qual é o petisco natural preferido do seu cão?
+🥕 | Cenoura | Cenoura em pedaços é um petisco crocante e leve.
+🍎 | Maçã | Maçã pode, desde que sem sementes e sem o miolo.
+🍉 | Melancia | Melancia sem sementes e sem casca refresca. Tudo como petisco, com moderação.
+
+= bocejo | 🥱 | O bocejo do seu cão diz muita coisa! | Seu cão boceja quando você boceja?
+😮 | Contagioso | Estudos mostram que alguns cães bocejam ao ver o tutor bocejando.
+😟 | Nem sempre é sono | Bocejar em momento de tensão pode ser um sinal de estresse.
+🕊️ | Para acalmar | Muitos usam o bocejo para acalmar a si mesmos e evitar confusão.
+
+= grama | 🌿 | Por que o cachorro come grama? | Seu cão é um comedor de grama?
+🐕 | É comum | Muitos cães saudáveis comem grama, e a maioria nem vomita depois.
+😋 | Gosto ou tédio | Pode ser pelo sabor, pela textura ou simplesmente por não ter o que fazer.
+⚠️ | Atenção | Cuidado com grama com veneno. E se houver vômito frequente, procure o veterinário.
+
+= girar | 🌀 | Por que ele gira antes de deitar? | Quantas voltas o seu cão dá antes de deitar?
+🌾 | Arrumar a cama | É um instinto antigo de amassar o mato para preparar o lugar.
+🔎 | Segurança | Girando, ele também dá uma olhada em volta antes de relaxar.
+🛏️ | Conforto | Ele se ajeita na melhor posição. Se girar demais e sentir dor, leve ao veterinário.
+
+= cavar | 🕳️ | Por que o cachorro cava tanto? | Seu cão já enterrou alguma coisa?
+🦴 | Guardar tesouro | Os ancestrais enterravam comida para comer depois, e o instinto ficou.
+❄️ | Cama fresquinha | Cavar a terra ajuda a achar um lugar mais fresco para deitar.
+🧩 | Falta do que fazer | Cavar demais pode ser tédio. Passeios e brincadeiras ajudam muito.
+
+= uivo | 🐺 | Por que os cachorros uivam? | Seu cão uiva para alguma música?
+📣 | Mensagem longe | O uivo é um chamado que viaja longe, herança dos lobos.
+🚨 | Sirenes | Muitos uivam com sirene, como se estivessem respondendo outro cão.
+💔 | Solidão | Se ele uiva sempre que fica sozinho, pode estar sofrendo com a sua ausência.
+
+= latidos | 🗣️ | Cada latido diz uma coisa! | Como é o latido do seu cão quando quer algo?
+🚨 | Alerta | Latidos graves e repetidos costumam avisar que tem algo estranho por perto.
+🎾 | Brincadeira | Latidos mais agudos e soltos costumam ser convite para brincar.
+👀 | Olhe o corpo | Para entender o latido, repare também nas orelhas, no rabo e na postura.
+
+= racas-curiosas | 🧬 | Raças com características muito curiosas! | Qual dessas raças você conhece?
+🎤 | Basenji | O basenji quase não late. Ele faz um som parecido com um canto tirolês.
+💙 | Língua azul | O chow chow e o shar pei são famosos pela língua azulada.
+✋ | Seis dedos | O lundehund, da Noruega, tem pelo menos seis dedos em cada pata.
+
+= dalmata | ⚪ | Dálmata nasce sem pintas! | Você conhece algum dálmata?
+🤍 | Branquinho | O filhote de dálmata nasce praticamente todo branco.
+⚫ | Pintas chegando | As pintas começam a aparecer nas primeiras semanas de vida.
+👂 | Audição | A raça tem maior risco de surdez, por isso vale testar cedo com o veterinário.
+
+= salsicha | 🌭 | O salsicha foi um caçador valente! | Time salsicha, comenta aqui!
+🦡 | Cão texugo | O nome original, dachshund, significa cão de texugo, em alemão.
+🕳️ | Formato útil | As pernas curtas e o corpo comprido serviam para entrar em tocas.
+🛋️ | Cuide da coluna | Evite que ele pule de lugares altos, porque a coluna é sensível.
+
+= border-collie | 🧠 | O gênio do mundo canino! | Que truque o seu cão já aprendeu?
+🏆 | Muito esperto | O border collie é considerado uma das raças mais inteligentes do mundo.
+🧸 | Recorde | Uma cadela chamada Chaser aprendeu o nome de mais de mil brinquedos.
+🐑 | Olhar de pastor | Ele controla as ovelhas até com o olhar, e precisa de muita atividade.
+
+= labrador-golden | 🦮 | Labrador e golden: dupla do amor! | Você é time labrador ou time golden?
+🍁 | Labrador | Apesar do nome, o labrador tem origem na ilha de Terra Nova, no Canadá.
+🦆 | Golden | O golden retriever foi desenvolvido na Escócia para buscar aves na caça.
+🤝 | Ajudantes | Os dois estão entre as raças mais usadas como cães guia.
+
+= husky | ❄️ | Husky siberiano, o cão da neve! | Você teria um husky?
+👁️ | Olhos diferentes | Muitos têm olhos azuis, ou um olho de cada cor.
+🧥 | Casaco duplo | A pelagem tem duas camadas, que protegem do frio intenso.
+🛷 | Maratonista | Foi criado para puxar trenós por longas distâncias, então tem muita energia.
+
+= focinho-curto | 🐽 | Cães de focinho curto precisam de cuidado! | Seu cão ronca? Comenta aí!
+😮‍💨 | Respiração | Pug, buldogue e outros de focinho curto respiram com mais dificuldade.
+🔥 | Superaquecem | Eles se refrescam pior, então evite calor forte e exercício puxado.
+🩺 | Ronco alto | Falta de ar, cansaço fácil ou engasgo pedem consulta com o veterinário.
+
+= caramelo | 🟠 | O vira-lata caramelo é patrimônio do coração! | Você tem um caramelo? Mostra aí!
+🌟 | Ícone brasileiro | O caramelo virou um dos símbolos mais queridos do Brasil.
+🧬 | Mistura boa | A mistura de genes pode diminuir o risco de algumas doenças hereditárias.
+🏠 | Adote | Adotar um vira lata muda a vida dele, e a sua também.
+
+= galgo | 💨 | O cachorro mais veloz do mundo! | Seu cão é corredor ou preguiçoso?
+🏎️ | Velocidade | O galgo inglês pode chegar perto dos setenta quilômetros por hora.
+💓 | Feito para correr | Peito fundo, coração grande e pernas longas ajudam na arrancada.
+🛋️ | Preguiçoso | Em casa, ele adora passar horas dormindo no sofá.
+
+= hachiko | 🚉 | O cachorro que esperou por quase dez anos! | Você conhecia essa história?
+🗾 | Hachiko | No Japão, o akita Hachiko ia todos os dias buscar o tutor na estação.
+💔 | A espera | O tutor morreu no trabalho, mas o cão continuou voltando por quase dez anos.
+🗿 | Homenagem | Hoje ele tem uma estátua famosa na estação de Shibuya, em Tóquio.
+
+= laika | 🚀 | Uma cachorrinha foi para o espaço! | Você já tinha ouvido falar da Laika?
+🛰️ | Laika | Em mil novecentos e cinquenta e sete, Laika foi o primeiro animal a orbitar a Terra.
+🐕 | Vira lata | Ela era uma cadela sem raça definida, encontrada nas ruas de Moscou.
+🕯️ | Não voltou | A missão não previa retorno, e por isso ela é lembrada até hoje.
+
+= trabalho | 🦺 | Cachorros com profissão! | Qual trabalho o seu cão faria?
+🦮 | Guia | Cães guia ajudam pessoas cegas a andar com mais segurança e independência.
+🔍 | Resgate | Cães de busca encontram pessoas desaparecidas usando o faro.
+❤️ | Terapia | Cães de terapia levam conforto a hospitais, escolas e casas de repouso.
+
+= palavras | 💬 | Seu cão entende mais do que parece! | Qual palavra o seu cão conhece bem?
+📚 | Vocabulário | Em média, um cão pode aprender cerca de cento e sessenta palavras e sinais.
+🎵 | Tom de voz | Ele também percebe o tom: a mesma frase pode soar como elogio ou bronca.
+👉 | Aponte | Os cães entendem muito bem quando a gente aponta para alguma coisa.
+
+= amor | 💞 | Sinais de que seu cão te ama! | Qual desses sinais o seu cão faz?
+👁️ | Olhar calmo | A troca de olhares tranquila aumenta o hormônio do afeto nos dois.
+🧍 | Encostar | Quando ele se encosta em você, geralmente está buscando segurança e carinho.
+👟 | Sua roupa | Deitar na sua roupa é um jeito de ficar pertinho do seu cheiro.
+
+= ciumes | 😤 | Cachorro sente ciúmes? | Seu cão é ciumento?
+🔬 | Ciência | Estudos viram comportamentos parecidos com ciúme quando o tutor dá atenção a outro.
+🙋 | Se mete no meio | Empurrar, latir ou se enfiar entre vocês são reações comuns.
+⚖️ | Como lidar | Não brigue. Recompense a calma e dê atenção a todos com equilíbrio.
+
+= olhar-pidao | 🥺 | O olhar pidão tem explicação! | Seu cão faz esse olhar para ganhar o quê?
+💪 | Músculo especial | Os cães têm um músculo que levanta a sobrancelha, bem mais forte que o dos lobos.
+👶 | Cara de bebê | Esse movimento deixa os olhos maiores, parecidos com os de um filhote.
+🧬 | Evolução | Pesquisadores acreditam que a convivência com humanos favoreceu essa expressão.
+
+= bigodes | 🐶 | O bigode do cachorro não é enfeite! | Seu cão tem bigodão ou bigodinho?
+📡 | Sensores | Os bigodes têm muitos nervos na raiz e funcionam como sensores de toque.
+🌬️ | No escuro | Eles ajudam a perceber objetos e correntes de ar bem perto do rosto.
+✂️ | Não precisa cortar | Cortar tira parte dessa informação, então o melhor é deixar.
+
+= idade | 🎂 | Um ano de cachorro não são sete! | Quantos anos tem o seu cão?
+❌ | Mito | A regra de multiplicar por sete é simples demais e não funciona bem.
+🚀 | Primeiro ano | No primeiro ano, o cão amadurece como um humano de uns quinze anos.
+📏 | Tamanho importa | Cães grandes envelhecem mais rápido, e os pequenos costumam viver mais.
+
+= historia | 🏺 | O primeiro melhor amigo da humanidade! | Há quanto tempo o seu cão está com você?
+🥇 | Pioneiro | O cachorro foi o primeiro animal domesticado pelo ser humano.
+⏳ | Muito antigo | Essa amizade começou há pelo menos quinze mil anos.
+🐺 | Parente do lobo | Cães e lobos atuais descendem de um mesmo lobo que viveu muito tempo atrás.
+
+= zoomies | 🌪️ | A crise da corrida maluca! | Quando o seu cão tem essa crise?
+⚡ | Energia | Aquela corrida desembestada é um jeito de soltar energia acumulada.
+🛁 | Depois do banho | É muito comum depois do banho, de um cochilo ou no fim do dia.
+✅ | É normal | Só afaste móveis perigosos e evite piso escorregadio para ele não se machucar.
+
+= sacudir | 💦 | Por que o cachorro se sacode todo? | Seu cão te dá banho quando se sacode?
+🚿 | Secar | Sacudindo, ele joga fora boa parte da água do pelo em poucos segundos.
+😮‍💨 | Aliviar tensão | Sacudir o corpo seco pode ser um jeito de relaxar depois de um susto.
+👂 | Atenção | Se ele só chacoalha a cabeça o tempo todo, pode ser problema no ouvido.
+
+= cheirar | 🍑 | Por que os cães se cheiram por trás? | Seu cão é muito sociável no passeio?
+🪪 | Apresentação | Ali existem glândulas com um cheiro próprio, como se fosse um documento.
+ℹ️ | Informações | Pelo cheiro, um cão descobre coisas como sexo e estado do outro.
+🤝 | Deixe conhecer | Se os dois estiverem calmos, esse cumprimento é educação entre cachorros.
+
+= unhas | 💅 | Unha grande incomoda o cachorro! | Seu cão deixa cortar as unhas?
+🔊 | Tec tec | Se as unhas fazem barulho no piso, provavelmente passou da hora de cortar.
+🦴 | Postura | Unhas longas mudam o jeito de pisar e podem causar desconforto.
+🩸 | Devagar | Corte só a pontinha, porque dentro da unha passam vasos e nervos.
+
+= banho | 🛁 | Banho demais faz mal ao cão? | Seu cão ama ou foge do banho?
+🧴 | Pele sensível | Banhos em excesso podem ressecar a pele e tirar a proteção natural.
+🐶 | Produto certo | Use xampu próprio para cães, e não o de gente.
+🌬️ | Bem seco | Seque bem o pelo, porque umidade favorece fungos e mau cheiro.
+
+= escovar-dentes | 🪥 | Cachorro também precisa escovar os dentes! | Você já escovou os dentes do seu cão?
+😷 | Mau hálito | Bafo forte não é normal e pode ser sinal de doença na gengiva.
+🚫 | Pasta certa | Nunca use pasta de gente. Existe pasta feita para cães.
+📅 | Rotina | O ideal é escovar todo dia, começando aos poucos e com muito carinho.
+
+= vacinas | 💉 | Vacina em dia salva vidas! | A vacina do seu cão está em dia?
+🛡️ | Proteção | As vacinas múltiplas protegem contra doenças graves, como cinomose e parvovirose.
+🐕 | Raiva | A antirrábica protege o cão e também a sua família.
+🩺 | Calendário | Quem define as doses e os reforços é o veterinário. Guarde a carteirinha.
+
+= carro | 🚗 | Nunca deixe o cão sozinho no carro! | Seu cão gosta de passear de carro?
+🌡️ | Forno | Um carro fechado esquenta muito em poucos minutos, mesmo com uma fresta aberta.
+💺 | Preso com segurança | Leve ele na caixa de transporte ou com cinto próprio para cães.
+🪟 | Cabeça fora | Com a cabeça para fora, ele pode se ferir ou receber sujeira nos olhos.
+
+= fogos | 🎆 | Como ajudar o cão com medo de fogos! | Seu cão tem medo de fogos?
+🏠 | Refúgio | Prepare um cantinho fechado, com cama, brinquedo e o seu cheiro.
+🔊 | Abafe o som | Feche janelas e ligue uma música ou a televisão.
+🤗 | Sem bronca | Não brigue com o medo. Fique calmo, por perto, e peça ajuda ao veterinário.
+
+= farejar | 👃 | Deixa o seu cão cheirar no passeio! | Quanto tempo dura o passeio do seu cão?
+📰 | Jornal do bairro | Cheirando, ele descobre quem passou por ali e o que aconteceu.
+🧠 | Cansa a mente | Farejar exercita o cérebro e ajuda o cão a relaxar.
+⏱️ | Sem pressa | Reserve um tempo do passeio só para ele explorar os cheiros.
+
+= adestramento | 🎓 | O jeito certo de ensinar o cão! | O que você quer ensinar ao seu cão?
+🍖 | Recompensa | Premie o que ele faz certo, com petisco, carinho ou brincadeira.
+🚫 | Sem castigo | Gritos e castigos podem gerar medo e piorar o comportamento.
+⏱️ | Treino curto | Sessões curtinhas e divertidas, repetidas sempre, funcionam muito melhor.
+
+= sozinho | 🏠 | O que o seu cão faz sozinho em casa? | Seu cão já aprontou quando ficou sozinho?
+🛋️ | Destruição | Roer móveis quando está só pode ser tédio ou ansiedade, e não vingança.
+🧸 | Distração | Deixe brinquedos recheáveis e mordedores antes de sair.
+🚪 | Saída calma | Evite despedidas demoradas e acostume ele a ficar só aos poucos.

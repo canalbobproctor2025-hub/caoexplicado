@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O salsicha foi um caçador valente!",
+  "emoji": "🌭",
+  "fatos": [
+    {
+      "emoji": "🦡",
+      "titulo": "Cão texugo",
+      "texto": "O nome original, dachshund, significa cão de texugo, em alemão."
+    },
+    {
+      "emoji": "🕳️",
+      "titulo": "Formato útil",
+      "texto": "As pernas curtas e o corpo comprido serviam para entrar em tocas."
+    },
+    {
+      "emoji": "🛋️",
+      "titulo": "Cuide da coluna",
+      "texto": "Evite que ele pule de lugares altos, porque a coluna é sensível."
+    }
+  ],
+  "pergunta": "Time salsicha, comenta aqui!",
+  "narracao": [
+    "O salsicha foi um caçador valente!",
+    "Primeiro: o nome original, dachshund, significa cão de texugo, em alemão.",
+    "Segundo: as pernas curtas e o corpo comprido serviam para entrar em tocas.",
+    "E terceiro: evite que ele pule de lugares altos, porque a coluna é sensível.",
+    "Time salsicha, comenta aqui! Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "O salsicha foi um caçador valente! 🌭🐶\n\n🦡 O nome original, dachshund, significa cão de texugo, em alemão.\n🕳️ As pernas curtas e o corpo comprido serviam para entrar em tocas.\n🛋️ Evite que ele pule de lugares altos, porque a coluna é sensível.\n\nTime salsicha, comenta aqui! 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/22-salsicha.mp3",
+  "duracoes": [
+    113,
+    225,
+    199,
+    233,
+    210
+  ]
+}

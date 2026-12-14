@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Seu cão entende mais do que parece!",
+  "emoji": "💬",
+  "fatos": [
+    {
+      "emoji": "📚",
+      "titulo": "Vocabulário",
+      "texto": "Em média, um cão pode aprender cerca de cento e sessenta palavras e sinais."
+    },
+    {
+      "emoji": "🎵",
+      "titulo": "Tom de voz",
+      "texto": "Ele também percebe o tom: a mesma frase pode soar como elogio ou bronca."
+    },
+    {
+      "emoji": "👉",
+      "titulo": "Aponte",
+      "texto": "Os cães entendem muito bem quando a gente aponta para alguma coisa."
+    }
+  ],
+  "pergunta": "Qual palavra o seu cão conhece bem?",
+  "narracao": [
+    "Seu cão entende mais do que parece!",
+    "Primeiro: em média, um cão pode aprender cerca de cento e sessenta palavras e sinais.",
+    "Segundo: ele também percebe o tom: a mesma frase pode soar como elogio ou bronca.",
+    "E terceiro: os cães entendem muito bem quando a gente aponta para alguma coisa.",
+    "Qual palavra o seu cão conhece bem? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Seu cão entende mais do que parece! 💬🐶\n\n📚 Em média, um cão pode aprender cerca de cento e sessenta palavras e sinais.\n🎵 Ele também percebe o tom: a mesma frase pode soar como elogio ou bronca.\n👉 Os cães entendem muito bem quando a gente aponta para alguma coisa.\n\nQual palavra o seu cão conhece bem? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/32-palavras.mp3",
+  "duracoes": [
+    110,
+    215,
+    238,
+    228,
+    254
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O cachorro que esperou por quase dez anos!",
+  "emoji": "🚉",
+  "fatos": [
+    {
+      "emoji": "🗾",
+      "titulo": "Hachiko",
+      "texto": "No Japão, o akita Hachiko ia todos os dias buscar o tutor na estação."
+    },
+    {
+      "emoji": "💔",
+      "titulo": "A espera",
+      "texto": "O tutor morreu no trabalho, mas o cão continuou voltando por quase dez anos."
+    },
+    {
+      "emoji": "🗿",
+      "titulo": "Homenagem",
+      "texto": "Hoje ele tem uma estátua famosa na estação de Shibuya, em Tóquio."
+    }
+  ],
+  "pergunta": "Você conhecia essa história?",
+  "narracao": [
+    "O cachorro que esperou por quase dez anos!",
+    "Primeiro: no Japão, o akita Hachiko ia todos os dias buscar o tutor na estação.",
+    "Segundo: o tutor morreu no trabalho, mas o cão continuou voltando por quase dez anos.",
+    "E terceiro: hoje ele tem uma estátua famosa na estação de Shibuya, em Tóquio.",
+    "Você conhecia essa história? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "O cachorro que esperou por quase dez anos! 🚉🐶\n\n🗾 No Japão, o akita Hachiko ia todos os dias buscar o tutor na estação.\n💔 O tutor morreu no trabalho, mas o cão continuou voltando por quase dez anos.\n🗿 Hoje ele tem uma estátua famosa na estação de Shibuya, em Tóquio.\n\nVocê conhecia essa história? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/29-hachiko.mp3",
+  "duracoes": [
+    123,
+    219,
+    223,
+    200,
+    179
+  ]
+}

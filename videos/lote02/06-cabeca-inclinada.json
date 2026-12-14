@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Por que o cão inclina a cabeça?",
+  "emoji": "🤔",
+  "fatos": [
+    {
+      "emoji": "👂",
+      "titulo": "Ouvir melhor",
+      "texto": "Inclinar a cabeça pode ajudar a localizar e entender melhor o som."
+    },
+    {
+      "emoji": "👀",
+      "titulo": "Ver seu rosto",
+      "texto": "Também pode ajudar a enxergar o seu rosto, sem o focinho atrapalhando."
+    },
+    {
+      "emoji": "🗣️",
+      "titulo": "Palavra conhecida",
+      "texto": "Muitos fazem isso quando ouvem algo importante, como passeio ou petisco."
+    }
+  ],
+  "pergunta": "Que palavra faz o seu cão virar a cabeça?",
+  "narracao": [
+    "Por que o cão inclina a cabeça?",
+    "Primeiro: inclinar a cabeça pode ajudar a localizar e entender melhor o som.",
+    "Segundo: também pode ajudar a enxergar o seu rosto, sem o focinho atrapalhando.",
+    "E terceiro: muitos fazem isso quando ouvem algo importante, como passeio ou petisco.",
+    "Que palavra faz o seu cão virar a cabeça? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Por que o cão inclina a cabeça? 🤔🐶\n\n👂 Inclinar a cabeça pode ajudar a localizar e entender melhor o som.\n👀 Também pode ajudar a enxergar o seu rosto, sem o focinho atrapalhando.\n🗣️ Muitos fazem isso quando ouvem algo importante, como passeio ou petisco.\n\nQue palavra faz o seu cão virar a cabeça? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/06-cabeca-inclinada.mp3",
+  "duracoes": [
+    99,
+    230,
+    199,
+    236,
+    215
+  ]
+}

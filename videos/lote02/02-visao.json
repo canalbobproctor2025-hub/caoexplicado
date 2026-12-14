@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Cachorro enxerga em preto e branco?",
+  "emoji": "👀",
+  "fatos": [
+    {
+      "emoji": "🎨",
+      "titulo": "Tem cor, sim",
+      "texto": "Não é preto e branco: o cachorro enxerga principalmente tons de azul e amarelo."
+    },
+    {
+      "emoji": "🌙",
+      "titulo": "Visão noturna",
+      "texto": "Com pouca luz, ele enxerga bem melhor do que a gente."
+    },
+    {
+      "emoji": "⚡",
+      "titulo": "Radar de movimento",
+      "texto": "Ele percebe muito rápido qualquer coisa que se mexe, mesmo de longe."
+    }
+  ],
+  "pergunta": "Qual brinquedo o seu cão enxerga melhor?",
+  "narracao": [
+    "Cachorro enxerga em preto e branco?",
+    "Primeiro: não é preto e branco: o cachorro enxerga principalmente tons de azul e amarelo.",
+    "Segundo: com pouca luz, ele enxerga bem melhor do que a gente.",
+    "E terceiro: ele percebe muito rápido qualquer coisa que se mexe, mesmo de longe.",
+    "Qual brinquedo o seu cão enxerga melhor? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Cachorro enxerga em preto e branco? 👀🐶\n\n🎨 Não é preto e branco: o cachorro enxerga principalmente tons de azul e amarelo.\n🌙 Com pouca luz, ele enxerga bem melhor do que a gente.\n⚡ Ele percebe muito rápido qualquer coisa que se mexe, mesmo de longe.\n\nQual brinquedo o seu cão enxerga melhor? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/02-visao.mp3",
+  "duracoes": [
+    100,
+    234,
+    191,
+    224,
+    211
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Um ano de cachorro não são sete!",
+  "emoji": "🎂",
+  "fatos": [
+    {
+      "emoji": "❌",
+      "titulo": "Mito",
+      "texto": "A regra de multiplicar por sete é simples demais e não funciona bem."
+    },
+    {
+      "emoji": "🚀",
+      "titulo": "Primeiro ano",
+      "texto": "No primeiro ano, o cão amadurece como um humano de uns quinze anos."
+    },
+    {
+      "emoji": "📏",
+      "titulo": "Tamanho importa",
+      "texto": "Cães grandes envelhecem mais rápido, e os pequenos costumam viver mais."
+    }
+  ],
+  "pergunta": "Quantos anos tem o seu cão?",
+  "narracao": [
+    "Um ano de cachorro não são sete!",
+    "Primeiro: a regra de multiplicar por sete é simples demais e não funciona bem.",
+    "Segundo: no primeiro ano, o cão amadurece como um humano de uns quinze anos.",
+    "E terceiro: cães grandes envelhecem mais rápido, e os pequenos costumam viver mais.",
+    "Quantos anos tem o seu cão? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Um ano de cachorro não são sete! 🎂🐶\n\n❌ A regra de multiplicar por sete é simples demais e não funciona bem.\n🚀 No primeiro ano, o cão amadurece como um humano de uns quinze anos.\n📏 Cães grandes envelhecem mais rápido, e os pequenos costumam viver mais.\n\nQuantos anos tem o seu cão? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/37-idade.mp3",
+  "duracoes": [
+    107,
+    210,
+    217,
+    235,
+    187
+  ]
+}

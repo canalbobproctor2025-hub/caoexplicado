@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "O primeiro melhor amigo da humanidade!",
+  "emoji": "🏺",
+  "fatos": [
+    {
+      "emoji": "🥇",
+      "titulo": "Pioneiro",
+      "texto": "O cachorro foi o primeiro animal domesticado pelo ser humano."
+    },
+    {
+      "emoji": "⏳",
+      "titulo": "Muito antigo",
+      "texto": "Essa amizade começou há pelo menos quinze mil anos."
+    },
+    {
+      "emoji": "🐺",
+      "titulo": "Parente do lobo",
+      "texto": "Cães e lobos atuais descendem de um mesmo lobo que viveu muito tempo atrás."
+    }
+  ],
+  "pergunta": "Há quanto tempo o seu cão está com você?",
+  "narracao": [
+    "O primeiro melhor amigo da humanidade!",
+    "Primeiro: o cachorro foi o primeiro animal domesticado pelo ser humano.",
+    "Segundo: essa amizade começou há pelo menos quinze mil anos.",
+    "E terceiro: cães e lobos atuais descendem de um mesmo lobo que viveu muito tempo atrás.",
+    "Há quanto tempo o seu cão está com você? Conta pra gente e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "O primeiro melhor amigo da humanidade! 🏺🐶\n\n🥇 O cachorro foi o primeiro animal domesticado pelo ser humano.\n⏳ Essa amizade começou há pelo menos quinze mil anos.\n🐺 Cães e lobos atuais descendem de um mesmo lobo que viveu muito tempo atrás.\n\nHá quanto tempo o seu cão está com você? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/38-historia.mp3",
+  "duracoes": [
+    122,
+    203,
+    179,
+    244,
+    207
+  ]
+}

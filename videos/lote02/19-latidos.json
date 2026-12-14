@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Cada latido diz uma coisa!",
+  "emoji": "🗣️",
+  "fatos": [
+    {
+      "emoji": "🚨",
+      "titulo": "Alerta",
+      "texto": "Latidos graves e repetidos costumam avisar que tem algo estranho por perto."
+    },
+    {
+      "emoji": "🎾",
+      "titulo": "Brincadeira",
+      "texto": "Latidos mais agudos e soltos costumam ser convite para brincar."
+    },
+    {
+      "emoji": "👀",
+      "titulo": "Olhe o corpo",
+      "texto": "Para entender o latido, repare também nas orelhas, no rabo e na postura."
+    }
+  ],
+  "pergunta": "Como é o latido do seu cão quando quer algo?",
+  "narracao": [
+    "Cada latido diz uma coisa!",
+    "Primeiro: latidos graves e repetidos costumam avisar que tem algo estranho por perto.",
+    "Segundo: latidos mais agudos e soltos costumam ser convite para brincar.",
+    "E terceiro: para entender o latido, repare também nas orelhas, no rabo e na postura.",
+    "Como é o latido do seu cão quando quer algo? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Cada latido diz uma coisa! 🗣️🐶\n\n🚨 Latidos graves e repetidos costumam avisar que tem algo estranho por perto.\n🎾 Latidos mais agudos e soltos costumam ser convite para brincar.\n👀 Para entender o latido, repare também nas orelhas, no rabo e na postura.\n\nComo é o latido do seu cão quando quer algo? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/19-latidos.mp3",
+  "duracoes": [
+    90,
+    232,
+    202,
+    245,
+    234
+  ]
+}

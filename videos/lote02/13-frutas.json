@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Frutas e legumes que o cão pode comer!",
+  "emoji": "🍉",
+  "fatos": [
+    {
+      "emoji": "🥕",
+      "titulo": "Cenoura",
+      "texto": "Cenoura em pedaços é um petisco crocante e leve."
+    },
+    {
+      "emoji": "🍎",
+      "titulo": "Maçã",
+      "texto": "Maçã pode, desde que sem sementes e sem o miolo."
+    },
+    {
+      "emoji": "🍉",
+      "titulo": "Melancia",
+      "texto": "Melancia sem sementes e sem casca refresca. Tudo como petisco, com moderação."
+    }
+  ],
+  "pergunta": "Qual é o petisco natural preferido do seu cão?",
+  "narracao": [
+    "Frutas e legumes que o cão pode comer!",
+    "Primeiro: cenoura em pedaços é um petisco crocante e leve.",
+    "Segundo: maçã pode, desde que sem sementes e sem o miolo.",
+    "E terceiro: melancia sem sementes e sem casca refresca. Tudo como petisco, com moderação.",
+    "Qual é o petisco natural preferido do seu cão? Comenta aí e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Frutas e legumes que o cão pode comer! 🍉🐶\n\n🥕 Cenoura em pedaços é um petisco crocante e leve.\n🍎 Maçã pode, desde que sem sementes e sem o miolo.\n🍉 Melancia sem sementes e sem casca refresca. Tudo como petisco, com moderação.\n\nQual é o petisco natural preferido do seu cão? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/13-frutas.mp3",
+  "duracoes": [
+    102,
+    182,
+    198,
+    285,
+    222
+  ]
+}

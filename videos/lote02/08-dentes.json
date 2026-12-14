@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Quantos dentes tem um cachorro?",
+  "emoji": "🦷",
+  "fatos": [
+    {
+      "emoji": "🐶",
+      "titulo": "Filhote",
+      "texto": "O filhote tem vinte e oito dentes de leite, bem fininhos."
+    },
+    {
+      "emoji": "🐕",
+      "titulo": "Adulto",
+      "texto": "O cão adulto tem quarenta e dois dentes, dez a mais que um adulto humano."
+    },
+    {
+      "emoji": "🧸",
+      "titulo": "Fase de morder",
+      "texto": "Na troca dos dentes ele morde tudo. Ofereça brinquedos próprios para mastigar."
+    }
+  ],
+  "pergunta": "Seu cão já destruiu algum chinelo?",
+  "narracao": [
+    "Quantos dentes tem um cachorro?",
+    "Primeiro: o filhote tem vinte e oito dentes de leite, bem fininhos.",
+    "Segundo: o cão adulto tem quarenta e dois dentes, dez a mais que um adulto humano.",
+    "E terceiro: na troca dos dentes ele morde tudo. Ofereça brinquedos próprios para mastigar.",
+    "Seu cão já destruiu algum chinelo? Deixa seu comentário e segue o Cão Explicado pra entender seu cão!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Quantos dentes tem um cachorro? 🦷🐶\n\n🐶 O filhote tem vinte e oito dentes de leite, bem fininhos.\n🐕 O cão adulto tem quarenta e dois dentes, dez a mais que um adulto humano.\n🧸 Na troca dos dentes ele morde tudo. Ofereça brinquedos próprios para mastigar.\n\nSeu cão já destruiu algum chinelo? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/08-dentes.mp3",
+  "duracoes": [
+    89,
+    193,
+    229,
+    264,
+    255
+  ]
+}

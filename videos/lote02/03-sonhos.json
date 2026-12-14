@@ -1,0 +1,40 @@
+{
+  "modelo": "vocesabia",
+  "gancho": "Seu cachorro também sonha!",
+  "emoji": "😴",
+  "fatos": [
+    {
+      "emoji": "💭",
+      "titulo": "Sono profundo",
+      "texto": "Os cães têm a fase do sono em que os sonhos acontecem, parecida com a nossa."
+    },
+    {
+      "emoji": "🏃",
+      "titulo": "Patinhas correndo",
+      "texto": "Quando ele mexe as patas ou resmunga dormindo, provavelmente está sonhando."
+    },
+    {
+      "emoji": "🛏️",
+      "titulo": "Dorminhocos",
+      "texto": "Um cão adulto costuma dormir de doze a catorze horas por dia."
+    }
+  ],
+  "pergunta": "Seu cão late ou corre dormindo?",
+  "narracao": [
+    "Seu cachorro também sonha!",
+    "Primeiro: os cães têm a fase do sono em que os sonhos acontecem, parecida com a nossa.",
+    "Segundo: quando ele mexe as patas ou resmunga dormindo, provavelmente está sonhando.",
+    "E terceiro: um cão adulto costuma dormir de doze a catorze horas por dia.",
+    "Seu cão late ou corre dormindo? Responde nos comentários e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Seu cachorro também sonha! 😴🐶\n\n💭 Os cães têm a fase do sono em que os sonhos acontecem, parecida com a nossa.\n🏃 Quando ele mexe as patas ou resmunga dormindo, provavelmente está sonhando.\n🛏️ Um cão adulto costuma dormir de doze a catorze horas por dia.\n\nSeu cão late ou corre dormindo? 👇\n\nSegue o @caoexplicado pra entender seu cão todo dia 🐾\n\n#cachorro #cachorros #cães #dog #doglover #curiosidades #vocesabia #petlovers #caoexplicado #mundopet",
+  "audio": "audio/lote02/03-sonhos.mp3",
+  "duracoes": [
+    89,
+    233,
+    240,
+    210,
+    217
+  ]
+}
