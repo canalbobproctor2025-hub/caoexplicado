@@ -8,8 +8,12 @@
   "status": "publicado"
  },
  "lote02/01-audicao": {
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "status": "falhou",
+  "container": "18070535000632637",
+  "container_em": 1797268087.3004925,
+  "link": "https://www.instagram.com/reel/Dg79ByCzb6Q/",
+  "media_id": "18117653957199058",
+  "publicado_em": "2026-12-14T14:08:17",
+  "status": "publicado",
   "tentativas": 1
  }
 }
