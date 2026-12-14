@@ -18,3 +18,5 @@
 [2026-12-14 13:39:16] Fila vazia: nada para postar.
 [2026-12-14 13:54:17] Fila vazia: nada para postar.
 [2026-12-14 14:00:05] Fila vazia: nada para postar.
+[2026-12-14 14:06:30] lote02/01-audicao: enviando vídeo...
+[2026-12-14 14:07:04] lote02/01-audicao: FALHOU (upload do vídeo falhou: HTTP 400: None (code None, subcode None)). Fica no topo da fila para o próximo horário.

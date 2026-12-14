@@ -6,5 +6,10 @@
   "media_id": "18124350091985003",
   "publicado_em": "2026-12-13T03:49:03",
   "status": "publicado"
+ },
+ "lote02/01-audicao": {
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
