@@ -104,5 +104,10 @@
   "media_id": "18379587118210953",
   "publicado_em": "2026-12-16T11:30:42",
   "status": "publicado"
+ },
+ "lote02/13-frutas": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
