@@ -1,0 +1,379 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele late pra campainha?",
+  "emoji": "🔔",
+  "cenas": [
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "bravo",
+      "fx": "latido"
+    },
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "📦"
+    },
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "curioso",
+      "fx": "latido",
+      "balao": "🗣️",
+      "sinal": "no"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "🔔",
+      "placa": "Treine o som",
+      "numero": "1"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🍪",
+      "sinal": "ok",
+      "placa": "Som igual a petisco",
+      "numero": "2"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "itens": [
+        "🛏️"
+      ],
+      "placa": "Vai pra caminha",
+      "numero": "3"
+    },
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Dim dom! E o seu cachorro vira o segurança da rua inteira.",
+    "Na cabeça dele, funciona: ele late, e o entregador sempre vai embora.",
+    "Se você grita, ele acha que você está latindo junto.",
+    "Primeiro: grave o som da campainha, e toque bem baixinho.",
+    "Segundo: tocou, ganhou petisco. Repita aumentando o volume aos poucos.",
+    "Terceiro: ensine que campainha quer dizer ir pra caminha.",
+    "Manda pro vizinho do cachorro barulhento, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Ele late pra campainha? 🔔\n\nDim dom! E o seu cachorro vira o segurança da rua inteira.\n\n🐾 Na cabeça dele, funciona: ele late, e o entregador sempre vai embora.\n🐾 Se você grita, ele acha que você está latindo junto.\n🐾 Primeiro: grave o som da campainha, e toque bem baixinho.\n🐾 Segundo: tocou, ganhou petisco. Repita aumentando o volume aos poucos.\n🐾 Terceiro: ensine que campainha quer dizer ir pra caminha.\n\nO seu late mais pra quem? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/29-campainha.mp3",
+  "duracoes": [
+    126,
+    208,
+    142,
+    153,
+    201,
+    140,
+    167
+  ],
+  "palavras": [
+    [
+      2,
+      "Dim"
+    ],
+    [
+      11,
+      "dom!"
+    ],
+    [
+      27,
+      "E"
+    ],
+    [
+      28,
+      "o"
+    ],
+    [
+      30,
+      "seu"
+    ],
+    [
+      36,
+      "cachorro"
+    ],
+    [
+      50,
+      "vira"
+    ],
+    [
+      57,
+      "o"
+    ],
+    [
+      59,
+      "segurança"
+    ],
+    [
+      75,
+      "da"
+    ],
+    [
+      81,
+      "rua"
+    ],
+    [
+      91,
+      "inteira."
+    ],
+    [
+      128,
+      "Na"
+    ],
+    [
+      134,
+      "cabeça"
+    ],
+    [
+      152,
+      "dele,"
+    ],
+    [
+      165,
+      "funciona:"
+    ],
+    [
+      201,
+      "ele"
+    ],
+    [
+      214,
+      "late,"
+    ],
+    [
+      239,
+      "e"
+    ],
+    [
+      242,
+      "o"
+    ],
+    [
+      245,
+      "entregador"
+    ],
+    [
+      276,
+      "sempre"
+    ],
+    [
+      295,
+      "vai"
+    ],
+    [
+      305,
+      "embora."
+    ],
+    [
+      336,
+      "Se"
+    ],
+    [
+      343,
+      "você"
+    ],
+    [
+      356,
+      "grita,"
+    ],
+    [
+      379,
+      "ele"
+    ],
+    [
+      388,
+      "acha"
+    ],
+    [
+      399,
+      "que"
+    ],
+    [
+      407,
+      "você"
+    ],
+    [
+      419,
+      "está"
+    ],
+    [
+      430,
+      "latindo"
+    ],
+    [
+      450,
+      "junto."
+    ],
+    [
+      477,
+      "Primeiro:"
+    ],
+    [
+      507,
+      "grave"
+    ],
+    [
+      519,
+      "o"
+    ],
+    [
+      522,
+      "som"
+    ],
+    [
+      529,
+      "da"
+    ],
+    [
+      534,
+      "campainha,"
+    ],
+    [
+      561,
+      "e"
+    ],
+    [
+      564,
+      "toque"
+    ],
+    [
+      580,
+      "bem"
+    ],
+    [
+      590,
+      "baixinho."
+    ],
+    [
+      629,
+      "Segundo:"
+    ],
+    [
+      660,
+      "tocou,"
+    ],
+    [
+      690,
+      "ganhou"
+    ],
+    [
+      709,
+      "petisco."
+    ],
+    [
+      742,
+      "Repita"
+    ],
+    [
+      756,
+      "aumentando"
+    ],
+    [
+      780,
+      "o"
+    ],
+    [
+      782,
+      "volume"
+    ],
+    [
+      796,
+      "aos"
+    ],
+    [
+      803,
+      "poucos."
+    ],
+    [
+      830,
+      "Terceiro:"
+    ],
+    [
+      858,
+      "ensine"
+    ],
+    [
+      874,
+      "que"
+    ],
+    [
+      882,
+      "campainha"
+    ],
+    [
+      905,
+      "quer"
+    ],
+    [
+      915,
+      "dizer"
+    ],
+    [
+      928,
+      "ir"
+    ],
+    [
+      934,
+      "pra"
+    ],
+    [
+      941,
+      "caminha."
+    ],
+    [
+      973,
+      "Manda"
+    ],
+    [
+      981,
+      "pro"
+    ],
+    [
+      987,
+      "vizinho"
+    ],
+    [
+      999,
+      "do"
+    ],
+    [
+      1003,
+      "cachorro"
+    ],
+    [
+      1017,
+      "barulhento,"
+    ],
+    [
+      1040,
+      "e"
+    ],
+    [
+      1043,
+      "segue"
+    ],
+    [
+      1060,
+      "o"
+    ],
+    [
+      1064,
+      "Cão"
+    ],
+    [
+      1074,
+      "Explicado!"
+    ]
+  ]
+}

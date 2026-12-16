@@ -1,0 +1,449 @@
+{
+  "modelo": "historia",
+  "titulo": "O cão que salvou 40 pessoas",
+  "emoji": "🏔️",
+  "cenas": [
+    {
+      "cenario": "neve",
+      "pose": "sentado",
+      "humor": "normal",
+      "raca": "saobernardo"
+    },
+    {
+      "cenario": "neve",
+      "pose": "andando",
+      "humor": "normal",
+      "raca": "saobernardo"
+    },
+    {
+      "cenario": "neve",
+      "pose": "empe",
+      "humor": "curioso",
+      "raca": "saobernardo",
+      "balao": "👃"
+    },
+    {
+      "cenario": "neve",
+      "pose": "deitado",
+      "humor": "feliz",
+      "raca": "saobernardo",
+      "balao": "👦"
+    },
+    {
+      "cenario": "neve",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "saobernardo",
+      "balao": "🛢️",
+      "sinal": "no"
+    },
+    {
+      "cenario": "neve",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "saobernardo",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "neve",
+      "pose": "sentado",
+      "humor": "amor",
+      "raca": "saobernardo"
+    }
+  ],
+  "narracao": [
+    "Dizem que esse cachorro salvou mais de quarenta vidas. O nome dele era Barry.",
+    "Há mais de duzentos anos, ele vivia com monges, numa passagem gelada dos Alpes.",
+    "Quando alguém se perdia na neve, ele farejava, cavava, e buscava ajuda.",
+    "Conta a lenda que ele aqueceu um menino congelado, e levou o garoto nas costas.",
+    "E aquele barrilzinho no pescoço? Provavelmente nunca existiu. Veio de uma pintura.",
+    "Até hoje, sempre existe um são bernardo chamado Barry naquele lugar, em homenagem a ele.",
+    "Esse merece um coração nos comentários. E segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "O cão que salvou 40 pessoas 🏔️\n\nDizem que esse cachorro salvou mais de quarenta vidas. O nome dele era Barry.\n\n🐾 Há mais de duzentos anos, ele vivia com monges, numa passagem gelada dos Alpes.\n🐾 Quando alguém se perdia na neve, ele farejava, cavava, e buscava ajuda.\n🐾 Conta a lenda que ele aqueceu um menino congelado, e levou o garoto nas costas.\n🐾 E aquele barrilzinho no pescoço? Provavelmente nunca existiu. Veio de uma pintura.\n🐾 Até hoje, sempre existe um são bernardo chamado Barry naquele lugar, em homenagem a ele.\n\nVocê conhecia o Barry? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/44-barry.mp3",
+  "duracoes": [
+    178,
+    181,
+    186,
+    162,
+    186,
+    222,
+    168
+  ],
+  "palavras": [
+    [
+      1,
+      "Dizem"
+    ],
+    [
+      10,
+      "que"
+    ],
+    [
+      15,
+      "esse"
+    ],
+    [
+      23,
+      "cachorro"
+    ],
+    [
+      37,
+      "salvou"
+    ],
+    [
+      48,
+      "mais"
+    ],
+    [
+      55,
+      "de"
+    ],
+    [
+      59,
+      "quarenta"
+    ],
+    [
+      76,
+      "vidas."
+    ],
+    [
+      102,
+      "O"
+    ],
+    [
+      106,
+      "nome"
+    ],
+    [
+      122,
+      "dele"
+    ],
+    [
+      137,
+      "era"
+    ],
+    [
+      149,
+      "Barry."
+    ],
+    [
+      181,
+      "Há"
+    ],
+    [
+      185,
+      "mais"
+    ],
+    [
+      194,
+      "de"
+    ],
+    [
+      198,
+      "duzentos"
+    ],
+    [
+      215,
+      "anos,"
+    ],
+    [
+      225,
+      "ele"
+    ],
+    [
+      233,
+      "vivia"
+    ],
+    [
+      246,
+      "com"
+    ],
+    [
+      253,
+      "monges,"
+    ],
+    [
+      275,
+      "numa"
+    ],
+    [
+      286,
+      "passagem"
+    ],
+    [
+      308,
+      "gelada"
+    ],
+    [
+      325,
+      "dos"
+    ],
+    [
+      333,
+      "Alpes."
+    ],
+    [
+      360,
+      "Quando"
+    ],
+    [
+      371,
+      "alguém"
+    ],
+    [
+      383,
+      "se"
+    ],
+    [
+      387,
+      "perdia"
+    ],
+    [
+      398,
+      "na"
+    ],
+    [
+      402,
+      "neve,"
+    ],
+    [
+      411,
+      "ele"
+    ],
+    [
+      421,
+      "farejava,"
+    ],
+    [
+      453,
+      "cavava,"
+    ],
+    [
+      481,
+      "e"
+    ],
+    [
+      485,
+      "buscava"
+    ],
+    [
+      513,
+      "ajuda."
+    ],
+    [
+      545,
+      "Conta"
+    ],
+    [
+      555,
+      "a"
+    ],
+    [
+      557,
+      "lenda"
+    ],
+    [
+      566,
+      "que"
+    ],
+    [
+      572,
+      "ele"
+    ],
+    [
+      578,
+      "aqueceu"
+    ],
+    [
+      591,
+      "um"
+    ],
+    [
+      595,
+      "menino"
+    ],
+    [
+      607,
+      "congelado,"
+    ],
+    [
+      635,
+      "e"
+    ],
+    [
+      637,
+      "levou"
+    ],
+    [
+      652,
+      "o"
+    ],
+    [
+      655,
+      "garoto"
+    ],
+    [
+      672,
+      "nas"
+    ],
+    [
+      680,
+      "costas."
+    ],
+    [
+      710,
+      "E"
+    ],
+    [
+      712,
+      "aquele"
+    ],
+    [
+      724,
+      "barrilzinho"
+    ],
+    [
+      746,
+      "no"
+    ],
+    [
+      750,
+      "pescoço?"
+    ],
+    [
+      774,
+      "Provavelmente"
+    ],
+    [
+      801,
+      "nunca"
+    ],
+    [
+      812,
+      "existiu."
+    ],
+    [
+      834,
+      "Veio"
+    ],
+    [
+      846,
+      "de"
+    ],
+    [
+      852,
+      "uma"
+    ],
+    [
+      861,
+      "pintura."
+    ],
+    [
+      896,
+      "Até"
+    ],
+    [
+      910,
+      "hoje,"
+    ],
+    [
+      936,
+      "sempre"
+    ],
+    [
+      948,
+      "existe"
+    ],
+    [
+      960,
+      "um"
+    ],
+    [
+      965,
+      "são"
+    ],
+    [
+      971,
+      "bernardo"
+    ],
+    [
+      987,
+      "chamado"
+    ],
+    [
+      1002,
+      "Barry"
+    ],
+    [
+      1012,
+      "naquele"
+    ],
+    [
+      1028,
+      "lugar,"
+    ],
+    [
+      1051,
+      "em"
+    ],
+    [
+      1058,
+      "homenagem"
+    ],
+    [
+      1090,
+      "a"
+    ],
+    [
+      1094,
+      "ele."
+    ],
+    [
+      1118,
+      "Esse"
+    ],
+    [
+      1127,
+      "merece"
+    ],
+    [
+      1141,
+      "um"
+    ],
+    [
+      1146,
+      "coração"
+    ],
+    [
+      1162,
+      "nos"
+    ],
+    [
+      1169,
+      "comentários."
+    ],
+    [
+      1203,
+      "E"
+    ],
+    [
+      1206,
+      "segue"
+    ],
+    [
+      1221,
+      "o"
+    ],
+    [
+      1225,
+      "Cão"
+    ],
+    [
+      1234,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "modelo": "historia",
+  "titulo": "O que significa esse suspiro?",
+  "emoji": "😮‍💨",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "sono"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "😌"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "triste",
+      "itens": [
+        "🥎"
+      ],
+      "balao": "😒"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "deitado",
+      "humor": "sono",
+      "balao": "🦮"
+    },
+    {
+      "cenario": "vet",
+      "pose": "deitado",
+      "humor": "triste",
+      "balao": "🩺"
+    },
+    {
+      "cenario": "noite",
+      "pose": "deitado",
+      "humor": "feliz",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "noite",
+      "pose": "dormindo",
+      "humor": "dormindo",
+      "fx": "zzz"
+    }
+  ],
+  "narracao": [
+    "O seu cachorro deita, e solta aquele suspiro longo. Parece que pagou boleto, né?",
+    "Com os olhos quase fechando, é relaxamento puro: hoje o dia foi bom.",
+    "Com os olhos abertos, depois de você dizer não, pode ser uma pequena decepção.",
+    "Depois do passeio, é o corpo desligando.",
+    "Só fique atento se vier com gemido, falta de ar, ou dificuldade pra deitar.",
+    "Mas o suspiro com a cabeça no seu colo é o melhor de todos.",
+    "O seu é dramático assim? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "O que significa esse suspiro? 😮‍💨\n\nO seu cachorro deita, e solta aquele suspiro longo. Parece que pagou boleto, né?\n\n🐾 Com os olhos quase fechando, é relaxamento puro: hoje o dia foi bom.\n🐾 Com os olhos abertos, depois de você dizer não, pode ser uma pequena decepção.\n🐾 Depois do passeio, é o corpo desligando.\n🐾 Só fique atento se vier com gemido, falta de ar, ou dificuldade pra deitar.\n🐾 Mas o suspiro com a cabeça no seu colo é o melhor de todos.\n\nO seu suspira quando deita? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/49-suspiro.mp3",
+  "duracoes": [
+    194,
+    175,
+    201,
+    87,
+    181,
+    122,
+    162
+  ],
+  "palavras": [
+    [
+      2,
+      "O"
+    ],
+    [
+      4,
+      "seu"
+    ],
+    [
+      12,
+      "cachorro"
+    ],
+    [
+      33,
+      "deita,"
+    ],
+    [
+      47,
+      "e"
+    ],
+    [
+      49,
+      "solta"
+    ],
+    [
+      62,
+      "aquele"
+    ],
+    [
+      77,
+      "suspiro"
+    ],
+    [
+      94,
+      "longo."
+    ],
+    [
+      115,
+      "Parece"
+    ],
+    [
+      129,
+      "que"
+    ],
+    [
+      137,
+      "pagou"
+    ],
+    [
+      149,
+      "boleto,"
+    ],
+    [
+      165,
+      "né?"
+    ],
+    [
+      194,
+      "Com"
+    ],
+    [
+      201,
+      "os"
+    ],
+    [
+      205,
+      "olhos"
+    ],
+    [
+      216,
+      "quase"
+    ],
+    [
+      227,
+      "fechando,"
+    ],
+    [
+      250,
+      "é"
+    ],
+    [
+      253,
+      "relaxamento"
+    ],
+    [
+      288,
+      "puro:"
+    ],
+    [
+      309,
+      "hoje"
+    ],
+    [
+      323,
+      "o"
+    ],
+    [
+      326,
+      "dia"
+    ],
+    [
+      336,
+      "foi"
+    ],
+    [
+      347,
+      "bom."
+    ],
+    [
+      370,
+      "Com"
+    ],
+    [
+      377,
+      "os"
+    ],
+    [
+      382,
+      "olhos"
+    ],
+    [
+      395,
+      "abertos,"
+    ],
+    [
+      416,
+      "depois"
+    ],
+    [
+      436,
+      "de"
+    ],
+    [
+      443,
+      "você"
+    ],
+    [
+      456,
+      "dizer"
+    ],
+    [
+      473,
+      "não,"
+    ],
+    [
+      489,
+      "pode"
+    ],
+    [
+      501,
+      "ser"
+    ],
+    [
+      509,
+      "uma"
+    ],
+    [
+      517,
+      "pequena"
+    ],
+    [
+      537,
+      "decepção."
+    ],
+    [
+      572,
+      "Depois"
+    ],
+    [
+      584,
+      "do"
+    ],
+    [
+      588,
+      "passeio,"
+    ],
+    [
+      604,
+      "é"
+    ],
+    [
+      606,
+      "o"
+    ],
+    [
+      608,
+      "corpo"
+    ],
+    [
+      620,
+      "desligando."
+    ],
+    [
+      658,
+      "Só"
+    ],
+    [
+      663,
+      "fique"
+    ],
+    [
+      676,
+      "atento"
+    ],
+    [
+      692,
+      "se"
+    ],
+    [
+      698,
+      "vier"
+    ],
+    [
+      708,
+      "com"
+    ],
+    [
+      716,
+      "gemido,"
+    ],
+    [
+      741,
+      "falta"
+    ],
+    [
+      756,
+      "de"
+    ],
+    [
+      762,
+      "ar,"
+    ],
+    [
+      774,
+      "ou"
+    ],
+    [
+      779,
+      "dificuldade"
+    ],
+    [
+      807,
+      "pra"
+    ],
+    [
+      814,
+      "deitar."
+    ],
+    [
+      842,
+      "Mas"
+    ],
+    [
+      848,
+      "o"
+    ],
+    [
+      850,
+      "suspiro"
+    ],
+    [
+      864,
+      "com"
+    ],
+    [
+      870,
+      "a"
+    ],
+    [
+      872,
+      "cabeça"
+    ],
+    [
+      883,
+      "no"
+    ],
+    [
+      887,
+      "seu"
+    ],
+    [
+      895,
+      "colo"
+    ],
+    [
+      907,
+      "é"
+    ],
+    [
+      910,
+      "o"
+    ],
+    [
+      913,
+      "melhor"
+    ],
+    [
+      930,
+      "de"
+    ],
+    [
+      936,
+      "todos."
+    ],
+    [
+      963,
+      "O"
+    ],
+    [
+      966,
+      "seu"
+    ],
+    [
+      975,
+      "é"
+    ],
+    [
+      978,
+      "dramático"
+    ],
+    [
+      1004,
+      "assim?"
+    ],
+    [
+      1024,
+      "Comenta,"
+    ],
+    [
+      1047,
+      "e"
+    ],
+    [
+      1050,
+      "segue"
+    ],
+    [
+      1064,
+      "o"
+    ],
+    [
+      1066,
+      "Cão"
+    ],
+    [
+      1075,
+      "Explicado!"
+    ]
+  ]
+}

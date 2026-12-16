@@ -1,0 +1,390 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele pula em todas as visitas?",
+  "emoji": "🙌",
+  "cenas": [
+    {
+      "cenario": "portaaberta",
+      "pose": "convite",
+      "humor": "feliz",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "👋"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "curioso",
+      "tutor": "pernas",
+      "balao": "🗣️",
+      "sinal": "no"
+    },
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "normal",
+      "tutor": "pernas",
+      "balao": "🙈"
+    },
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "feliz",
+      "tutor": "pernas",
+      "balao": "🍪",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "portaaberta",
+      "pose": "sentado",
+      "humor": "curioso",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "portaaberta",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "estrelas"
+    }
+  ],
+  "narracao": [
+    "Chegou visita, e o seu cachorro vira um canguru? Dá pra resolver.",
+    "Ele pula porque quer chegar perto do rosto, que é onde os cães se cumprimentam.",
+    "E quando você empurra ou grita, ele entende: oba, atenção!",
+    "Então, pulou? Vire de costas, em silêncio.",
+    "As quatro patas voltaram pro chão? Aí sim, carinho e petisco.",
+    "Combine com as visitas, porque todo mundo precisa fazer igual.",
+    "Manda pra aquele amigo que já foi derrubado, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Ele pula em todas as visitas? 🙌\n\nChegou visita, e o seu cachorro vira um canguru? Dá pra resolver.\n\n🐾 Ele pula porque quer chegar perto do rosto, que é onde os cães se cumprimentam.\n🐾 E quando você empurra ou grita, ele entende: oba, atenção!\n🐾 Então, pulou? Vire de costas, em silêncio.\n🐾 As quatro patas voltaram pro chão? Aí sim, carinho e petisco.\n🐾 Combine com as visitas, porque todo mundo precisa fazer igual.\n\nO seu pula nas visitas? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/18-pula-visita.mp3",
+  "duracoes": [
+    142,
+    172,
+    157,
+    110,
+    158,
+    137,
+    179
+  ],
+  "palavras": [
+    [
+      0,
+      "Chegou"
+    ],
+    [
+      16,
+      "visita,"
+    ],
+    [
+      33,
+      "e"
+    ],
+    [
+      35,
+      "o"
+    ],
+    [
+      37,
+      "seu"
+    ],
+    [
+      43,
+      "cachorro"
+    ],
+    [
+      60,
+      "vira"
+    ],
+    [
+      68,
+      "um"
+    ],
+    [
+      72,
+      "canguru?"
+    ],
+    [
+      95,
+      "Dá"
+    ],
+    [
+      100,
+      "pra"
+    ],
+    [
+      109,
+      "resolver."
+    ],
+    [
+      144,
+      "Ele"
+    ],
+    [
+      151,
+      "pula"
+    ],
+    [
+      161,
+      "porque"
+    ],
+    [
+      175,
+      "quer"
+    ],
+    [
+      184,
+      "chegar"
+    ],
+    [
+      198,
+      "perto"
+    ],
+    [
+      210,
+      "do"
+    ],
+    [
+      214,
+      "rosto,"
+    ],
+    [
+      234,
+      "que"
+    ],
+    [
+      242,
+      "é"
+    ],
+    [
+      244,
+      "onde"
+    ],
+    [
+      254,
+      "os"
+    ],
+    [
+      259,
+      "cães"
+    ],
+    [
+      269,
+      "se"
+    ],
+    [
+      274,
+      "cumprimentam."
+    ],
+    [
+      316,
+      "E"
+    ],
+    [
+      318,
+      "quando"
+    ],
+    [
+      333,
+      "você"
+    ],
+    [
+      342,
+      "empurra"
+    ],
+    [
+      359,
+      "ou"
+    ],
+    [
+      364,
+      "grita,"
+    ],
+    [
+      377,
+      "ele"
+    ],
+    [
+      386,
+      "entende:"
+    ],
+    [
+      420,
+      "oba,"
+    ],
+    [
+      432,
+      "atenção!"
+    ],
+    [
+      474,
+      "Então,"
+    ],
+    [
+      492,
+      "pulou?"
+    ],
+    [
+      518,
+      "Vire"
+    ],
+    [
+      526,
+      "de"
+    ],
+    [
+      530,
+      "costas,"
+    ],
+    [
+      544,
+      "em"
+    ],
+    [
+      549,
+      "silêncio."
+    ],
+    [
+      583,
+      "As"
+    ],
+    [
+      587,
+      "quatro"
+    ],
+    [
+      599,
+      "patas"
+    ],
+    [
+      610,
+      "voltaram"
+    ],
+    [
+      626,
+      "pro"
+    ],
+    [
+      632,
+      "chão?"
+    ],
+    [
+      648,
+      "Aí"
+    ],
+    [
+      655,
+      "sim,"
+    ],
+    [
+      672,
+      "carinho"
+    ],
+    [
+      698,
+      "e"
+    ],
+    [
+      701,
+      "petisco."
+    ],
+    [
+      740,
+      "Combine"
+    ],
+    [
+      757,
+      "com"
+    ],
+    [
+      764,
+      "as"
+    ],
+    [
+      769,
+      "visitas,"
+    ],
+    [
+      793,
+      "porque"
+    ],
+    [
+      807,
+      "todo"
+    ],
+    [
+      816,
+      "mundo"
+    ],
+    [
+      827,
+      "precisa"
+    ],
+    [
+      844,
+      "fazer"
+    ],
+    [
+      855,
+      "igual."
+    ],
+    [
+      880,
+      "Manda"
+    ],
+    [
+      890,
+      "pra"
+    ],
+    [
+      897,
+      "aquele"
+    ],
+    [
+      910,
+      "amigo"
+    ],
+    [
+      920,
+      "que"
+    ],
+    [
+      927,
+      "já"
+    ],
+    [
+      931,
+      "foi"
+    ],
+    [
+      938,
+      "derrubado,"
+    ],
+    [
+      963,
+      "e"
+    ],
+    [
+      967,
+      "segue"
+    ],
+    [
+      985,
+      "o"
+    ],
+    [
+      989,
+      "Cão"
+    ],
+    [
+      1000,
+      "Explicado!"
+    ]
+  ]
+}

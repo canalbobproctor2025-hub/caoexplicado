@@ -1,0 +1,401 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele engole sem mastigar?",
+  "emoji": "🌪️",
+  "cenas": [
+    {
+      "cenario": "cozinha",
+      "pose": "empe",
+      "humor": "feliz",
+      "itens": [
+        "🥣"
+      ]
+    },
+    {
+      "cenario": "antigo",
+      "pose": "empe",
+      "humor": "normal",
+      "raca": "lobo",
+      "dois": "lobo"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "sono",
+      "balao": "🤢"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "medo",
+      "raca": "dogue",
+      "balao": "⚠️"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🥣"
+      ],
+      "balao": "🧩",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "empe",
+      "humor": "feliz",
+      "fx": "cheiro",
+      "balao": "👃",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Três segundos, e o pote está vazio. O seu cachorro é um aspirador?",
+    "Nos ancestrais, quem demorava pra comer ficava sem nada.",
+    "O problema é que ele engole ar, engasga, e às vezes vomita.",
+    "Em cães grandes de peito fundo, comer rápido pode aumentar o risco de torção do estômago.",
+    "Use um comedouro lento, daqueles com labirinto.",
+    "Ou espalhe a ração num tapete de farejar, pra ele procurar.",
+    "Cronometra o seu, conta aqui o tempo, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Ele engole sem mastigar? 🌪️\n\nTrês segundos, e o pote está vazio. O seu cachorro é um aspirador?\n\n🐾 Nos ancestrais, quem demorava pra comer ficava sem nada.\n🐾 O problema é que ele engole ar, engasga, e às vezes vomita.\n🐾 Em cães grandes de peito fundo, comer rápido pode aumentar o risco de torção do estômago.\n🐾 Use um comedouro lento, daqueles com labirinto.\n🐾 Ou espalhe a ração num tapete de farejar, pra ele procurar.\n\nO seu come em quantos segundos? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/48-come-rapido.mp3",
+  "duracoes": [
+    153,
+    125,
+    148,
+    222,
+    110,
+    140,
+    166
+  ],
+  "palavras": [
+    [
+      0,
+      "Três"
+    ],
+    [
+      9,
+      "segundos,"
+    ],
+    [
+      30,
+      "e"
+    ],
+    [
+      33,
+      "o"
+    ],
+    [
+      35,
+      "pote"
+    ],
+    [
+      46,
+      "está"
+    ],
+    [
+      56,
+      "vazio."
+    ],
+    [
+      80,
+      "O"
+    ],
+    [
+      83,
+      "seu"
+    ],
+    [
+      91,
+      "cachorro"
+    ],
+    [
+      111,
+      "é"
+    ],
+    [
+      114,
+      "um"
+    ],
+    [
+      119,
+      "aspirador?"
+    ],
+    [
+      156,
+      "Nos"
+    ],
+    [
+      162,
+      "ancestrais,"
+    ],
+    [
+      184,
+      "quem"
+    ],
+    [
+      194,
+      "demorava"
+    ],
+    [
+      215,
+      "pra"
+    ],
+    [
+      222,
+      "comer"
+    ],
+    [
+      235,
+      "ficava"
+    ],
+    [
+      251,
+      "sem"
+    ],
+    [
+      258,
+      "nada."
+    ],
+    [
+      281,
+      "O"
+    ],
+    [
+      283,
+      "problema"
+    ],
+    [
+      302,
+      "é"
+    ],
+    [
+      304,
+      "que"
+    ],
+    [
+      311,
+      "ele"
+    ],
+    [
+      318,
+      "engole"
+    ],
+    [
+      332,
+      "ar,"
+    ],
+    [
+      338,
+      "engasga,"
+    ],
+    [
+      365,
+      "e"
+    ],
+    [
+      369,
+      "às"
+    ],
+    [
+      376,
+      "vezes"
+    ],
+    [
+      394,
+      "vomita."
+    ],
+    [
+      429,
+      "Em"
+    ],
+    [
+      434,
+      "cães"
+    ],
+    [
+      445,
+      "grandes"
+    ],
+    [
+      464,
+      "de"
+    ],
+    [
+      470,
+      "peito"
+    ],
+    [
+      483,
+      "fundo,"
+    ],
+    [
+      503,
+      "comer"
+    ],
+    [
+      518,
+      "rápido"
+    ],
+    [
+      535,
+      "pode"
+    ],
+    [
+      546,
+      "aumentar"
+    ],
+    [
+      569,
+      "o"
+    ],
+    [
+      572,
+      "risco"
+    ],
+    [
+      587,
+      "de"
+    ],
+    [
+      592,
+      "torção"
+    ],
+    [
+      611,
+      "do"
+    ],
+    [
+      616,
+      "estômago."
+    ],
+    [
+      651,
+      "Use"
+    ],
+    [
+      658,
+      "um"
+    ],
+    [
+      662,
+      "comedouro"
+    ],
+    [
+      682,
+      "lento,"
+    ],
+    [
+      700,
+      "daqueles"
+    ],
+    [
+      719,
+      "com"
+    ],
+    [
+      727,
+      "labirinto."
+    ],
+    [
+      761,
+      "Ou"
+    ],
+    [
+      766,
+      "espalhe"
+    ],
+    [
+      783,
+      "a"
+    ],
+    [
+      786,
+      "ração"
+    ],
+    [
+      798,
+      "num"
+    ],
+    [
+      805,
+      "tapete"
+    ],
+    [
+      820,
+      "de"
+    ],
+    [
+      825,
+      "farejar,"
+    ],
+    [
+      848,
+      "pra"
+    ],
+    [
+      856,
+      "ele"
+    ],
+    [
+      864,
+      "procurar."
+    ],
+    [
+      898,
+      "Cronometra"
+    ],
+    [
+      930,
+      "o"
+    ],
+    [
+      933,
+      "seu,"
+    ],
+    [
+      948,
+      "conta"
+    ],
+    [
+      960,
+      "aqui"
+    ],
+    [
+      970,
+      "o"
+    ],
+    [
+      972,
+      "tempo,"
+    ],
+    [
+      986,
+      "e"
+    ],
+    [
+      989,
+      "segue"
+    ],
+    [
+      1004,
+      "o"
+    ],
+    [
+      1007,
+      "Cão"
+    ],
+    [
+      1016,
+      "Explicado!"
+    ]
+  ]
+}

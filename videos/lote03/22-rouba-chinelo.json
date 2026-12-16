@@ -1,0 +1,422 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele rouba seu chinelo?",
+  "emoji": "🩴",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "correndo",
+      "humor": "feliz",
+      "itens": [
+        "🩴"
+      ]
+    },
+    {
+      "cenario": "quarto",
+      "pose": "deitado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "👃",
+      "itens": [
+        "🩴"
+      ]
+    },
+    {
+      "cenario": "sala",
+      "pose": "correndo",
+      "humor": "feliz",
+      "tutor": "andando"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "🏃",
+      "sinal": "no"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🩴",
+        "🍖"
+      ],
+      "balao": "🔁"
+    },
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "👟",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🩴"
+      ]
+    }
+  ],
+  "narracao": [
+    "O seu cachorro tem dez brinquedos, mas prefere roubar o seu chinelo.",
+    "Motivo número um: ele tem o seu cheiro, e isso é o melhor perfume do mundo pra ele.",
+    "Motivo número dois: quando ele pega, você corre atrás. Virou brincadeira!",
+    "Quer o chinelo de volta? Não corra, e não grite.",
+    "Ofereça uma troca: um petisco ou um brinquedo bem legal.",
+    "E guarde os calçados no alto, porque ocasião faz o ladrão.",
+    "Quantos chinelos o seu já destruiu? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Por que ele rouba seu chinelo? 🩴\n\nO seu cachorro tem dez brinquedos, mas prefere roubar o seu chinelo.\n\n🐾 Motivo número um: ele tem o seu cheiro, e isso é o melhor perfume do mundo pra ele.\n🐾 Motivo número dois: quando ele pega, você corre atrás. Virou brincadeira!\n🐾 Quer o chinelo de volta? Não corra, e não grite.\n🐾 Ofereça uma troca: um petisco ou um brinquedo bem legal.\n🐾 E guarde os calçados no alto, porque ocasião faz o ladrão.\n\nO que o seu já roubou de você? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/22-rouba-chinelo.mp3",
+  "duracoes": [
+    165,
+    192,
+    189,
+    116,
+    137,
+    126,
+    173
+  ],
+  "palavras": [
+    [
+      0,
+      "O"
+    ],
+    [
+      3,
+      "seu"
+    ],
+    [
+      11,
+      "cachorro"
+    ],
+    [
+      32,
+      "tem"
+    ],
+    [
+      39,
+      "dez"
+    ],
+    [
+      47,
+      "brinquedos,"
+    ],
+    [
+      83,
+      "mas"
+    ],
+    [
+      91,
+      "prefere"
+    ],
+    [
+      110,
+      "roubar"
+    ],
+    [
+      126,
+      "o"
+    ],
+    [
+      128,
+      "seu"
+    ],
+    [
+      136,
+      "chinelo."
+    ],
+    [
+      168,
+      "Motivo"
+    ],
+    [
+      184,
+      "número"
+    ],
+    [
+      201,
+      "um:"
+    ],
+    [
+      214,
+      "ele"
+    ],
+    [
+      221,
+      "tem"
+    ],
+    [
+      229,
+      "o"
+    ],
+    [
+      232,
+      "seu"
+    ],
+    [
+      240,
+      "cheiro,"
+    ],
+    [
+      262,
+      "e"
+    ],
+    [
+      264,
+      "isso"
+    ],
+    [
+      273,
+      "é"
+    ],
+    [
+      275,
+      "o"
+    ],
+    [
+      277,
+      "melhor"
+    ],
+    [
+      290,
+      "perfume"
+    ],
+    [
+      306,
+      "do"
+    ],
+    [
+      310,
+      "mundo"
+    ],
+    [
+      323,
+      "pra"
+    ],
+    [
+      334,
+      "ele."
+    ],
+    [
+      359,
+      "Motivo"
+    ],
+    [
+      376,
+      "número"
+    ],
+    [
+      393,
+      "dois:"
+    ],
+    [
+      410,
+      "quando"
+    ],
+    [
+      423,
+      "ele"
+    ],
+    [
+      430,
+      "pega,"
+    ],
+    [
+      441,
+      "você"
+    ],
+    [
+      453,
+      "corre"
+    ],
+    [
+      468,
+      "atrás."
+    ],
+    [
+      497,
+      "Virou"
+    ],
+    [
+      508,
+      "brincadeira!"
+    ],
+    [
+      546,
+      "Quer"
+    ],
+    [
+      555,
+      "o"
+    ],
+    [
+      557,
+      "chinelo"
+    ],
+    [
+      572,
+      "de"
+    ],
+    [
+      577,
+      "volta?"
+    ],
+    [
+      595,
+      "Não"
+    ],
+    [
+      603,
+      "corra,"
+    ],
+    [
+      618,
+      "e"
+    ],
+    [
+      621,
+      "não"
+    ],
+    [
+      633,
+      "grite."
+    ],
+    [
+      664,
+      "Ofereça"
+    ],
+    [
+      683,
+      "uma"
+    ],
+    [
+      691,
+      "troca:"
+    ],
+    [
+      707,
+      "um"
+    ],
+    [
+      713,
+      "petisco"
+    ],
+    [
+      732,
+      "ou"
+    ],
+    [
+      737,
+      "um"
+    ],
+    [
+      742,
+      "brinquedo"
+    ],
+    [
+      767,
+      "bem"
+    ],
+    [
+      775,
+      "legal."
+    ],
+    [
+      801,
+      "E"
+    ],
+    [
+      803,
+      "guarde"
+    ],
+    [
+      816,
+      "os"
+    ],
+    [
+      820,
+      "calçados"
+    ],
+    [
+      837,
+      "no"
+    ],
+    [
+      841,
+      "alto,"
+    ],
+    [
+      851,
+      "porque"
+    ],
+    [
+      867,
+      "ocasião"
+    ],
+    [
+      885,
+      "faz"
+    ],
+    [
+      893,
+      "o"
+    ],
+    [
+      895,
+      "ladrão."
+    ],
+    [
+      924,
+      "Quantos"
+    ],
+    [
+      939,
+      "chinelos"
+    ],
+    [
+      956,
+      "o"
+    ],
+    [
+      958,
+      "seu"
+    ],
+    [
+      964,
+      "já"
+    ],
+    [
+      969,
+      "destruiu?"
+    ],
+    [
+      993,
+      "Comenta,"
+    ],
+    [
+      1016,
+      "e"
+    ],
+    [
+      1019,
+      "segue"
+    ],
+    [
+      1035,
+      "o"
+    ],
+    [
+      1038,
+      "Cão"
+    ],
+    [
+      1048,
+      "Explicado!"
+    ]
+  ]
+}

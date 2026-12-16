@@ -1,0 +1,447 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele sabe quando você está triste",
+  "emoji": "😢",
+  "cenas": [
+    {
+      "cenario": "noite",
+      "pose": "deitado",
+      "humor": "triste",
+      "camera": "perto"
+    },
+    {
+      "cenario": "noite",
+      "pose": "andando",
+      "humor": "triste"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "🗣️"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "👃"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "amor",
+      "balao": "🫶"
+    },
+    {
+      "cenario": "noite",
+      "pose": "deitado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "noite",
+      "pose": "deitado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Você não falou nada, não chorou alto, e mesmo assim ele percebeu.",
+    "Quando você está triste, o seu cachorro chega devagar, e fica do seu lado.",
+    "Ele repara no seu tom de voz, no seu rosto, e no seu jeito de andar.",
+    "Até o seu cheiro muda quando você está estressado.",
+    "Num estudo, cães chegaram mais perto de pessoas chorando do que de pessoas conversando.",
+    "Ele não entende o problema. Mas entende que você precisa de companhia.",
+    "Se o seu já te salvou num dia difícil, deixa um coração, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Ele sabe quando você está triste 😢\n\nVocê não falou nada, não chorou alto, e mesmo assim ele percebeu.\n\n🐾 Quando você está triste, o seu cachorro chega devagar, e fica do seu lado.\n🐾 Ele repara no seu tom de voz, no seu rosto, e no seu jeito de andar.\n🐾 Até o seu cheiro muda quando você está estressado.\n🐾 Num estudo, cães chegaram mais perto de pessoas chorando do que de pessoas conversando.\n🐾 Ele não entende o problema. Mas entende que você precisa de companhia.\n\nO seu já te consolou num dia ruim? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/26-triste-percebe.mp3",
+  "duracoes": [
+    163,
+    155,
+    170,
+    108,
+    207,
+    166,
+    198
+  ],
+  "palavras": [
+    [
+      0,
+      "Você"
+    ],
+    [
+      10,
+      "não"
+    ],
+    [
+      17,
+      "falou"
+    ],
+    [
+      29,
+      "nada,"
+    ],
+    [
+      46,
+      "não"
+    ],
+    [
+      54,
+      "chorou"
+    ],
+    [
+      71,
+      "alto,"
+    ],
+    [
+      83,
+      "e"
+    ],
+    [
+      86,
+      "mesmo"
+    ],
+    [
+      101,
+      "assim"
+    ],
+    [
+      117,
+      "ele"
+    ],
+    [
+      126,
+      "percebeu."
+    ],
+    [
+      163,
+      "Quando"
+    ],
+    [
+      174,
+      "você"
+    ],
+    [
+      181,
+      "está"
+    ],
+    [
+      188,
+      "triste,"
+    ],
+    [
+      201,
+      "o"
+    ],
+    [
+      203,
+      "seu"
+    ],
+    [
+      209,
+      "cachorro"
+    ],
+    [
+      225,
+      "chega"
+    ],
+    [
+      236,
+      "devagar,"
+    ],
+    [
+      256,
+      "e"
+    ],
+    [
+      260,
+      "fica"
+    ],
+    [
+      274,
+      "do"
+    ],
+    [
+      282,
+      "seu"
+    ],
+    [
+      292,
+      "lado."
+    ],
+    [
+      320,
+      "Ele"
+    ],
+    [
+      328,
+      "repara"
+    ],
+    [
+      344,
+      "no"
+    ],
+    [
+      349,
+      "seu"
+    ],
+    [
+      357,
+      "tom"
+    ],
+    [
+      365,
+      "de"
+    ],
+    [
+      371,
+      "voz,"
+    ],
+    [
+      384,
+      "no"
+    ],
+    [
+      390,
+      "seu"
+    ],
+    [
+      399,
+      "rosto,"
+    ],
+    [
+      422,
+      "e"
+    ],
+    [
+      425,
+      "no"
+    ],
+    [
+      431,
+      "seu"
+    ],
+    [
+      440,
+      "jeito"
+    ],
+    [
+      456,
+      "de"
+    ],
+    [
+      462,
+      "andar."
+    ],
+    [
+      490,
+      "Até"
+    ],
+    [
+      496,
+      "o"
+    ],
+    [
+      499,
+      "seu"
+    ],
+    [
+      505,
+      "cheiro"
+    ],
+    [
+      518,
+      "muda"
+    ],
+    [
+      526,
+      "quando"
+    ],
+    [
+      539,
+      "você"
+    ],
+    [
+      547,
+      "está"
+    ],
+    [
+      557,
+      "estressado."
+    ],
+    [
+      599,
+      "Num"
+    ],
+    [
+      609,
+      "estudo,"
+    ],
+    [
+      635,
+      "cães"
+    ],
+    [
+      645,
+      "chegaram"
+    ],
+    [
+      665,
+      "mais"
+    ],
+    [
+      675,
+      "perto"
+    ],
+    [
+      687,
+      "de"
+    ],
+    [
+      692,
+      "pessoas"
+    ],
+    [
+      709,
+      "chorando"
+    ],
+    [
+      729,
+      "do"
+    ],
+    [
+      736,
+      "que"
+    ],
+    [
+      744,
+      "de"
+    ],
+    [
+      749,
+      "pessoas"
+    ],
+    [
+      766,
+      "conversando."
+    ],
+    [
+      806,
+      "Ele"
+    ],
+    [
+      813,
+      "não"
+    ],
+    [
+      821,
+      "entende"
+    ],
+    [
+      838,
+      "o"
+    ],
+    [
+      840,
+      "problema."
+    ],
+    [
+      871,
+      "Mas"
+    ],
+    [
+      878,
+      "entende"
+    ],
+    [
+      895,
+      "que"
+    ],
+    [
+      902,
+      "você"
+    ],
+    [
+      912,
+      "precisa"
+    ],
+    [
+      929,
+      "de"
+    ],
+    [
+      933,
+      "companhia."
+    ],
+    [
+      968,
+      "Se"
+    ],
+    [
+      972,
+      "o"
+    ],
+    [
+      974,
+      "seu"
+    ],
+    [
+      979,
+      "já"
+    ],
+    [
+      983,
+      "te"
+    ],
+    [
+      987,
+      "salvou"
+    ],
+    [
+      998,
+      "num"
+    ],
+    [
+      1004,
+      "dia"
+    ],
+    [
+      1011,
+      "difícil,"
+    ],
+    [
+      1038,
+      "deixa"
+    ],
+    [
+      1051,
+      "um"
+    ],
+    [
+      1057,
+      "coração,"
+    ],
+    [
+      1079,
+      "e"
+    ],
+    [
+      1082,
+      "segue"
+    ],
+    [
+      1099,
+      "o"
+    ],
+    [
+      1103,
+      "Cão"
+    ],
+    [
+      1113,
+      "Explicado!"
+    ]
+  ]
+}

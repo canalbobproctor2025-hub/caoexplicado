@@ -1,0 +1,375 @@
+{
+  "modelo": "historia",
+  "titulo": "Filhotes que mudam muito!",
+  "emoji": "🪄",
+  "cenas": [
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "filhote"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "pastorfilhote",
+      "placa": "Pastor Alemão",
+      "numero": "3"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "pastor",
+      "placa": "Orelhas em pé!",
+      "numero": "3",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "yorkfilhote",
+      "placa": "Yorkshire",
+      "numero": "2"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "sbfilhote",
+      "placa": "São Bernardo",
+      "numero": "1"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "saobernardo",
+      "placa": "Mais de 70 kg!",
+      "numero": "1",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Três filhotes que mudam tanto, que você não vai reconhecer depois.",
+    "O pastor alemão nasce com as orelhas caídas.",
+    "Com alguns meses, elas sobem, e ele parece outro cachorro.",
+    "O yorkshire nasce quase todo preto, e vai clareando até ficar dourado.",
+    "E o são bernardo nasce com pouco mais de meio quilo.",
+    "Quando cresce, pode passar dos setenta!",
+    "Posta o antes e depois do seu, marca a gente, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Filhotes que mudam muito! 🪄\n\nTrês filhotes que mudam tanto, que você não vai reconhecer depois.\n\n🐾 O pastor alemão nasce com as orelhas caídas.\n🐾 Com alguns meses, elas sobem, e ele parece outro cachorro.\n🐾 O yorkshire nasce quase todo preto, e vai clareando até ficar dourado.\n🐾 E o são bernardo nasce com pouco mais de meio quilo.\n🐾 Quando cresce, pode passar dos setenta!\n\nO seu mudou muito desde filhote? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/38-raca-muda.mp3",
+  "duracoes": [
+    151,
+    89,
+    147,
+    186,
+    126,
+    94,
+    175
+  ],
+  "palavras": [
+    [
+      0,
+      "Três"
+    ],
+    [
+      11,
+      "filhotes"
+    ],
+    [
+      34,
+      "que"
+    ],
+    [
+      43,
+      "mudam"
+    ],
+    [
+      58,
+      "tanto,"
+    ],
+    [
+      79,
+      "que"
+    ],
+    [
+      86,
+      "você"
+    ],
+    [
+      94,
+      "não"
+    ],
+    [
+      101,
+      "vai"
+    ],
+    [
+      107,
+      "reconhecer"
+    ],
+    [
+      128,
+      "depois."
+    ],
+    [
+      154,
+      "O"
+    ],
+    [
+      156,
+      "pastor"
+    ],
+    [
+      168,
+      "alemão"
+    ],
+    [
+      181,
+      "nasce"
+    ],
+    [
+      191,
+      "com"
+    ],
+    [
+      198,
+      "as"
+    ],
+    [
+      202,
+      "orelhas"
+    ],
+    [
+      217,
+      "caídas."
+    ],
+    [
+      242,
+      "Com"
+    ],
+    [
+      249,
+      "alguns"
+    ],
+    [
+      264,
+      "meses,"
+    ],
+    [
+      277,
+      "elas"
+    ],
+    [
+      289,
+      "sobem,"
+    ],
+    [
+      305,
+      "e"
+    ],
+    [
+      308,
+      "ele"
+    ],
+    [
+      318,
+      "parece"
+    ],
+    [
+      336,
+      "outro"
+    ],
+    [
+      352,
+      "cachorro."
+    ],
+    [
+      390,
+      "O"
+    ],
+    [
+      393,
+      "yorkshire"
+    ],
+    [
+      419,
+      "nasce"
+    ],
+    [
+      434,
+      "quase"
+    ],
+    [
+      448,
+      "todo"
+    ],
+    [
+      460,
+      "preto,"
+    ],
+    [
+      481,
+      "e"
+    ],
+    [
+      484,
+      "vai"
+    ],
+    [
+      493,
+      "clareando"
+    ],
+    [
+      519,
+      "até"
+    ],
+    [
+      528,
+      "ficar"
+    ],
+    [
+      542,
+      "dourado."
+    ],
+    [
+      575,
+      "E"
+    ],
+    [
+      578,
+      "o"
+    ],
+    [
+      580,
+      "são"
+    ],
+    [
+      587,
+      "bernardo"
+    ],
+    [
+      606,
+      "nasce"
+    ],
+    [
+      618,
+      "com"
+    ],
+    [
+      625,
+      "pouco"
+    ],
+    [
+      637,
+      "mais"
+    ],
+    [
+      647,
+      "de"
+    ],
+    [
+      654,
+      "meio"
+    ],
+    [
+      669,
+      "quilo."
+    ],
+    [
+      700,
+      "Quando"
+    ],
+    [
+      714,
+      "cresce,"
+    ],
+    [
+      733,
+      "pode"
+    ],
+    [
+      742,
+      "passar"
+    ],
+    [
+      757,
+      "dos"
+    ],
+    [
+      764,
+      "setenta!"
+    ],
+    [
+      794,
+      "Posta"
+    ],
+    [
+      806,
+      "o"
+    ],
+    [
+      809,
+      "antes"
+    ],
+    [
+      821,
+      "e"
+    ],
+    [
+      823,
+      "depois"
+    ],
+    [
+      838,
+      "do"
+    ],
+    [
+      843,
+      "seu,"
+    ],
+    [
+      858,
+      "marca"
+    ],
+    [
+      872,
+      "a"
+    ],
+    [
+      875,
+      "gente,"
+    ],
+    [
+      890,
+      "e"
+    ],
+    [
+      893,
+      "segue"
+    ],
+    [
+      908,
+      "o"
+    ],
+    [
+      911,
+      "Cão"
+    ],
+    [
+      919,
+      "Explicado!"
+    ]
+  ]
+}

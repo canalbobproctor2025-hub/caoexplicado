@@ -15,7 +15,7 @@ final = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else RAIZ / "out" / f"{
 bruto = final.with_suffix(".bruto.mp4")
 final.parent.mkdir(parents=True, exist_ok=True)
 
-COMPOSICAO = {"vocesabia": "VoceSabia"}
+COMPOSICAO = {"vocesabia": "VoceSabia", "historia": "Historia"}
 modelo = json.loads(receita.read_text(encoding="utf-8")).get("modelo", "vocesabia")
 
 npx = "npx.cmd" if sys.platform == "win32" else "npx"

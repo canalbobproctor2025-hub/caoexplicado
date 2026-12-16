@@ -1,0 +1,397 @@
+{
+  "modelo": "historia",
+  "titulo": "5 coisas que seu cão detesta",
+  "emoji": "😤",
+  "cenas": [
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "bravo"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "surpreso",
+      "tutor": "mao",
+      "placa": "Tapinha na cabeça",
+      "numero": "1"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "placa": "Abraço apertado",
+      "numero": "2"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "medo",
+      "balao": "🧴",
+      "placa": "Perfume forte",
+      "numero": "3"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "bravo",
+      "tutor": "andando",
+      "placa": "Passeio com pressa",
+      "numero": "4"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "triste",
+      "balao": "📱",
+      "placa": "Você só no celular",
+      "numero": "5"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "tutor": "mao",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "Cinco coisas que muitos cachorros detestam, e a última quase todo mundo faz.",
+    "Um: tapinha em cima da cabeça. Prefira o peito e atrás da orelha.",
+    "Dois: abraço apertado, que deixa ele preso e sem saída.",
+    "Três: perfume forte. Pro nariz dele, é um exagero.",
+    "Quatro: puxar ele bem na hora da cheiradinha.",
+    "E cinco: passar horas no celular, e nem olhar pra ele.",
+    "Larga o celular depois desse vídeo, faz um carinho nele, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "5 coisas que seu cão detesta 😤\n\nCinco coisas que muitos cachorros detestam, e a última quase todo mundo faz.\n\n🐾 Um: tapinha em cima da cabeça. Prefira o peito e atrás da orelha.\n🐾 Dois: abraço apertado, que deixa ele preso e sem saída.\n🐾 Três: perfume forte. Pro nariz dele, é um exagero.\n🐾 Quatro: puxar ele bem na hora da cheiradinha.\n🐾 E cinco: passar horas no celular, e nem olhar pra ele.\n\nQual dessas você já fez? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/21-odeia-5.mp3",
+  "duracoes": [
+    193,
+    182,
+    141,
+    153,
+    130,
+    150,
+    193
+  ],
+  "palavras": [
+    [
+      1,
+      "Cinco"
+    ],
+    [
+      12,
+      "coisas"
+    ],
+    [
+      25,
+      "que"
+    ],
+    [
+      32,
+      "muitos"
+    ],
+    [
+      46,
+      "cachorros"
+    ],
+    [
+      66,
+      "detestam,"
+    ],
+    [
+      89,
+      "e"
+    ],
+    [
+      93,
+      "a"
+    ],
+    [
+      96,
+      "última"
+    ],
+    [
+      119,
+      "quase"
+    ],
+    [
+      137,
+      "todo"
+    ],
+    [
+      152,
+      "mundo"
+    ],
+    [
+      171,
+      "faz."
+    ],
+    [
+      195,
+      "Um:"
+    ],
+    [
+      214,
+      "tapinha"
+    ],
+    [
+      234,
+      "em"
+    ],
+    [
+      240,
+      "cima"
+    ],
+    [
+      252,
+      "da"
+    ],
+    [
+      258,
+      "cabeça."
+    ],
+    [
+      285,
+      "Prefira"
+    ],
+    [
+      306,
+      "o"
+    ],
+    [
+      309,
+      "peito"
+    ],
+    [
+      323,
+      "e"
+    ],
+    [
+      326,
+      "atrás"
+    ],
+    [
+      341,
+      "da"
+    ],
+    [
+      347,
+      "orelha."
+    ],
+    [
+      378,
+      "Dois:"
+    ],
+    [
+      401,
+      "abraço"
+    ],
+    [
+      416,
+      "apertado,"
+    ],
+    [
+      437,
+      "que"
+    ],
+    [
+      445,
+      "deixa"
+    ],
+    [
+      458,
+      "ele"
+    ],
+    [
+      466,
+      "preso"
+    ],
+    [
+      479,
+      "e"
+    ],
+    [
+      482,
+      "sem"
+    ],
+    [
+      490,
+      "saída."
+    ],
+    [
+      516,
+      "Três:"
+    ],
+    [
+      540,
+      "perfume"
+    ],
+    [
+      563,
+      "forte."
+    ],
+    [
+      590,
+      "Pro"
+    ],
+    [
+      598,
+      "nariz"
+    ],
+    [
+      611,
+      "dele,"
+    ],
+    [
+      622,
+      "é"
+    ],
+    [
+      626,
+      "um"
+    ],
+    [
+      633,
+      "exagero."
+    ],
+    [
+      669,
+      "Quatro:"
+    ],
+    [
+      697,
+      "puxar"
+    ],
+    [
+      712,
+      "ele"
+    ],
+    [
+      721,
+      "bem"
+    ],
+    [
+      730,
+      "na"
+    ],
+    [
+      736,
+      "hora"
+    ],
+    [
+      748,
+      "da"
+    ],
+    [
+      754,
+      "cheiradinha."
+    ],
+    [
+      801,
+      "E"
+    ],
+    [
+      805,
+      "cinco:"
+    ],
+    [
+      836,
+      "passar"
+    ],
+    [
+      851,
+      "horas"
+    ],
+    [
+      864,
+      "no"
+    ],
+    [
+      869,
+      "celular,"
+    ],
+    [
+      891,
+      "e"
+    ],
+    [
+      894,
+      "nem"
+    ],
+    [
+      903,
+      "olhar"
+    ],
+    [
+      920,
+      "pra"
+    ],
+    [
+      929,
+      "ele."
+    ],
+    [
+      951,
+      "Larga"
+    ],
+    [
+      961,
+      "o"
+    ],
+    [
+      963,
+      "celular"
+    ],
+    [
+      977,
+      "depois"
+    ],
+    [
+      989,
+      "desse"
+    ],
+    [
+      999,
+      "vídeo,"
+    ],
+    [
+      1016,
+      "faz"
+    ],
+    [
+      1024,
+      "um"
+    ],
+    [
+      1029,
+      "carinho"
+    ],
+    [
+      1048,
+      "nele,"
+    ],
+    [
+      1060,
+      "e"
+    ],
+    [
+      1063,
+      "segue"
+    ],
+    [
+      1079,
+      "o"
+    ],
+    [
+      1082,
+      "Cão"
+    ],
+    [
+      1091,
+      "Explicado!"
+    ]
+  ]
+}

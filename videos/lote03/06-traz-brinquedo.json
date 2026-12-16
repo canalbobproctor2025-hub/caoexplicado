@@ -1,0 +1,459 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele te traz um presente?",
+  "emoji": "🧸",
+  "cenas": [
+    {
+      "cenario": "portaaberta",
+      "pose": "correndo",
+      "humor": "feliz",
+      "itens": [
+        "🧸"
+      ]
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "🎁"
+    },
+    {
+      "cenario": "sala",
+      "pose": "girando",
+      "humor": "feliz",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "antigo",
+      "pose": "andando",
+      "humor": "normal",
+      "raca": "golden",
+      "balao": "🦆"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "itens": [
+        "🧦"
+      ],
+      "balao": "👀"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🧸",
+        "👟"
+      ]
+    }
+  ],
+  "narracao": [
+    "Você chega em casa, e ele aparece com um brinquedo na boca. Não é por acaso.",
+    "Ele ficou tão animado em te ver que precisa fazer alguma coisa com essa emoção.",
+    "Segurar um objeto ajuda muitos cães a descarregar a empolgação.",
+    "Em raças como o golden, buscar e carregar coisas ainda vem no instinto.",
+    "E ele aprendeu que, com algo na boca, você sempre olha e conversa com ele.",
+    "Então faz uma festinha. Ele está dividindo a alegria dele com você.",
+    "O seu traz brinquedo, meia ou chinelo? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Por que ele te traz um presente? 🧸\n\nVocê chega em casa, e ele aparece com um brinquedo na boca. Não é por acaso.\n\n🐾 Ele ficou tão animado em te ver que precisa fazer alguma coisa com essa emoção.\n🐾 Segurar um objeto ajuda muitos cães a descarregar a empolgação.\n🐾 Em raças como o golden, buscar e carregar coisas ainda vem no instinto.\n🐾 E ele aprendeu que, com algo na boca, você sempre olha e conversa com ele.\n🐾 Então faz uma festinha. Ele está dividindo a alegria dele com você.\n\nO que o seu cachorro te traz quando você chega? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/06-traz-brinquedo.mp3",
+  "duracoes": [
+    192,
+    181,
+    151,
+    195,
+    188,
+    158,
+    218
+  ],
+  "palavras": [
+    [
+      0,
+      "Você"
+    ],
+    [
+      11,
+      "chega"
+    ],
+    [
+      25,
+      "em"
+    ],
+    [
+      31,
+      "casa,"
+    ],
+    [
+      47,
+      "e"
+    ],
+    [
+      50,
+      "ele"
+    ],
+    [
+      58,
+      "aparece"
+    ],
+    [
+      78,
+      "com"
+    ],
+    [
+      87,
+      "um"
+    ],
+    [
+      92,
+      "brinquedo"
+    ],
+    [
+      118,
+      "na"
+    ],
+    [
+      124,
+      "boca."
+    ],
+    [
+      147,
+      "Não"
+    ],
+    [
+      155,
+      "é"
+    ],
+    [
+      158,
+      "por"
+    ],
+    [
+      166,
+      "acaso."
+    ],
+    [
+      194,
+      "Ele"
+    ],
+    [
+      202,
+      "ficou"
+    ],
+    [
+      215,
+      "tão"
+    ],
+    [
+      222,
+      "animado"
+    ],
+    [
+      241,
+      "em"
+    ],
+    [
+      246,
+      "te"
+    ],
+    [
+      251,
+      "ver"
+    ],
+    [
+      259,
+      "que"
+    ],
+    [
+      269,
+      "precisa"
+    ],
+    [
+      287,
+      "fazer"
+    ],
+    [
+      299,
+      "alguma"
+    ],
+    [
+      314,
+      "coisa"
+    ],
+    [
+      327,
+      "com"
+    ],
+    [
+      334,
+      "essa"
+    ],
+    [
+      345,
+      "emoção."
+    ],
+    [
+      372,
+      "Segurar"
+    ],
+    [
+      390,
+      "um"
+    ],
+    [
+      394,
+      "objeto"
+    ],
+    [
+      409,
+      "ajuda"
+    ],
+    [
+      421,
+      "muitos"
+    ],
+    [
+      436,
+      "cães"
+    ],
+    [
+      446,
+      "a"
+    ],
+    [
+      448,
+      "descarregar"
+    ],
+    [
+      476,
+      "a"
+    ],
+    [
+      479,
+      "empolgação."
+    ],
+    [
+      524,
+      "Em"
+    ],
+    [
+      530,
+      "raças"
+    ],
+    [
+      544,
+      "como"
+    ],
+    [
+      555,
+      "o"
+    ],
+    [
+      558,
+      "golden,"
+    ],
+    [
+      582,
+      "buscar"
+    ],
+    [
+      602,
+      "e"
+    ],
+    [
+      605,
+      "carregar"
+    ],
+    [
+      631,
+      "coisas"
+    ],
+    [
+      650,
+      "ainda"
+    ],
+    [
+      666,
+      "vem"
+    ],
+    [
+      676,
+      "no"
+    ],
+    [
+      683,
+      "instinto."
+    ],
+    [
+      721,
+      "E"
+    ],
+    [
+      724,
+      "ele"
+    ],
+    [
+      731,
+      "aprendeu"
+    ],
+    [
+      752,
+      "que,"
+    ],
+    [
+      760,
+      "com"
+    ],
+    [
+      769,
+      "algo"
+    ],
+    [
+      782,
+      "na"
+    ],
+    [
+      788,
+      "boca,"
+    ],
+    [
+      806,
+      "você"
+    ],
+    [
+      818,
+      "sempre"
+    ],
+    [
+      836,
+      "olha"
+    ],
+    [
+      849,
+      "e"
+    ],
+    [
+      852,
+      "conversa"
+    ],
+    [
+      876,
+      "com"
+    ],
+    [
+      885,
+      "ele."
+    ],
+    [
+      907,
+      "Então"
+    ],
+    [
+      919,
+      "faz"
+    ],
+    [
+      926,
+      "uma"
+    ],
+    [
+      933,
+      "festinha."
+    ],
+    [
+      959,
+      "Ele"
+    ],
+    [
+      967,
+      "está"
+    ],
+    [
+      978,
+      "dividindo"
+    ],
+    [
+      1002,
+      "a"
+    ],
+    [
+      1005,
+      "alegria"
+    ],
+    [
+      1024,
+      "dele"
+    ],
+    [
+      1034,
+      "com"
+    ],
+    [
+      1042,
+      "você."
+    ],
+    [
+      1066,
+      "O"
+    ],
+    [
+      1069,
+      "seu"
+    ],
+    [
+      1076,
+      "traz"
+    ],
+    [
+      1086,
+      "brinquedo,"
+    ],
+    [
+      1110,
+      "meia"
+    ],
+    [
+      1123,
+      "ou"
+    ],
+    [
+      1129,
+      "chinelo?"
+    ],
+    [
+      1159,
+      "Comenta,"
+    ],
+    [
+      1185,
+      "e"
+    ],
+    [
+      1189,
+      "segue"
+    ],
+    [
+      1209,
+      "o"
+    ],
+    [
+      1213,
+      "Cão"
+    ],
+    [
+      1225,
+      "Explicado!"
+    ]
+  ]
+}

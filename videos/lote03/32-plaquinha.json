@@ -1,0 +1,392 @@
+{
+  "modelo": "historia",
+  "titulo": "Faça isso antes da virada!",
+  "emoji": "🏷️",
+  "cenas": [
+    {
+      "cenario": "rua",
+      "pose": "empe",
+      "humor": "medo",
+      "balao": "❓"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "camera": "perto",
+      "balao": "📞"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "📸",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "empe",
+      "humor": "curioso",
+      "balao": "🔒",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "💾",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "mao"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "Na virada do ano, muitos cachorros fogem assustados com os fogos. O seu está preparado?",
+    "Hoje mesmo, coloque uma plaquinha na coleira com o seu telefone.",
+    "Tire fotos recentes dele, de frente e de lado.",
+    "Confira portões, janelas, e buracos no muro.",
+    "Se puder, coloque um microchip, e deixe o cadastro atualizado.",
+    "São poucos minutos, que podem trazer o seu melhor amigo de volta pra casa.",
+    "Compartilha, porque esse vídeo pode salvar um cachorro. E segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Faça isso antes da virada! 🏷️\n\nNa virada do ano, muitos cachorros fogem assustados com os fogos. O seu está preparado?\n\n🐾 Hoje mesmo, coloque uma plaquinha na coleira com o seu telefone.\n🐾 Tire fotos recentes dele, de frente e de lado.\n🐾 Confira portões, janelas, e buracos no muro.\n🐾 Se puder, coloque um microchip, e deixe o cadastro atualizado.\n🐾 São poucos minutos, que podem trazer o seu melhor amigo de volta pra casa.\n\nO seu já tem plaquinha de identificação? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/32-plaquinha.mp3",
+  "duracoes": [
+    213,
+    144,
+    125,
+    110,
+    143,
+    166,
+    200
+  ],
+  "palavras": [
+    [
+      1,
+      "Na"
+    ],
+    [
+      7,
+      "virada"
+    ],
+    [
+      26,
+      "do"
+    ],
+    [
+      32,
+      "ano,"
+    ],
+    [
+      42,
+      "muitos"
+    ],
+    [
+      56,
+      "cachorros"
+    ],
+    [
+      77,
+      "fogem"
+    ],
+    [
+      89,
+      "assustados"
+    ],
+    [
+      113,
+      "com"
+    ],
+    [
+      120,
+      "os"
+    ],
+    [
+      124,
+      "fogos."
+    ],
+    [
+      146,
+      "O"
+    ],
+    [
+      149,
+      "seu"
+    ],
+    [
+      159,
+      "está"
+    ],
+    [
+      173,
+      "preparado?"
+    ],
+    [
+      215,
+      "Hoje"
+    ],
+    [
+      227,
+      "mesmo,"
+    ],
+    [
+      248,
+      "coloque"
+    ],
+    [
+      261,
+      "uma"
+    ],
+    [
+      266,
+      "plaquinha"
+    ],
+    [
+      283,
+      "na"
+    ],
+    [
+      287,
+      "coleira"
+    ],
+    [
+      299,
+      "com"
+    ],
+    [
+      305,
+      "o"
+    ],
+    [
+      307,
+      "seu"
+    ],
+    [
+      314,
+      "telefone."
+    ],
+    [
+      358,
+      "Tire"
+    ],
+    [
+      367,
+      "fotos"
+    ],
+    [
+      379,
+      "recentes"
+    ],
+    [
+      398,
+      "dele,"
+    ],
+    [
+      414,
+      "de"
+    ],
+    [
+      421,
+      "frente"
+    ],
+    [
+      444,
+      "e"
+    ],
+    [
+      447,
+      "de"
+    ],
+    [
+      455,
+      "lado."
+    ],
+    [
+      483,
+      "Confira"
+    ],
+    [
+      501,
+      "portões,"
+    ],
+    [
+      525,
+      "janelas,"
+    ],
+    [
+      541,
+      "e"
+    ],
+    [
+      544,
+      "buracos"
+    ],
+    [
+      564,
+      "no"
+    ],
+    [
+      570,
+      "muro."
+    ],
+    [
+      595,
+      "Se"
+    ],
+    [
+      601,
+      "puder,"
+    ],
+    [
+      622,
+      "coloque"
+    ],
+    [
+      636,
+      "um"
+    ],
+    [
+      640,
+      "microchip,"
+    ],
+    [
+      663,
+      "e"
+    ],
+    [
+      665,
+      "deixe"
+    ],
+    [
+      678,
+      "o"
+    ],
+    [
+      680,
+      "cadastro"
+    ],
+    [
+      700,
+      "atualizado."
+    ],
+    [
+      737,
+      "São"
+    ],
+    [
+      746,
+      "poucos"
+    ],
+    [
+      762,
+      "minutos,"
+    ],
+    [
+      786,
+      "que"
+    ],
+    [
+      792,
+      "podem"
+    ],
+    [
+      802,
+      "trazer"
+    ],
+    [
+      813,
+      "o"
+    ],
+    [
+      815,
+      "seu"
+    ],
+    [
+      821,
+      "melhor"
+    ],
+    [
+      833,
+      "amigo"
+    ],
+    [
+      843,
+      "de"
+    ],
+    [
+      849,
+      "volta"
+    ],
+    [
+      866,
+      "pra"
+    ],
+    [
+      876,
+      "casa."
+    ],
+    [
+      902,
+      "Compartilha,"
+    ],
+    [
+      937,
+      "porque"
+    ],
+    [
+      949,
+      "esse"
+    ],
+    [
+      957,
+      "vídeo"
+    ],
+    [
+      967,
+      "pode"
+    ],
+    [
+      975,
+      "salvar"
+    ],
+    [
+      987,
+      "um"
+    ],
+    [
+      991,
+      "cachorro."
+    ],
+    [
+      1015,
+      "E"
+    ],
+    [
+      1019,
+      "segue"
+    ],
+    [
+      1036,
+      "o"
+    ],
+    [
+      1039,
+      "Cão"
+    ],
+    [
+      1049,
+      "Explicado!"
+    ]
+  ]
+}

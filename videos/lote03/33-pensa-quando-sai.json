@@ -1,0 +1,428 @@
+{
+  "modelo": "historia",
+  "titulo": "O que ele pensa quando você sai",
+  "emoji": "💭",
+  "cenas": [
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "triste"
+    },
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "curioso",
+      "camera": "perto",
+      "balao": "🚪"
+    },
+    {
+      "cenario": "porta",
+      "pose": "deitado",
+      "humor": "triste",
+      "balao": "⏰"
+    },
+    {
+      "cenario": "sala",
+      "pose": "dormindo",
+      "humor": "dormindo",
+      "fx": "zzz"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "surpreso",
+      "balao": "🔑"
+    },
+    {
+      "cenario": "portaaberta",
+      "pose": "correndo",
+      "humor": "feliz",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "mao"
+    }
+  ],
+  "narracao": [
+    "Se o seu cachorro falasse, o dia dele sozinho em casa seria mais ou menos assim.",
+    "Oito horas. O humano saiu. Deve voltar em um minuto.",
+    "Oito e cinco. Acho que ele me esqueceu pra sempre.",
+    "Nove horas. Já que é assim, vou dormir no sofá proibido.",
+    "Seis da tarde. Esse barulho! É a chave! É o meu humano!",
+    "Ele voltou! Melhor dia da minha vida! Igualzinho a ontem!",
+    "Pra você são algumas horas. Pra ele, é o dia todo. Dá um abraço nele, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "O que ele pensa quando você sai 💭\n\nSe o seu cachorro falasse, o dia dele sozinho em casa seria mais ou menos assim.\n\n🐾 Oito horas. O humano saiu. Deve voltar em um minuto.\n🐾 Oito e cinco. Acho que ele me esqueceu pra sempre.\n🐾 Nove horas. Já que é assim, vou dormir no sofá proibido.\n🐾 Seis da tarde. Esse barulho! É a chave! É o meu humano!\n🐾 Ele voltou! Melhor dia da minha vida! Igualzinho a ontem!\n\nO que o seu faz quando você sai? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/33-pensa-quando-sai.mp3",
+  "duracoes": [
+    181,
+    151,
+    118,
+    142,
+    137,
+    146,
+    238
+  ],
+  "palavras": [
+    [
+      0,
+      "Se"
+    ],
+    [
+      3,
+      "o"
+    ],
+    [
+      5,
+      "seu"
+    ],
+    [
+      12,
+      "cachorro"
+    ],
+    [
+      31,
+      "falasse,"
+    ],
+    [
+      53,
+      "o"
+    ],
+    [
+      56,
+      "dia"
+    ],
+    [
+      64,
+      "dele"
+    ],
+    [
+      75,
+      "sozinho"
+    ],
+    [
+      93,
+      "em"
+    ],
+    [
+      99,
+      "casa"
+    ],
+    [
+      109,
+      "seria"
+    ],
+    [
+      123,
+      "mais"
+    ],
+    [
+      136,
+      "ou"
+    ],
+    [
+      141,
+      "menos"
+    ],
+    [
+      156,
+      "assim."
+    ],
+    [
+      184,
+      "Oito"
+    ],
+    [
+      196,
+      "horas."
+    ],
+    [
+      218,
+      "O"
+    ],
+    [
+      221,
+      "humano"
+    ],
+    [
+      238,
+      "saiu."
+    ],
+    [
+      259,
+      "Deve"
+    ],
+    [
+      272,
+      "voltar"
+    ],
+    [
+      291,
+      "em"
+    ],
+    [
+      297,
+      "um"
+    ],
+    [
+      303,
+      "minuto."
+    ],
+    [
+      334,
+      "Oito"
+    ],
+    [
+      348,
+      "e"
+    ],
+    [
+      351,
+      "cinco."
+    ],
+    [
+      376,
+      "Acho"
+    ],
+    [
+      385,
+      "que"
+    ],
+    [
+      392,
+      "ele"
+    ],
+    [
+      398,
+      "me"
+    ],
+    [
+      403,
+      "esqueceu"
+    ],
+    [
+      421,
+      "pra"
+    ],
+    [
+      428,
+      "sempre."
+    ],
+    [
+      454,
+      "Nove"
+    ],
+    [
+      468,
+      "horas."
+    ],
+    [
+      491,
+      "Já"
+    ],
+    [
+      496,
+      "que"
+    ],
+    [
+      503,
+      "é"
+    ],
+    [
+      506,
+      "assim,"
+    ],
+    [
+      519,
+      "vou"
+    ],
+    [
+      527,
+      "dormir"
+    ],
+    [
+      543,
+      "no"
+    ],
+    [
+      549,
+      "sofá"
+    ],
+    [
+      559,
+      "proibido."
+    ],
+    [
+      594,
+      "Seis"
+    ],
+    [
+      604,
+      "da"
+    ],
+    [
+      609,
+      "tarde."
+    ],
+    [
+      623,
+      "Esse"
+    ],
+    [
+      631,
+      "barulho!"
+    ],
+    [
+      653,
+      "É"
+    ],
+    [
+      656,
+      "a"
+    ],
+    [
+      659,
+      "chave!"
+    ],
+    [
+      677,
+      "É"
+    ],
+    [
+      681,
+      "o"
+    ],
+    [
+      685,
+      "meu"
+    ],
+    [
+      696,
+      "humano!"
+    ],
+    [
+      732,
+      "Ele"
+    ],
+    [
+      740,
+      "voltou!"
+    ],
+    [
+      767,
+      "Melhor"
+    ],
+    [
+      780,
+      "dia"
+    ],
+    [
+      787,
+      "da"
+    ],
+    [
+      791,
+      "minha"
+    ],
+    [
+      802,
+      "vida!"
+    ],
+    [
+      814,
+      "Igualzinho"
+    ],
+    [
+      844,
+      "a"
+    ],
+    [
+      847,
+      "ontem!"
+    ],
+    [
+      876,
+      "Pra"
+    ],
+    [
+      882,
+      "você"
+    ],
+    [
+      891,
+      "são"
+    ],
+    [
+      898,
+      "algumas"
+    ],
+    [
+      913,
+      "horas."
+    ],
+    [
+      931,
+      "Pra"
+    ],
+    [
+      939,
+      "ele,"
+    ],
+    [
+      949,
+      "é"
+    ],
+    [
+      952,
+      "o"
+    ],
+    [
+      955,
+      "dia"
+    ],
+    [
+      966,
+      "todo."
+    ],
+    [
+      991,
+      "Dá"
+    ],
+    [
+      996,
+      "um"
+    ],
+    [
+      1002,
+      "abraço"
+    ],
+    [
+      1019,
+      "nele,"
+    ],
+    [
+      1031,
+      "e"
+    ],
+    [
+      1034,
+      "segue"
+    ],
+    [
+      1050,
+      "o"
+    ],
+    [
+      1053,
+      "Cão"
+    ],
+    [
+      1063,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "modelo": "historia",
+  "titulo": "Seu cachorro tem ansiedade?",
+  "emoji": "😰",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "medo"
+    },
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "medo",
+      "fx": "latido",
+      "placa": "Chora quando você sai",
+      "numero": "1"
+    },
+    {
+      "cenario": "sala",
+      "pose": "andando",
+      "humor": "medo",
+      "placa": "Não para quieto",
+      "numero": "2"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "triste",
+      "placa": "Se lambe demais",
+      "numero": "3"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "placa": "Ofega sem calor",
+      "numero": "4"
+    },
+    {
+      "cenario": "parque",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando",
+      "balao": "🧩",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "normal"
+    }
+  ],
+  "narracao": [
+    "Como saber se o seu cachorro tem ansiedade? Repare nesses sinais.",
+    "Um: chora, late ou destrói coisas só quando fica sozinho.",
+    "Dois: anda de um lado pro outro, e não consegue relaxar.",
+    "Três: lambe as patas sem parar, até machucar.",
+    "Quatro: fica ofegante ou tremendo, mesmo sem calor e sem exercício.",
+    "Rotina, passeio com cheiradas e brinquedos de roer ajudam bastante.",
+    "Se ele tem vários desses sinais, fale com um veterinário. Salva, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Seu cachorro tem ansiedade? 😰\n\nComo saber se o seu cachorro tem ansiedade? Repare nesses sinais.\n\n🐾 Um: chora, late ou destrói coisas só quando fica sozinho.\n🐾 Dois: anda de um lado pro outro, e não consegue relaxar.\n🐾 Três: lambe as patas sem parar, até machucar.\n🐾 Quatro: fica ofegante ou tremendo, mesmo sem calor e sem exercício.\n🐾 Rotina, passeio com cheiradas e brinquedos de roer ajudam bastante.\n\nQuantos desses sinais o seu tem? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/27-ansiedade.mp3",
+  "duracoes": [
+    149,
+    169,
+    148,
+    136,
+    188,
+    173,
+    240
+  ],
+  "palavras": [
+    [
+      0,
+      "Como"
+    ],
+    [
+      6,
+      "saber"
+    ],
+    [
+      16,
+      "se"
+    ],
+    [
+      21,
+      "o"
+    ],
+    [
+      23,
+      "seu"
+    ],
+    [
+      29,
+      "cachorro"
+    ],
+    [
+      45,
+      "tem"
+    ],
+    [
+      51,
+      "ansiedade?"
+    ],
+    [
+      81,
+      "Repare"
+    ],
+    [
+      100,
+      "nesses"
+    ],
+    [
+      120,
+      "sinais."
+    ],
+    [
+      152,
+      "Um:"
+    ],
+    [
+      175,
+      "chora,"
+    ],
+    [
+      204,
+      "late"
+    ],
+    [
+      215,
+      "ou"
+    ],
+    [
+      221,
+      "destrói"
+    ],
+    [
+      240,
+      "coisas"
+    ],
+    [
+      257,
+      "só"
+    ],
+    [
+      262,
+      "quando"
+    ],
+    [
+      279,
+      "fica"
+    ],
+    [
+      290,
+      "sozinho."
+    ],
+    [
+      322,
+      "Dois:"
+    ],
+    [
+      348,
+      "anda"
+    ],
+    [
+      358,
+      "de"
+    ],
+    [
+      363,
+      "um"
+    ],
+    [
+      367,
+      "lado"
+    ],
+    [
+      377,
+      "pro"
+    ],
+    [
+      384,
+      "outro,"
+    ],
+    [
+      398,
+      "e"
+    ],
+    [
+      400,
+      "não"
+    ],
+    [
+      409,
+      "consegue"
+    ],
+    [
+      432,
+      "relaxar."
+    ],
+    [
+      466,
+      "Três:"
+    ],
+    [
+      496,
+      "lambe"
+    ],
+    [
+      507,
+      "as"
+    ],
+    [
+      512,
+      "patas"
+    ],
+    [
+      523,
+      "sem"
+    ],
+    [
+      530,
+      "parar,"
+    ],
+    [
+      545,
+      "até"
+    ],
+    [
+      557,
+      "machucar."
+    ],
+    [
+      603,
+      "Quatro:"
+    ],
+    [
+      637,
+      "fica"
+    ],
+    [
+      647,
+      "ofegante"
+    ],
+    [
+      668,
+      "ou"
+    ],
+    [
+      673,
+      "tremendo,"
+    ],
+    [
+      696,
+      "mesmo"
+    ],
+    [
+      712,
+      "sem"
+    ],
+    [
+      721,
+      "calor"
+    ],
+    [
+      737,
+      "e"
+    ],
+    [
+      740,
+      "sem"
+    ],
+    [
+      749,
+      "exercício."
+    ],
+    [
+      790,
+      "Rotina,"
+    ],
+    [
+      816,
+      "passeio"
+    ],
+    [
+      834,
+      "com"
+    ],
+    [
+      841,
+      "cheiradas"
+    ],
+    [
+      864,
+      "e"
+    ],
+    [
+      866,
+      "brinquedos"
+    ],
+    [
+      892,
+      "de"
+    ],
+    [
+      897,
+      "roer"
+    ],
+    [
+      907,
+      "ajudam"
+    ],
+    [
+      923,
+      "bastante."
+    ],
+    [
+      966,
+      "Se"
+    ],
+    [
+      971,
+      "ele"
+    ],
+    [
+      978,
+      "tem"
+    ],
+    [
+      985,
+      "vários"
+    ],
+    [
+      999,
+      "desses"
+    ],
+    [
+      1014,
+      "sinais,"
+    ],
+    [
+      1033,
+      "fale"
+    ],
+    [
+      1044,
+      "com"
+    ],
+    [
+      1052,
+      "um"
+    ],
+    [
+      1057,
+      "veterinário."
+    ],
+    [
+      1098,
+      "Salva,"
+    ],
+    [
+      1121,
+      "e"
+    ],
+    [
+      1124,
+      "segue"
+    ],
+    [
+      1140,
+      "o"
+    ],
+    [
+      1144,
+      "Cão"
+    ],
+    [
+      1154,
+      "Explicado!"
+    ]
+  ]
+}

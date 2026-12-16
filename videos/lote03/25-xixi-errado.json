@@ -1,0 +1,419 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele faz xixi na sala?",
+  "emoji": "💦",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "triste",
+      "itens": [
+        "💦"
+      ]
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "camera": "perto",
+      "balao": "😡"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "curioso",
+      "fx": "cheiro",
+      "balao": "👃"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "normal",
+      "balao": "🧴",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "⏰",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "feliz",
+      "tutor": "mao",
+      "balao": "🍪",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "curioso"
+    }
+  ],
+  "narracao": [
+    "Ele fez xixi no lugar errado. Mas não foi por vingança.",
+    "Aquela cara de culpado é só medo da sua bronca.",
+    "Ele volta no mesmo lugar, porque ainda sente o cheiro, mesmo depois que você limpou.",
+    "Use um produto que elimina o odor de xixi, e evite os que têm amônia.",
+    "Leve ele ao lugar certo depois de acordar, comer e brincar.",
+    "Acertou? Faça uma festa na mesma hora.",
+    "E se ele sempre acertou e começou a errar, procure o veterinário. Segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Por que ele faz xixi na sala? 💦\n\nEle fez xixi no lugar errado. Mas não foi por vingança.\n\n🐾 Aquela cara de culpado é só medo da sua bronca.\n🐾 Ele volta no mesmo lugar, porque ainda sente o cheiro, mesmo depois que você limpou.\n🐾 Use um produto que elimina o odor de xixi, e evite os que têm amônia.\n🐾 Leve ele ao lugar certo depois de acordar, comer e brincar.\n🐾 Acertou? Faça uma festa na mesma hora.\n\nOnde o seu faz xixi errado? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/25-xixi-errado.mp3",
+  "duracoes": [
+    135,
+    111,
+    195,
+    164,
+    138,
+    99,
+    226
+  ],
+  "palavras": [
+    [
+      0,
+      "Ele"
+    ],
+    [
+      8,
+      "fez"
+    ],
+    [
+      15,
+      "xixi"
+    ],
+    [
+      25,
+      "no"
+    ],
+    [
+      30,
+      "lugar"
+    ],
+    [
+      43,
+      "errado."
+    ],
+    [
+      66,
+      "Mas"
+    ],
+    [
+      75,
+      "não"
+    ],
+    [
+      84,
+      "foi"
+    ],
+    [
+      92,
+      "por"
+    ],
+    [
+      101,
+      "vingança."
+    ],
+    [
+      137,
+      "Aquela"
+    ],
+    [
+      153,
+      "cara"
+    ],
+    [
+      163,
+      "de"
+    ],
+    [
+      168,
+      "culpado"
+    ],
+    [
+      185,
+      "é"
+    ],
+    [
+      188,
+      "só"
+    ],
+    [
+      193,
+      "medo"
+    ],
+    [
+      203,
+      "da"
+    ],
+    [
+      210,
+      "sua"
+    ],
+    [
+      218,
+      "bronca."
+    ],
+    [
+      248,
+      "Ele"
+    ],
+    [
+      256,
+      "volta"
+    ],
+    [
+      269,
+      "no"
+    ],
+    [
+      274,
+      "mesmo"
+    ],
+    [
+      287,
+      "lugar,"
+    ],
+    [
+      305,
+      "porque"
+    ],
+    [
+      318,
+      "ainda"
+    ],
+    [
+      329,
+      "sente"
+    ],
+    [
+      340,
+      "o"
+    ],
+    [
+      342,
+      "cheiro,"
+    ],
+    [
+      368,
+      "mesmo"
+    ],
+    [
+      381,
+      "depois"
+    ],
+    [
+      397,
+      "que"
+    ],
+    [
+      404,
+      "você"
+    ],
+    [
+      415,
+      "limpou."
+    ],
+    [
+      443,
+      "Use"
+    ],
+    [
+      450,
+      "um"
+    ],
+    [
+      455,
+      "produto"
+    ],
+    [
+      470,
+      "que"
+    ],
+    [
+      477,
+      "elimina"
+    ],
+    [
+      493,
+      "o"
+    ],
+    [
+      496,
+      "odor"
+    ],
+    [
+      505,
+      "de"
+    ],
+    [
+      511,
+      "xixi,"
+    ],
+    [
+      533,
+      "e"
+    ],
+    [
+      536,
+      "evite"
+    ],
+    [
+      552,
+      "os"
+    ],
+    [
+      558,
+      "que"
+    ],
+    [
+      567,
+      "têm"
+    ],
+    [
+      576,
+      "amônia."
+    ],
+    [
+      608,
+      "Leve"
+    ],
+    [
+      616,
+      "ele"
+    ],
+    [
+      622,
+      "ao"
+    ],
+    [
+      627,
+      "lugar"
+    ],
+    [
+      637,
+      "certo"
+    ],
+    [
+      648,
+      "depois"
+    ],
+    [
+      660,
+      "de"
+    ],
+    [
+      664,
+      "acordar,"
+    ],
+    [
+      686,
+      "comer"
+    ],
+    [
+      704,
+      "e"
+    ],
+    [
+      708,
+      "brincar."
+    ],
+    [
+      746,
+      "Acertou?"
+    ],
+    [
+      776,
+      "Faça"
+    ],
+    [
+      785,
+      "uma"
+    ],
+    [
+      792,
+      "festa"
+    ],
+    [
+      804,
+      "na"
+    ],
+    [
+      809,
+      "mesma"
+    ],
+    [
+      821,
+      "hora."
+    ],
+    [
+      844,
+      "E"
+    ],
+    [
+      846,
+      "se"
+    ],
+    [
+      850,
+      "ele"
+    ],
+    [
+      857,
+      "sempre"
+    ],
+    [
+      871,
+      "acertou"
+    ],
+    [
+      887,
+      "e"
+    ],
+    [
+      889,
+      "começou"
+    ],
+    [
+      905,
+      "a"
+    ],
+    [
+      909,
+      "errar,"
+    ],
+    [
+      932,
+      "procure"
+    ],
+    [
+      950,
+      "o"
+    ],
+    [
+      953,
+      "veterinário."
+    ],
+    [
+      988,
+      "Segue"
+    ],
+    [
+      1004,
+      "o"
+    ],
+    [
+      1007,
+      "Cão"
+    ],
+    [
+      1016,
+      "Explicado!"
+    ]
+  ]
+}

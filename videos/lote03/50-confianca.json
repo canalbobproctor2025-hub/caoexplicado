@@ -1,0 +1,346 @@
+{
+  "modelo": "historia",
+  "titulo": "5 provas de que ele confia em você",
+  "emoji": "🤝",
+  "cenas": [
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "amor",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "dormindo",
+      "humor": "dormindo",
+      "fx": "zzz",
+      "placa": "Dorme pesado do seu lado",
+      "numero": "1"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz",
+      "tutor": "pernas",
+      "itens": [
+        "🥣"
+      ],
+      "placa": "Come tranquilo perto de você",
+      "numero": "2"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "normal",
+      "tutor": "mao",
+      "placa": "Deixa mexer nas patas",
+      "numero": "3"
+    },
+    {
+      "cenario": "fogos",
+      "pose": "sentado",
+      "humor": "medo",
+      "tutor": "pernas",
+      "placa": "Corre pra você no susto",
+      "numero": "4"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "correndo",
+      "humor": "feliz",
+      "balao": "📣",
+      "placa": "Volta quando você chama",
+      "numero": "5"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "O seu cachorro confia em você de verdade? Conta quantos sinais ele dá.",
+    "Um: ele dorme profundamente do seu lado.",
+    "Dois: come tranquilo, com você por perto.",
+    "Três: deixa você mexer nas patas e nas orelhas.",
+    "Quatro: quando se assusta, corre pra perto de você.",
+    "E cinco: volta, quando você chama.",
+    "Comenta de um a cinco quantos o seu faz, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "5 provas de que ele confia em você 🤝\n\nO seu cachorro confia em você de verdade? Conta quantos sinais ele dá.\n\n🐾 Um: ele dorme profundamente do seu lado.\n🐾 Dois: come tranquilo, com você por perto.\n🐾 Três: deixa você mexer nas patas e nas orelhas.\n🐾 Quatro: quando se assusta, corre pra perto de você.\n🐾 E cinco: volta, quando você chama.\n\nQuantos sinais o seu faz? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/50-confianca.mp3",
+  "duracoes": [
+    172,
+    105,
+    124,
+    115,
+    130,
+    102,
+    166
+  ],
+  "palavras": [
+    [
+      1,
+      "O"
+    ],
+    [
+      4,
+      "seu"
+    ],
+    [
+      12,
+      "cachorro"
+    ],
+    [
+      32,
+      "confia"
+    ],
+    [
+      48,
+      "em"
+    ],
+    [
+      53,
+      "você"
+    ],
+    [
+      63,
+      "de"
+    ],
+    [
+      68,
+      "verdade?"
+    ],
+    [
+      99,
+      "Conta"
+    ],
+    [
+      113,
+      "quantos"
+    ],
+    [
+      133,
+      "sinais"
+    ],
+    [
+      149,
+      "ele"
+    ],
+    [
+      157,
+      "dá."
+    ],
+    [
+      176,
+      "Um:"
+    ],
+    [
+      199,
+      "ele"
+    ],
+    [
+      206,
+      "dorme"
+    ],
+    [
+      218,
+      "profundamente"
+    ],
+    [
+      247,
+      "do"
+    ],
+    [
+      252,
+      "seu"
+    ],
+    [
+      259,
+      "lado."
+    ],
+    [
+      281,
+      "Dois:"
+    ],
+    [
+      313,
+      "come"
+    ],
+    [
+      322,
+      "tranquilo,"
+    ],
+    [
+      342,
+      "com"
+    ],
+    [
+      352,
+      "você"
+    ],
+    [
+      364,
+      "por"
+    ],
+    [
+      374,
+      "perto."
+    ],
+    [
+      402,
+      "Três:"
+    ],
+    [
+      425,
+      "deixa"
+    ],
+    [
+      437,
+      "você"
+    ],
+    [
+      447,
+      "mexer"
+    ],
+    [
+      459,
+      "nas"
+    ],
+    [
+      466,
+      "patas"
+    ],
+    [
+      478,
+      "e"
+    ],
+    [
+      480,
+      "nas"
+    ],
+    [
+      487,
+      "orelhas."
+    ],
+    [
+      517,
+      "Quatro:"
+    ],
+    [
+      546,
+      "quando"
+    ],
+    [
+      559,
+      "se"
+    ],
+    [
+      563,
+      "assusta,"
+    ],
+    [
+      584,
+      "corre"
+    ],
+    [
+      598,
+      "pra"
+    ],
+    [
+      606,
+      "perto"
+    ],
+    [
+      620,
+      "de"
+    ],
+    [
+      626,
+      "você."
+    ],
+    [
+      649,
+      "E"
+    ],
+    [
+      653,
+      "cinco:"
+    ],
+    [
+      681,
+      "volta,"
+    ],
+    [
+      697,
+      "quando"
+    ],
+    [
+      713,
+      "você"
+    ],
+    [
+      724,
+      "chama."
+    ],
+    [
+      750,
+      "Comenta"
+    ],
+    [
+      766,
+      "de"
+    ],
+    [
+      771,
+      "um"
+    ],
+    [
+      775,
+      "a"
+    ],
+    [
+      778,
+      "cinco"
+    ],
+    [
+      789,
+      "quantos"
+    ],
+    [
+      806,
+      "o"
+    ],
+    [
+      808,
+      "seu"
+    ],
+    [
+      817,
+      "faz,"
+    ],
+    [
+      836,
+      "e"
+    ],
+    [
+      839,
+      "segue"
+    ],
+    [
+      855,
+      "o"
+    ],
+    [
+      858,
+      "Cão"
+    ],
+    [
+      868,
+      "Explicado!"
+    ]
+  ]
+}

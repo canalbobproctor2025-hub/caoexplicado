@@ -1,0 +1,466 @@
+# Lote 03 — modelo "historia" (o mascote vive a cena). Produzir com: python scripts/historias.py
+# = slug | emoji | título da capa e da 1ª cena | pergunta da legenda
+# cenario pose humor [opções] | frase falada (1 por cena)
+# opções: b=emoji (balão) b=emoji+ok / +no · i=emoji,emoji · fx=coracoes|notas|estrelas|latido|zzz|poeira|gotas|cheiro
+#         t=mao|pernas|andando · r=raça · d=raça do 2º cão · perto · p=Texto_da_placa · n=número
+
+# ---------------- 24/12
+= ceia-natal | 🍗 | O perigo escondido na ceia | O seu já ficou pidão embaixo da mesa na ceia?
+natal sentado curioso i=🍗 | Cuidado! A ceia de Natal pode mandar o seu cachorro pro veterinário.
+natal sentado feliz perto b=🍖 | Ele vai fazer aquela carinha de pidão, e alguém da família vai querer dar um pedacinho.
+cozinha sentado surpreso b=🦴+no | Mas osso cozido quebra em lascas, e pode machucar por dentro.
+cozinha empe triste i=🧅,🍇 | Cebola, alho e uva passa, que vão em quase todo prato, são tóxicos pra ele.
+natal deitado sono b=🍗+no | E a pele gordurosa do peru pode causar uma inflamação séria no pâncreas.
+cozinha sentado feliz b=🥕+ok t=mao | Quer agradar? Separe um pouco de carne magra e cenoura, cozidas sem tempero nenhum.
+natal sentado amor fx=coracoes | Manda esse vídeo no grupo da família antes da ceia, e segue o Cão Explicado!
+
+= abraco | 🫂 | Por que ele se mete no abraço? | O seu também se mete no meio do abraço?
+sala empe curioso t=pernas | Você abraça alguém, e o seu cachorro se enfia bem no meio. Sabe por quê?
+sala sentado curioso perto b=🫂 | Pra nós, abraço é carinho. Mas cachorro não abraça cachorro.
+parque empe surpreso d=branco | Entre eles, ficar colado de frente, com as patas por cima, pode ser sinal de tensão.
+sala empe medo b=❓ | Então alguns ficam confusos, e tentam separar vocês pra acalmar a situação.
+sala sentado feliz b=🙋 | Outros só querem participar, porque aprenderam que ali rola atenção.
+sala sentado amor t=mao fx=coracoes | De um jeito ou de outro, ele está dizendo: eu também faço parte dessa família.
+sala sentado feliz fx=estrelas | Marca quem sempre é interrompido no abraço, e segue o Cão Explicado!
+
+= porta | 🚪 | Por que ele dorme na porta? | Onde o seu cachorro gosta de dormir?
+porta dormindo dormindo fx=zzz | O seu cachorro dorme encostado na porta? Isso diz muito sobre ele.
+porta deitado normal perto | Ele tem cama, tem sofá, tem tapete. E mesmo assim escolhe aquele cantinho.
+porta deitado curioso b=👃 | Pela fresta entram os cheiros e os sons de tudo o que acontece do outro lado.
+noite deitado sono b=👂 | Dali, ele percebe qualquer movimento antes de todo mundo da casa.
+porta deitado feliz b=👣 | E se a porta é a do seu quarto, é o lugar mais perto de você que ele conseguiu.
+portaaberta empe amor fx=coracoes | Assim, ninguém entra, e você não sai, sem ele saber.
+porta sentado feliz t=mao | Se o seu dorme na porta, comenta: guardião! E segue o Cão Explicado!
+
+= beijo-cabeca | 💋 | O que ele sente com seu beijo? | O seu gosta de beijo ou foge?
+quarto sentado amor t=mao fx=coracoes | Você beija a cabeça do seu cachorro? Olha o que pode passar na cabecinha dele.
+quarto sentado surpreso perto b=⚠️ | No começo, um rosto chegando por cima pode parecer meio assustador.
+quarto sentado curioso b=👃 | Só que aí ele sente o seu cheiro.
+roxo sentado feliz b=🧠 | Cientistas viram que o cheiro do tutor ativa a área de recompensa do cérebro do cão.
+quarto sentado sono | Se ele vira o rosto, lambe o focinho ou fica duro, é o jeito dele de pedir espaço.
+quarto deitado feliz t=mao fx=coracoes | Mas se ele relaxa e se encosta em você, o beijo foi aprovado.
+quarto sentado amor | Dá um beijo no seu agora, conta a reação dele, e segue o Cão Explicado!
+
+= arvore-natal | 🎄 | Ele quer derrubar a árvore! | A sua árvore de Natal sobreviveu esse ano?
+natal empe surpreso | Pra você, é uma árvore de Natal. Pro seu cachorro, é um parque de diversões.
+natal sentado curioso perto b=🌲 | Pensa bem: você trouxe uma árvore pra dentro de casa, cheia de bolinhas penduradas.
+natal convite feliz i=🔴,🎁 | Brilha, balança e tem cheiro novo. Ele só quer brincar.
+natal empe medo b=⚡+no | O perigo são os fios do pisca pisca, e os enfeites de vidro que quebram na boca.
+natal sentado curioso b=⬆️+ok | Então prenda bem a base, e coloque os enfeites frágeis lá no alto.
+natal deitado feliz i=🦴 | Esconda os fios, e deixe um brinquedo só dele por perto.
+natal sentado feliz fx=estrelas | Feliz Natal pra você e pro seu cachorro! Segue o Cão Explicado!
+
+# ---------------- 25/12
+= traz-brinquedo | 🧸 | Por que ele te traz um presente? | O que o seu cachorro te traz quando você chega?
+portaaberta correndo feliz i=🧸 | Você chega em casa, e ele aparece com um brinquedo na boca. Não é por acaso.
+sala empe feliz perto b=🎁 | Ele ficou tão animado em te ver que precisa fazer alguma coisa com essa emoção.
+sala girando feliz fx=estrelas | Segurar um objeto ajuda muitos cães a descarregar a empolgação.
+antigo andando normal r=golden b=🦆 | Em raças como o golden, buscar e carregar coisas ainda vem no instinto.
+sala sentado curioso i=🧦 b=👀 | E ele aprendeu que, com algo na boca, você sempre olha e conversa com ele.
+sala sentado amor t=mao fx=coracoes | Então faz uma festinha. Ele está dividindo a alegria dele com você.
+sala sentado feliz i=🧸,👟 | O seu traz brinquedo, meia ou chinelo? Comenta, e segue o Cão Explicado!
+
+= bolinha | 🥎 | Pega a bola, mas não solta! | O seu devolve a bolinha ou foge com ela?
+quintal correndo feliz i=🥎 | Ele traz a bolinha, e quando você vai pegar, sai correndo. Que folgado, né?
+quintal convite feliz perto b=😜 | É que, pra ele, a melhor parte não é buscar. É você correndo atrás.
+quintal correndo feliz fx=poeira | Cada vez que você tenta tomar a bola, a brincadeira fica ainda mais divertida.
+quintal empe curioso i=🥎,🥎 b=💡 | Quer que ele solte? Use duas bolinhas iguais.
+quintal sentado curioso t=pernas | Mostre a segunda e fique parado. Quando ele largar a primeira, jogue a outra na hora.
+quintal sentado feliz b=🥎+ok | Assim ele aprende que soltar faz a diversão continuar.
+quintal convite feliz | Marca o dono de um fujão de bolinha, e segue o Cão Explicado!
+
+= cama-tutor | 🛏️ | Por que ele quer a sua cama? | O seu dorme na sua cama?
+noite empe curioso | Toda noite é igual: ele deixa a caminha dele, e vem procurar você.
+antigo deitado sono r=lobo d=lobo | Na natureza, a família dorme junta, porque é mais quente e mais seguro.
+noite deitado feliz perto b=❤️ | Pro seu cachorro, essa família é você.
+noite deitado amor b=👃 | A sua cama tem o seu cheiro mais forte, e isso acalma.
+quarto deitado normal b=🦟+ok | Pode dormir junto? Se ele estiver limpo, vacinado e sem pulgas, é uma escolha sua.
+quarto sentado curioso b=🛏️ | Só combine uma regra, e siga sempre a mesma. Um dia pode, outro não, é que confunde.
+noite dormindo dormindo fx=zzz | Quem manda na sua cama, você ou ele? Comenta, e segue o Cão Explicado!
+
+= cheira-chegada | 👃 | Ele descobre onde você foi! | O seu te investiga quando você chega?
+portaaberta empe curioso t=pernas | Quando você chega em casa, o seu cachorro lê o seu dia inteiro em segundos.
+sala empe curioso perto b=👃 fx=cheiro | Aquela cheirada na sua roupa é uma investigação completa.
+rua sentado curioso b=🍔 | Ele percebe que você comeu, que andou na rua, e que encontrou gente diferente.
+sala sentado surpreso b=🐕 | E se você fez carinho em outro cachorro, sim, ele descobre.
+roxo sentado curioso b=😰 | Estudos mostram que cães distinguem até o cheiro do suor de uma pessoa estressada.
+sala empe feliz t=mao fx=coracoes | Então, da próxima vez, espere ele terminar. É o jeito dele de perguntar como foi o seu dia.
+sala sentado bravo | O seu já descobriu uma traição? Conta aqui, e segue o Cão Explicado!
+
+= te-observa | 👀 | Por que ele fica te encarando? | O que o seu quer quando te encara?
+sala sentado curioso perto | Você está quieto, olha pro lado, e lá está ele te encarando. O que ele quer?
+cozinha sentado feliz b=🍪 | Às vezes é simples: ele sabe que dali pode sair comida.
+sala sentado normal b=🧠 | Mas cachorros são especialistas em ler gente. Ele procura pistas do que você vai fazer.
+porta empe feliz i=👟 b=🦮 | Pegou o tênis? Ele já sabe que tem passeio.
+sala deitado amor fx=coracoes | E um olhar calmo, com o corpo relaxado, é puro vínculo entre vocês dois.
+quintal empe bravo b=⚠️ | Só cuidado com olhar fixo e corpo duro. Aí é aviso, e é melhor dar espaço.
+sala sentado feliz | O seu está te olhando agora? Confere, comenta, e segue o Cão Explicado!
+
+# ---------------- 26/12
+= segue-banheiro | 🚽 | Ele te segue até no banheiro! | O seu te segue até no banheiro?
+banheiro sentado curioso | Nem no banheiro você tem paz, né? O seu cachorro vai atrás de você em todo lugar.
+sala andando feliz t=andando | Você levanta, ele levanta. Você para, ele para.
+sala sentado amor perto fx=coracoes | Você é a base segura dele. Perto de você, ele se sente protegido.
+cozinha andando curioso b=🍖 | E tem a curiosidade: vai que você está indo pra cozinha!
+porta sentado triste b=⏰ | Agora, se ele chora e se desespera quando a porta fecha, pode ser ansiedade.
+sala deitado feliz i=🦴 b=⏱️+ok | Aí vale treinar momentos curtinhos longe, com um brinquedo gostoso.
+banheiro sentado feliz | Se você nunca mais foi sozinho ao banheiro, comenta: eu! E segue o Cão Explicado!
+
+= para-e-olha | 🦮 | Por que ele para e te olha? | O seu olha pra trás no passeio?
+parque andando feliz t=andando | No meio do passeio, o seu cachorro para, vira, e olha pra você. Já reparou?
+parque empe curioso perto | Parece coincidência. Mas é uma conversa silenciosa.
+parque empe normal b=❓ | Ele está conferindo: você ainda está aí? Está tudo bem? Pra onde a gente vai?
+roxo sentado amor b=🧪 | Um estudo japonês viu que trocas de olhar aumentam a ocitocina, o hormônio do vínculo, nos dois.
+parque sentado feliz t=mao b=🍪+ok | Quando ele olhar, sorria, elogie, e de vez em quando dê um petisco.
+parque andando feliz t=andando | Com o tempo, ele vai prestar mais atenção em você do que na rua.
+parque sentado amor fx=coracoes | Salva esse vídeo pro próximo passeio, e segue o Cão Explicado!
+
+= escada-mordida | ⚠️ | Todo cão avisa antes de morder | Quais desses avisos você já viu?
+roxo sentado bravo | Cachorro quase nunca morde do nada. Ele sobe uma escada de avisos.
+sala sentado sono p=Boceja_e_lambe_o_focinho n=1 | Primeiro ele boceja, lambe o focinho e desvia o olhar.
+sala deitado medo p=Se_afasta n=2 | Depois vira o corpo, se encolhe, e tenta sair dali.
+sala empe surpreso p=Fica_congelado n=3 | Se ninguém entende, ele fica duro, parado, quase sem respirar.
+sala empe bravo p=Rosna fx=latido n=4 | Aí vem o rosnado, que é um aviso, e não falta de educação.
+quintal empe bravo p=Mostra_os_dentes n=5 | E por último, ele mostra os dentes.
+sala sentado normal b=🗣️+no | Nunca brigue com o rosnado. Pare e dê espaço. Quem perde o aviso, pode ganhar a mordida.
+sala sentado feliz | Compartilha com quem tem criança em casa, e segue o Cão Explicado!
+
+= barriga-pra-cima | 🙃 | Barriga pra cima é carinho? | O seu dorme de barriga pra cima?
+sala barriga feliz | Barriga pra cima nem sempre é pedido de carinho. Repare na diferença.
+sala barriga amor fx=coracoes | Corpo mole, boca aberta e rabo solto: pode coçar, que ele está adorando.
+quintal barriga medo b=✋ | Mas corpo duro, rabo encolhido e boca fechada querem dizer: por favor, não me machuque.
+sala barriga sono b=🥵 | Às vezes é só calor. A barriga tem pouco pelo, e ajuda a refrescar.
+noite barriga dormindo fx=zzz | E quando ele dorme assim do seu lado, é confiança total.
+sala barriga surpreso perto t=mao | Na dúvida, faça carinho por três segundos e pare. Se ele pedir mais, continue.
+sala barriga feliz | Posta uma foto do seu nessa pose e marca a gente. Segue o Cão Explicado!
+
+= pata-em-voce | 🐾 | Por que ele põe a pata em você? | O seu te dá a pata sem você pedir?
+sala sentado curioso t=mao | O seu cachorro põe a pata em você do nada? Ele está tentando te contar algo.
+sala sentado feliz perto b=🤲 | Quase sempre é: ei, não para o carinho!
+cozinha sentado curioso b=🥣 | Também pode ser o jeito dele de pedir comida, água, ou passeio.
+roxo sentado normal b=💡 | E funciona, porque toda vez que ele faz isso, você olha e responde.
+sala sentado medo b=😟 | Mas se vem com orelha baixa e bocejo, ele pode estar inseguro, buscando apoio.
+sala deitado amor t=mao fx=coracoes | E quando ele só encosta a patinha e relaxa, é companhia mesmo.
+sala sentado feliz | Pede a pata pro seu agora, comenta se ele deu, e segue o Cão Explicado!
+
+# ---------------- 27/12
+= puxa-guia | 🛷 | Seu cão virou um trenó? | Quem passeia com quem aí na sua casa?
+rua correndo feliz t=andando | Se o seu cachorro te arrasta no passeio, é porque puxar funciona.
+parque empe curioso perto b=🌳 | Pensa na cabeça dele: eu puxo, e chego mais rápido na árvore.
+parque sentado curioso t=pernas p=Puxou?_Pare n=1 | Então faça assim. Puxou? Vire uma estátua. Não dê nem mais um passo.
+parque empe feliz t=pernas p=Afrouxou?_Ande n=2 | A guia afrouxou? Elogie, e volte a andar na hora.
+parque sentado feliz b=🍪+ok p=Premie_do_seu_lado n=3 | Quando ele andar do seu lado, dê um petisco ali mesmo.
+parque empe normal fx=cheiro | E deixe ele cheirar bastante. Um passeio sem farejar não cansa de verdade.
+rua andando feliz t=andando | Nos primeiros dias demora, depois vira hábito. Salva, e segue o Cão Explicado!
+
+= top5-inteligentes | 🧠 | Os 5 cães mais inteligentes | O seu está na lista ou ficou de fora?
+palco sentado feliz r=border | Estes são os cinco cachorros mais inteligentes do mundo, segundo um ranking famoso.
+palco sentado feliz r=doberman p=Dobermann n=5 | Em quinto, o dobermann, atento e rápido pra aprender.
+palco sentado feliz r=golden p=Golden_Retriever n=4 | Em quarto, o golden, que faz de tudo pra agradar.
+palco sentado normal r=pastor p=Pastor_Alemão n=3 | Em terceiro, o pastor alemão, o preferido da polícia no mundo todo.
+palco sentado curioso r=poodle p=Poodle n=2 | Em segundo, uma surpresa pra muita gente: o poodle!
+palco sentado feliz r=border p=Border_Collie n=1 fx=estrelas | E em primeiro, o border collie, que aprende uma ordem nova em poucas repetições.
+palco sentado curioso r=caramelo b=🏆 | O ranking mede obediência, e o vira lata ficou de fora. Injustiça? Comenta, e segue o Cão Explicado!
+
+= pula-visita | 🙌 | Ele pula em todas as visitas? | O seu pula nas visitas?
+portaaberta convite feliz t=pernas | Chegou visita, e o seu cachorro vira um canguru? Dá pra resolver.
+sala empe feliz perto b=👋 | Ele pula porque quer chegar perto do rosto, que é onde os cães se cumprimentam.
+sala empe curioso t=pernas b=🗣️+no | E quando você empurra ou grita, ele entende: oba, atenção!
+porta empe normal t=pernas b=🙈 | Então, pulou? Vire de costas, em silêncio.
+porta sentado feliz t=pernas b=🍪+ok | As quatro patas voltaram pro chão? Aí sim, carinho e petisco.
+portaaberta sentado curioso t=pernas | Combine com as visitas, porque todo mundo precisa fazer igual.
+portaaberta sentado feliz fx=estrelas | Manda pra aquele amigo que já foi derrubado, e segue o Cão Explicado!
+
+= balto | 🛷 | O cão que salvou uma cidade | Você já conhecia a história do Balto?
+neve empe normal r=husky | Esse cachorro ajudou a salvar uma cidade inteira. O nome dele era Balto.
+neve sentado triste r=husky b=🏥 | Em mil novecentos e vinte e cinco, uma doença grave ameaçava as crianças de Nome, no Alasca.
+neve empe medo r=husky b=✈️+no | O remédio estava muito longe, e nenhum avião conseguia voar naquele frio.
+neve correndo normal r=husky d=lobo | Então, equipes de cães correram em revezamento, por mais de mil quilômetros de neve.
+neve correndo bravo r=husky | Balto liderou o trecho final, numa nevasca em que quase não se via nada.
+neve sentado feliz r=husky b=💉+ok fx=estrelas | O remédio chegou a tempo, e ele ganhou uma estátua em Nova York.
+neve sentado feliz r=husky d=lobo | E um viva pro Togo, que correu o trecho mais longo! Segue o Cão Explicado!
+
+= leva-comida | 🥣 | Por que ele foge com a comida? | O seu come no pote ou faz piquenique?
+cozinha andando curioso i=🥣 | Ele pega a ração no pote, e vai comer em outro lugar. Que mania é essa?
+antigo empe normal r=lobo d=lobo | Na natureza, quem levava o pedaço pra longe comia em paz, sem disputa.
+sala deitado feliz i=🍖 | O seu não tem concorrência, mas o instinto continua lá.
+cozinha empe medo b=🔊 | Também pode ser o pote: se é de metal e faz barulho, ou reflete, alguns se assustam.
+sala deitado amor b=👨‍👩‍👧 | E tem cachorro que só quer comer perto da família.
+cozinha sentado feliz b=🥣+ok | Teste um pote diferente, num canto calmo, longe da passagem.
+sala sentado feliz i=🥣 | O seu faz piquenique no tapete? Comenta, e segue o Cão Explicado!
+
+# ---------------- 28/12
+= odeia-5 | 😤 | 5 coisas que seu cão detesta | Qual dessas você já fez?
+roxo sentado bravo | Cinco coisas que muitos cachorros detestam, e a última quase todo mundo faz.
+sala sentado surpreso t=mao p=Tapinha_na_cabeça n=1 | Um: tapinha em cima da cabeça. Prefira o peito e atrás da orelha.
+sala sentado medo p=Abraço_apertado n=2 | Dois: abraço apertado, que deixa ele preso e sem saída.
+sala empe medo b=🧴 p=Perfume_forte n=3 | Três: perfume forte. Pro nariz dele, é um exagero.
+parque empe bravo t=andando p=Passeio_com_pressa n=4 | Quatro: puxar ele bem na hora da cheiradinha.
+sala sentado triste b=📱 p=Você_só_no_celular n=5 | E cinco: passar horas no celular, e nem olhar pra ele.
+sala sentado feliz t=mao fx=coracoes | Larga o celular depois desse vídeo, faz um carinho nele, e segue o Cão Explicado!
+
+= rouba-chinelo | 🩴 | Por que ele rouba seu chinelo? | O que o seu já roubou de você?
+sala correndo feliz i=🩴 | O seu cachorro tem dez brinquedos, mas prefere roubar o seu chinelo.
+quarto deitado feliz perto b=👃 i=🩴 | Motivo número um: ele tem o seu cheiro, e isso é o melhor perfume do mundo pra ele.
+sala correndo feliz t=andando | Motivo número dois: quando ele pega, você corre atrás. Virou brincadeira!
+sala sentado curioso b=🏃+no | Quer o chinelo de volta? Não corra, e não grite.
+sala sentado feliz i=🩴,🍖 b=🔁 | Ofereça uma troca: um petisco ou um brinquedo bem legal.
+porta sentado normal b=👟+ok | E guarde os calçados no alto, porque ocasião faz o ladrão.
+sala sentado feliz i=🩴 | Quantos chinelos o seu já destruiu? Comenta, e segue o Cão Explicado!
+
+= rola-fedor | 🤢 | Por que ele rola no fedor? | Em que coisa nojenta o seu já rolou?
+quintal barriga feliz fx=cheiro | Acabou o banho, e ele foi rolar justo na coisa mais fedida do quintal.
+quintal sentado feliz perto b=🤩 | Pra você é nojento. Pra ele, é perfume importado.
+antigo andando normal r=lobo fx=cheiro | Lobos também fazem isso, e cientistas ainda discutem o porquê.
+antigo sentado curioso r=lobo d=lobo b=📰 | Uma ideia é levar a notícia pro grupo: olha só o que eu achei!
+antigo andando normal r=lobo b=🥷 | Outra é disfarçar o próprio cheiro.
+banheiro sentado triste fx=gotas b=🌸+no | E tem a vingança do banho: muitos querem tirar aquele cheiro de xampu.
+banheiro sentado feliz fx=gotas | Marca o dono de um porquinho, e segue o Cão Explicado!
+
+= gigantes | 🐘 | 5 cães gigantes de verdade | Você teria um gigante em casa?
+palco sentado feliz r=dogue | Cinco cachorros tão grandes, que parecem de mentira.
+palco sentado feliz r=saobernardo p=São_Bernardo n=5 | O são bernardo, resgatista famoso dos Alpes, pode passar dos setenta quilos.
+palco sentado normal r=terranova p=Terra_Nova n=4 | O terra nova é um nadador incrível, com pele entre os dedos.
+palco sentado normal r=mastim p=Mastim_Tibetano n=3 | O mastim tibetano tem juba de leão, e guardava rebanhos nas montanhas.
+palco sentado feliz r=wolfhound p=Wolfhound_Irlandês n=2 | O wolfhound irlandês é a raça mais alta, em média, e foi criado pra caçar lobos.
+palco sentado feliz r=dogue p=Dogue_Alemão n=1 fx=estrelas | E o dogue alemão é dono do recorde: Zeus media mais de um metro e dez, até o ombro!
+palco sentado curioso r=dogue d=chihuahua | Qual deles caberia no seu sofá? Comenta, e segue o Cão Explicado!
+
+= xixi-errado | 💦 | Por que ele faz xixi na sala? | Onde o seu faz xixi errado?
+sala sentado triste i=💦 | Ele fez xixi no lugar errado. Mas não foi por vingança.
+sala sentado medo perto b=😡 | Aquela cara de culpado é só medo da sua bronca.
+sala empe curioso fx=cheiro b=👃 | Ele volta no mesmo lugar, porque ainda sente o cheiro, mesmo depois que você limpou.
+sala empe normal b=🧴+ok | Use um produto que elimina o odor de xixi, e evite os que têm amônia.
+quintal sentado normal b=⏰+ok | Leve ele ao lugar certo depois de acordar, comer e brincar.
+quintal sentado feliz t=mao b=🍪+ok | Acertou? Faça uma festa na mesma hora.
+vet sentado curioso | E se ele sempre acertou e começou a errar, procure o veterinário. Segue o Cão Explicado!
+
+# ---------------- 29/12
+= triste-percebe | 😢 | Ele sabe quando você está triste | O seu já te consolou num dia ruim?
+noite deitado triste perto | Você não falou nada, não chorou alto, e mesmo assim ele percebeu.
+noite andando triste | Quando você está triste, o seu cachorro chega devagar, e fica do seu lado.
+roxo sentado curioso b=🗣️ | Ele repara no seu tom de voz, no seu rosto, e no seu jeito de andar.
+roxo sentado normal b=👃 | Até o seu cheiro muda quando você está estressado.
+sala deitado amor b=🫶 | Num estudo, cães chegaram mais perto de pessoas chorando do que de pessoas conversando.
+noite deitado amor t=mao fx=coracoes | Ele não entende o problema. Mas entende que você precisa de companhia.
+noite deitado feliz | Se o seu já te salvou num dia difícil, deixa um coração, e segue o Cão Explicado!
+
+= ansiedade | 😰 | Seu cachorro tem ansiedade? | Quantos desses sinais o seu tem?
+sala empe medo | Como saber se o seu cachorro tem ansiedade? Repare nesses sinais.
+porta empe medo fx=latido p=Chora_quando_você_sai n=1 | Um: chora, late ou destrói coisas só quando fica sozinho.
+sala andando medo p=Não_para_quieto n=2 | Dois: anda de um lado pro outro, e não consegue relaxar.
+sala deitado triste p=Se_lambe_demais n=3 | Três: lambe as patas sem parar, até machucar.
+sala sentado medo p=Ofega_sem_calor n=4 | Quatro: fica ofegante ou tremendo, mesmo sem calor e sem exercício.
+parque andando feliz t=andando b=🧩+ok | Rotina, passeio com cheiradas e brinquedos de roer ajudam bastante.
+vet sentado normal | Se ele tem vários desses sinais, fale com um veterinário. Salva, e segue o Cão Explicado!
+
+= pinscher | 😈 | Pequeno, mas se acha gigante | Você conhece um pinscher brabo?
+sala empe bravo r=pinscher fx=latido | Quatro quilos de cachorro, e quarenta quilos de coragem. Com vocês, o pinscher!
+antigo correndo bravo r=pinscher b=🐀 | Ele vem da Alemanha, onde ajudava a caçar ratos. Coragem era o trabalho dele.
+sala sentado medo r=pinscher perto | Sabe aquele tremor? Pode ser frio, emoção ou medo, e não só raiva.
+rua empe bravo r=pinscher d=mastim | Ele late pra cachorro enorme, porque, de perto, qualquer um parece ameaça.
+quintal correndo feliz r=pinscher | Ele tem muita energia, então precisa de passeio e treino, como um cão grande.
+sala deitado amor r=pinscher t=mao fx=coracoes | E com a família dele, vira um grude.
+sala sentado feliz r=pinscher | Marca o dono de um pinscher brabo, e segue o Cão Explicado!
+
+= campainha | 🔔 | Ele late pra campainha? | O seu late mais pra quem?
+porta empe bravo fx=latido | Dim dom! E o seu cachorro vira o segurança da rua inteira.
+porta empe feliz perto b=📦 | Na cabeça dele, funciona: ele late, e o entregador sempre vai embora.
+porta empe curioso fx=latido b=🗣️+no | Se você grita, ele acha que você está latindo junto.
+sala sentado curioso b=🔔 p=Treine_o_som n=1 | Primeiro: grave o som da campainha, e toque bem baixinho.
+sala sentado feliz b=🍪+ok p=Som_igual_a_petisco n=2 | Segundo: tocou, ganhou petisco. Repita aumentando o volume aos poucos.
+sala deitado feliz i=🛏️ p=Vai_pra_caminha n=3 | Terceiro: ensine que campainha quer dizer ir pra caminha.
+porta sentado feliz | Manda pro vizinho do cachorro barulhento, e segue o Cão Explicado!
+
+= top-pequenos | 🤏 | 5 cães que cabem na bolsa | Qual desses é o mais fofo?
+palco sentado feliz r=chihuahua | Cinco cachorros tão pequenos, que cabem dentro de uma bolsa.
+palco sentado bravo r=pinscher p=Pinscher_Miniatura n=5 | O pinscher miniatura, menor e mais valente que muito cachorro grande.
+palco sentado feliz r=maltes p=Maltês n=4 | O maltês, que já era companhia de famílias ricas na Antiguidade.
+palco sentado feliz r=spitz p=Spitz_Alemão_Anão n=3 | O spitz alemão anão, aquela bolinha de pelo. Os parentes dele puxavam trenó!
+palco sentado normal r=yorkshire p=Yorkshire n=2 | O yorkshire, que de luxo não tinha nada: ele caçava ratos nas fábricas.
+palco sentado feliz r=chihuahua p=Chihuahua n=1 fx=estrelas | E o chihuahua, do México, a menor raça do mundo.
+palco sentado curioso r=chihuahua d=spitz | Pequeno também precisa de passeio, viu? Escolhe o seu preferido, e segue o Cão Explicado!
+
+# ---------------- 30/12
+= treme | 🥶 | Por que seu cachorro treme? | Quando é que o seu treme?
+sala sentado medo perto | O seu cachorro está tremendo? Nem sempre é frio.
+quarto deitado medo b=🥶 | Pode ser frio, principalmente em cães pequenos e de pelo curto.
+fogos sentado medo b=🎆 | Pode ser medo de barulho, de trovão, ou de ir ao veterinário.
+porta empe feliz b=🦮 | Pode ser pura emoção, quando você pega a guia.
+sala deitado triste b=🤕 | E pode ser dor, febre ou intoxicação.
+vet sentado triste b=🚨 | Se ele treme e também vomita, fica mole ou não quer comer, corra pro veterinário.
+sala deitado feliz t=mao fx=coracoes | Salva esse vídeo, um dia pode ajudar. E segue o Cão Explicado!
+
+= plaquinha | 🏷️ | Faça isso antes da virada! | O seu já tem plaquinha de identificação?
+rua empe medo b=❓ | Na virada do ano, muitos cachorros fogem assustados com os fogos. O seu está preparado?
+sala sentado curioso perto b=📞 | Hoje mesmo, coloque uma plaquinha na coleira com o seu telefone.
+sala sentado feliz b=📸+ok | Tire fotos recentes dele, de frente e de lado.
+quintal empe curioso b=🔒+ok | Confira portões, janelas, e buracos no muro.
+vet sentado normal b=💾+ok | Se puder, coloque um microchip, e deixe o cadastro atualizado.
+porta sentado amor t=mao | São poucos minutos, que podem trazer o seu melhor amigo de volta pra casa.
+sala sentado feliz fx=coracoes | Compartilha, porque esse vídeo pode salvar um cachorro. E segue o Cão Explicado!
+
+= pensa-quando-sai | 💭 | O que ele pensa quando você sai | O que o seu faz quando você sai?
+porta sentado triste | Se o seu cachorro falasse, o dia dele sozinho em casa seria mais ou menos assim.
+porta sentado curioso perto b=🚪 | Oito horas. O humano saiu. Deve voltar em um minuto.
+porta deitado triste b=⏰ | Oito e cinco. Acho que ele me esqueceu pra sempre.
+sala dormindo dormindo fx=zzz | Nove horas. Já que é assim, vou dormir no sofá proibido.
+sala sentado surpreso b=🔑 | Seis da tarde. Esse barulho! É a chave! É o meu humano!
+portaaberta correndo feliz fx=coracoes | Ele voltou! Melhor dia da minha vida! Igualzinho a ontem!
+sala sentado amor t=mao | Pra você são algumas horas. Pra ele, é o dia todo. Dá um abraço nele, e segue o Cão Explicado!
+
+= escava-cama | 🛌 | Por que ele cavouca a cama? | O seu cavouca a cama ou o sofá?
+quarto cavando normal | Antes de dormir, ele cavouca a cama, como se fosse abrir um buraco no colchão.
+antigo cavando normal r=lobo fx=poeira | Os ancestrais dele cavavam a terra, pra fazer um ninho na temperatura certa.
+quarto cavando feliz b=👃 | Além disso, as patinhas deixam cheiro. É tipo escrever: essa cama é minha!
+quarto deitado feliz | E muitas vezes ele só está deixando a coberta fofinha.
+quarto empe curioso i=🧣 b=💡 | Quer salvar o seu lençol? Dê uma mantinha velha, só pra ele bagunçar.
+vet sentado normal b=💅+ok | Mantenha as unhas aparadas, e repare se ele não faz isso o dia inteiro.
+quarto dormindo dormindo fx=zzz | Marca quem já perdeu um lençol assim, e segue o Cão Explicado!
+
+= filhote-morde | 🦈 | Filhote ou tubarão? | O seu filhote mordia muito?
+sala convite feliz | Se o seu filhote parece um tubarão, calma. Dá pra ensinar.
+sala sentado feliz perto b=🦷 | Ele morde porque os dentes estão nascendo, e porque é assim que filhotes brincam.
+quintal convite feliz d=branco | Com os irmãos, quem morde forte demais fica sem parceiro de brincadeira.
+sala empe curioso t=mao b=✋+no | Então, não use a sua mão como brinquedo.
+sala sentado normal i=🧸 b=🔁+ok | Mordeu? Pare de brincar, e ofereça um mordedor no lugar.
+sala dormindo dormindo fx=zzz | Se ele estiver impossível, pode ser sono. Filhote cansado morde mais.
+sala sentado feliz i=🧸 | Manda pra quem acabou de pegar um filhote, e segue o Cão Explicado!
+
+# ---------------- 31/12
+= virada | 🎆 | Hoje tem fogos! Faça isso | Como o seu fica na hora dos fogos?
+fogos sentado medo | É hoje! Faça isso antes da meia noite, e proteja o seu cachorro dos fogos.
+parque andando feliz t=andando p=Passeio_mais_cedo n=1 | Um: passeie de dia, bem antes do barulho, sempre com a guia.
+quarto deitado normal p=Cantinho_seguro n=2 | Dois: monte um cantinho num cômodo fechado, com a caminha e uma roupa sua.
+sala deitado feliz fx=notas p=Som_ligado n=3 | Três: ligue a tevê ou uma música, pra disfarçar os estouros.
+fogos deitado medo t=mao p=Fique_por_perto n=4 | Quatro: pode fazer carinho, sim. Acolher não aumenta o medo.
+porta empe medo b=🔒 p=Nunca_preso_na_corrente n=5 | Cinco: nunca deixe ele na corrente, ou sozinho no quintal.
+sala sentado feliz fx=estrelas | Compartilha agora, ainda dá tempo de ajudar alguém. E segue o Cão Explicado!
+
+= encosta-peso | 🫂 | Por que ele se joga em você? | O seu encosta em você ou deita em cima?
+sala sentado amor t=pernas | O seu cachorro encosta o corpo em você, com todo o peso? Isso é um elogio.
+sala deitado feliz t=pernas | Ele não quer te dominar. Ele quer contato.
+sala sentado feliz perto b=🫂 | É o mais parecido com um abraço que um cachorro faz por vontade própria.
+vet sentado medo t=pernas | Em lugar novo, ele também se encosta pra se sentir seguro.
+rua sentado normal t=pernas r=dogue | Cachorros grandes, como o dogue alemão, são famosos por essa mania.
+sala deitado amor t=mao fx=coracoes | Então, se a sua perna ficou dormente, parabéns: você foi escolhido.
+sala deitado feliz | Comenta o tamanho do seu grudinho, e segue o Cão Explicado!
+
+= raca-muda | 🪄 | Filhotes que mudam muito! | O seu mudou muito desde filhote?
+palco sentado feliz r=filhote | Três filhotes que mudam tanto, que você não vai reconhecer depois.
+palco sentado curioso r=pastorfilhote p=Pastor_Alemão n=3 | O pastor alemão nasce com as orelhas caídas.
+palco sentado feliz r=pastor p=Orelhas_em_pé! n=3 fx=estrelas | Com alguns meses, elas sobem, e ele parece outro cachorro.
+palco sentado feliz r=yorkfilhote p=Yorkshire n=2 | O yorkshire nasce quase todo preto, e vai clareando até ficar dourado.
+palco sentado curioso r=sbfilhote p=São_Bernardo n=1 | E o são bernardo nasce com pouco mais de meio quilo.
+palco sentado feliz r=saobernardo p=Mais_de_70_kg! n=1 fx=estrelas | Quando cresce, pode passar dos setenta!
+palco sentado feliz | Posta o antes e depois do seu, marca a gente, e segue o Cão Explicado!
+
+= olha-fazendo-coco | 💩 | Por que ele te olha nessa hora? | O seu te encara nessa hora?
+parque sentado surpreso i=💩 | Por que o seu cachorro te encara bem na hora do cocô?
+antigo empe medo r=lobo b=👁️ | É que, nessa hora, ele não consegue correr nem se defender.
+parque sentado curioso perto | Muita gente que estuda cães acredita que ele olha pra você em busca de segurança.
+parque sentado normal t=pernas b=🛡️ | É como se dissesse: fica de olho aí, que eu estou ocupado!
+parque sentado feliz b=🍪 | Ou ele só lembra que, depois, sempre vem um elogio ou um petisco.
+parque andando feliz t=andando b=🛍️+ok | Então respeite o momento, e depois recolha, por favor.
+parque sentado feliz | O seu te encara ou tem vergonha? Comenta, e segue o Cão Explicado!
+
+= retrospectiva | 🎉 | O ano pelos olhos do seu cão | Qual foi o melhor momento de vocês em 2026?
+sala sentado feliz fx=estrelas | Se o seu cachorro fizesse a retrospectiva do ano, ela seria assim.
+parque correndo feliz | Passeios: todos maravilhosos. Até aqueles de cinco minutos.
+sala sentado curioso i=🩴,🧦 | Chinelos destruídos: prefiro não comentar.
+banheiro sentado triste fx=gotas | Banhos: muitos. Um absurdo.
+portaaberta sentado amor b=🔑 | Vezes em que você voltou pra casa: todas. A minha parte favorita.
+sala deitado amor t=mao fx=coracoes | Pedido pro ano novo: mais tempo com você. Só isso.
+fogos sentado feliz t=mao | Feliz ano novo! Marca o seu melhor amigo de quatro patas, e segue o Cão Explicado!
+
+# ---------------- 01/01
+= metas-cao | 🎯 | 5 metas pro seu cão em 2027 | Qual meta você vai cumprir primeiro?
+quintal sentado feliz fx=estrelas | Ano novo! Cinco metas simples, pra fazer o seu cachorro viver melhor.
+vet sentado normal p=Check-up_no_veterinário n=1 | Um: marque uma consulta, mesmo que ele pareça ótimo.
+parque andando feliz t=andando p=Passeio_todo_dia n=2 | Dois: passeio todo dia, com tempo pra cheirar.
+cozinha sentado feliz b=⚖️+ok p=Comida_na_medida n=3 | Três: use um medidor na ração. Cão no peso certo tende a viver mais.
+sala sentado feliz b=🪥+ok p=Dentes_limpos n=4 | Quatro: comece a escovar os dentes dele, com pasta de cachorro.
+sala convite feliz i=🧸 p=15_minutos_só_dele n=5 | Cinco: quinze minutos de brincadeira por dia, sem celular.
+quintal sentado amor fx=coracoes | Salva essa lista, e cumpra com ele. Segue o Cão Explicado!
+
+= calor-verao | 🧊 | Salve seu cão do calorão | Como você refresca o seu no verão?
+quintal deitado sono b=🥵 | Nesse calor de janeiro, o seu cachorro precisa da sua ajuda.
+rua andando medo b=🌡️ | Passeio, só de manhã cedinho ou à noite. No meio do dia, o asfalto queima a patinha.
+cozinha sentado feliz i=🧊 b=💧+ok | Coloque mais de um pote de água fresca pela casa.
+quintal sentado feliz i=🍉 b=🧊+ok | Faça um picolé de melancia, sem semente e sem açúcar.
+sala deitado feliz b=💨 | Deixe ele deitar no piso frio, com sombra e vento.
+vet deitado triste b=🚨 | Baba demais, língua muito vermelha, tontura? É emergência. Molhe ele com água fresca, e corra pro veterinário.
+praia sentado feliz | Compartilha com quem tem cachorro, e segue o Cão Explicado!
+
+= persegue-rabo | 🌀 | Por que ele caça o próprio rabo? | O seu já conseguiu pegar o rabo?
+sala girando feliz | Roda, roda, roda, e nunca pega! Por que ele corre atrás do próprio rabo?
+sala girando curioso b=❓ | Filhotes fazem isso pra explorar. Eles ainda estão descobrindo o próprio corpo!
+quintal girando feliz b=⚡ | Nos adultos, costuma ser energia sobrando, ou tédio.
+sala sentado feliz b=😂 | E se todo mundo ri, ele aprende que é um show, e repete.
+vet sentado triste b=🩺 | Mas se ele não consegue parar, ou morde o rabo, pode ser pulga, dor ou compulsão.
+parque correndo feliz i=🥎 | Aí é caso de veterinário. E no dia a dia, mais passeio e mais brincadeira.
+sala girando feliz | Manda pro seu amigo mais avoado, e segue o Cão Explicado!
+
+= barry | 🏔️ | O cão que salvou 40 pessoas | Você conhecia o Barry?
+neve sentado normal r=saobernardo | Dizem que esse cachorro salvou mais de quarenta vidas. O nome dele era Barry.
+neve andando normal r=saobernardo | Há mais de duzentos anos, ele vivia com monges, numa passagem gelada dos Alpes.
+neve empe curioso r=saobernardo b=👃 | Quando alguém se perdia na neve, ele farejava, cavava, e buscava ajuda.
+neve deitado feliz r=saobernardo b=👦 | Conta a lenda que ele aqueceu um menino congelado, e levou o garoto nas costas.
+neve sentado curioso r=saobernardo b=🛢️+no | E aquele barrilzinho no pescoço? Provavelmente nunca existiu. Veio de uma pintura.
+neve sentado feliz r=saobernardo fx=estrelas | Até hoje, sempre existe um são bernardo chamado Barry naquele lugar, em homenagem a ele.
+neve sentado amor r=saobernardo | Esse merece um coração nos comentários. E segue o Cão Explicado!
+
+= espelho | 🪞 | Ele se reconhece no espelho? | O que o seu faz na frente do espelho?
+quarto empe curioso i=🪞 | O seu cachorro se vê no espelho, e acha que é outro cachorro? Mais ou menos isso.
+quarto convite feliz perto b=🐕 | Filhotes costumam latir, e chamar o reflexo pra brincar.
+quarto empe curioso b=👃+no | Só que aquele cachorro não tem cheiro. E, sem cheiro, perde a graça.
+roxo sentado curioso b=🧪 | No teste do espelho, em geral, os cães não se reconhecem.
+parque empe curioso fx=cheiro b=👃+ok | Mas, num teste com cheiro, eles souberam separar o próprio odor do odor dos outros.
+roxo sentado feliz b=💡 | Ou seja: a gente se conhece pelos olhos, e ele, pelo nariz.
+quarto sentado feliz i=🪞 | Coloca o seu na frente do espelho, conta o que ele fez, e segue o Cão Explicado!
+
+# ---------------- 02/01
+= entristece | 💔 | 5 coisas que magoam seu cão | Qual delas você vai mudar hoje?
+porta sentado triste | Cinco atitudes que deixam o seu cachorro triste, e você nem percebe.
+sala sentado medo fx=latido p=Gritar_com_ele n=1 | Um: gritar. Ele não entende a frase, só entende o medo.
+porta deitado triste p=Dias_sem_passeio n=2 | Dois: passar dias sem sair. Pra ele, a casa vira uma caixa.
+quintal sentado triste p=Viver_isolado n=3 | Três: deixar ele sempre sozinho no quintal, longe da família.
+sala sentado medo p=Bronca_atrasada n=4 | Quatro: brigar horas depois. Ele já não sabe o motivo.
+sala sentado triste i=🧸 b=📱 p=Ignorar_o_convite n=5 | Cinco: ignorar, toda vez que ele traz um brinquedo.
+sala sentado amor t=mao fx=coracoes | A boa notícia? Com ele, sempre dá pra recomeçar hoje. Segue o Cão Explicado!
+
+= carta-caramelo | 🧡 | Carta de um vira-lata caramelo | Você já adotou um vira-lata?
+rua sentado triste r=caramelo | Oi, humano. Aqui é o caramelo, aquele que você via na calçada.
+rua andando normal r=caramelo b=🍞 | Eu já dormi na chuva, e já dividi pão com pombo.
+rua sentado curioso r=caramelo t=pernas | Um dia, uma pessoa parou, se abaixou, e perguntou se eu queria ir pra casa.
+carro sentado surpreso r=caramelo | Eu nem sabia o que era casa.
+sala deitado feliz r=caramelo t=mao fx=coracoes | Hoje eu tenho cama, pote, nome, e alguém que reclama do meu pelo no sofá.
+portaaberta sentado amor r=caramelo | Obrigado por não ter passado direto.
+quintal sentado feliz r=caramelo fx=coracoes | Se você já adotou, marca o seu caramelo. E segue o Cão Explicado!
+
+= come-rapido | 🌪️ | Ele engole sem mastigar? | O seu come em quantos segundos?
+cozinha empe feliz i=🥣 | Três segundos, e o pote está vazio. O seu cachorro é um aspirador?
+antigo empe normal r=lobo d=lobo | Nos ancestrais, quem demorava pra comer ficava sem nada.
+cozinha sentado sono b=🤢 | O problema é que ele engole ar, engasga, e às vezes vomita.
+vet sentado medo r=dogue b=⚠️ | Em cães grandes de peito fundo, comer rápido pode aumentar o risco de torção do estômago.
+cozinha sentado feliz i=🥣 b=🧩+ok | Use um comedouro lento, daqueles com labirinto.
+quintal empe feliz fx=cheiro b=👃+ok | Ou espalhe a ração num tapete de farejar, pra ele procurar.
+cozinha sentado feliz | Cronometra o seu, conta aqui o tempo, e segue o Cão Explicado!
+
+= suspiro | 😮‍💨 | O que significa esse suspiro? | O seu suspira quando deita?
+sala deitado sono | O seu cachorro deita, e solta aquele suspiro longo. Parece que pagou boleto, né?
+sala deitado feliz perto b=😌 | Com os olhos quase fechando, é relaxamento puro: hoje o dia foi bom.
+sala deitado triste i=🥎 b=😒 | Com os olhos abertos, depois de você dizer não, pode ser uma pequena decepção.
+quintal deitado sono b=🦮 | Depois do passeio, é o corpo desligando.
+vet deitado triste b=🩺 | Só fique atento se vier com gemido, falta de ar, ou dificuldade pra deitar.
+noite deitado feliz t=mao fx=coracoes | Mas o suspiro com a cabeça no seu colo é o melhor de todos.
+noite dormindo dormindo fx=zzz | O seu é dramático assim? Comenta, e segue o Cão Explicado!
+
+= confianca | 🤝 | 5 provas de que ele confia em você | Quantos sinais o seu faz?
+quarto sentado amor fx=coracoes | O seu cachorro confia em você de verdade? Conta quantos sinais ele dá.
+sala dormindo dormindo fx=zzz p=Dorme_pesado_do_seu_lado n=1 | Um: ele dorme profundamente do seu lado.
+cozinha sentado feliz t=pernas i=🥣 p=Come_tranquilo_perto_de_você n=2 | Dois: come tranquilo, com você por perto.
+vet sentado normal t=mao p=Deixa_mexer_nas_patas n=3 | Três: deixa você mexer nas patas e nas orelhas.
+fogos sentado medo t=pernas p=Corre_pra_você_no_susto n=4 | Quatro: quando se assusta, corre pra perto de você.
+quintal correndo feliz b=📣 p=Volta_quando_você_chama n=5 | E cinco: volta, quando você chama.
+sala sentado amor t=mao fx=coracoes | Comenta de um a cinco quantos o seu faz, e segue o Cão Explicado!

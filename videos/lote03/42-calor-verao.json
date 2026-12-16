@@ -1,0 +1,419 @@
+{
+  "modelo": "historia",
+  "titulo": "Salve seu cão do calorão",
+  "emoji": "🧊",
+  "cenas": [
+    {
+      "cenario": "quintal",
+      "pose": "deitado",
+      "humor": "sono",
+      "balao": "🥵"
+    },
+    {
+      "cenario": "rua",
+      "pose": "andando",
+      "humor": "medo",
+      "balao": "🌡️"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🧊"
+      ],
+      "balao": "💧",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🍉"
+      ],
+      "balao": "🧊",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "balao": "💨"
+    },
+    {
+      "cenario": "vet",
+      "pose": "deitado",
+      "humor": "triste",
+      "balao": "🚨"
+    },
+    {
+      "cenario": "praia",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Nesse calor de janeiro, o seu cachorro precisa da sua ajuda.",
+    "Passeio, só de manhã cedinho ou à noite. No meio do dia, o asfalto queima a patinha.",
+    "Coloque mais de um pote de água fresca pela casa.",
+    "Faça um picolé de melancia, sem semente e sem açúcar.",
+    "Deixe ele deitar no piso frio, com sombra e vento.",
+    "Baba demais, língua muito vermelha, tontura? É emergência. Molhe ele com água fresca, e corra pro veterinário.",
+    "Compartilha com quem tem cachorro, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Salve seu cão do calorão 🧊\n\nNesse calor de janeiro, o seu cachorro precisa da sua ajuda.\n\n🐾 Passeio, só de manhã cedinho ou à noite. No meio do dia, o asfalto queima a patinha.\n🐾 Coloque mais de um pote de água fresca pela casa.\n🐾 Faça um picolé de melancia, sem semente e sem açúcar.\n🐾 Deixe ele deitar no piso frio, com sombra e vento.\n🐾 Baba demais, língua muito vermelha, tontura? É emergência. Molhe ele com água fresca, e corra pro veterinário.\n\nComo você refresca o seu no verão? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/42-calor-verao.mp3",
+  "duracoes": [
+    142,
+    218,
+    124,
+    122,
+    126,
+    262,
+    152
+  ],
+  "palavras": [
+    [
+      2,
+      "Nesse"
+    ],
+    [
+      14,
+      "calor"
+    ],
+    [
+      26,
+      "de"
+    ],
+    [
+      31,
+      "janeiro,"
+    ],
+    [
+      50,
+      "o"
+    ],
+    [
+      53,
+      "seu"
+    ],
+    [
+      61,
+      "cachorro"
+    ],
+    [
+      83,
+      "precisa"
+    ],
+    [
+      103,
+      "da"
+    ],
+    [
+      108,
+      "sua"
+    ],
+    [
+      117,
+      "ajuda."
+    ],
+    [
+      143,
+      "Passeio,"
+    ],
+    [
+      172,
+      "só"
+    ],
+    [
+      178,
+      "de"
+    ],
+    [
+      183,
+      "manhã"
+    ],
+    [
+      196,
+      "cedinho"
+    ],
+    [
+      215,
+      "ou"
+    ],
+    [
+      221,
+      "à"
+    ],
+    [
+      223,
+      "noite."
+    ],
+    [
+      248,
+      "No"
+    ],
+    [
+      253,
+      "meio"
+    ],
+    [
+      263,
+      "do"
+    ],
+    [
+      269,
+      "dia,"
+    ],
+    [
+      279,
+      "o"
+    ],
+    [
+      282,
+      "asfalto"
+    ],
+    [
+      304,
+      "queima"
+    ],
+    [
+      323,
+      "a"
+    ],
+    [
+      326,
+      "patinha."
+    ],
+    [
+      361,
+      "Coloque"
+    ],
+    [
+      377,
+      "mais"
+    ],
+    [
+      386,
+      "de"
+    ],
+    [
+      391,
+      "um"
+    ],
+    [
+      395,
+      "pote"
+    ],
+    [
+      405,
+      "de"
+    ],
+    [
+      409,
+      "água"
+    ],
+    [
+      418,
+      "fresca"
+    ],
+    [
+      438,
+      "pela"
+    ],
+    [
+      455,
+      "casa."
+    ],
+    [
+      484,
+      "Faça"
+    ],
+    [
+      494,
+      "um"
+    ],
+    [
+      499,
+      "picolé"
+    ],
+    [
+      513,
+      "de"
+    ],
+    [
+      518,
+      "melancia,"
+    ],
+    [
+      539,
+      "sem"
+    ],
+    [
+      548,
+      "semente"
+    ],
+    [
+      568,
+      "e"
+    ],
+    [
+      571,
+      "sem"
+    ],
+    [
+      580,
+      "açúcar."
+    ],
+    [
+      610,
+      "Deixe"
+    ],
+    [
+      621,
+      "ele"
+    ],
+    [
+      628,
+      "deitar"
+    ],
+    [
+      641,
+      "no"
+    ],
+    [
+      645,
+      "piso"
+    ],
+    [
+      654,
+      "frio,"
+    ],
+    [
+      665,
+      "com"
+    ],
+    [
+      676,
+      "sombra"
+    ],
+    [
+      699,
+      "e"
+    ],
+    [
+      702,
+      "vento."
+    ],
+    [
+      734,
+      "Baba"
+    ],
+    [
+      747,
+      "demais,"
+    ],
+    [
+      773,
+      "língua"
+    ],
+    [
+      783,
+      "muito"
+    ],
+    [
+      792,
+      "vermelha,"
+    ],
+    [
+      807,
+      "tontura?"
+    ],
+    [
+      838,
+      "É"
+    ],
+    [
+      841,
+      "emergência."
+    ],
+    [
+      882,
+      "Molhe"
+    ],
+    [
+      893,
+      "ele"
+    ],
+    [
+      899,
+      "com"
+    ],
+    [
+      906,
+      "água"
+    ],
+    [
+      914,
+      "fresca,"
+    ],
+    [
+      928,
+      "e"
+    ],
+    [
+      931,
+      "corra"
+    ],
+    [
+      945,
+      "pro"
+    ],
+    [
+      953,
+      "veterinário."
+    ],
+    [
+      995,
+      "Compartilha"
+    ],
+    [
+      1019,
+      "com"
+    ],
+    [
+      1026,
+      "quem"
+    ],
+    [
+      1034,
+      "tem"
+    ],
+    [
+      1041,
+      "cachorro,"
+    ],
+    [
+      1064,
+      "e"
+    ],
+    [
+      1067,
+      "segue"
+    ],
+    [
+      1084,
+      "o"
+    ],
+    [
+      1087,
+      "Cão"
+    ],
+    [
+      1097,
+      "Explicado!"
+    ]
+  ]
+}

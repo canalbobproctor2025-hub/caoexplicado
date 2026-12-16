@@ -1,0 +1,450 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele fica te encarando?",
+  "emoji": "👀",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "camera": "perto"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🍪"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "🧠"
+    },
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "feliz",
+      "itens": [
+        "👟"
+      ],
+      "balao": "🦮"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "amor",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "empe",
+      "humor": "bravo",
+      "balao": "⚠️"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Você está quieto, olha pro lado, e lá está ele te encarando. O que ele quer?",
+    "Às vezes é simples: ele sabe que dali pode sair comida.",
+    "Mas cachorros são especialistas em ler gente. Ele procura pistas do que você vai fazer.",
+    "Pegou o tênis? Ele já sabe que tem passeio.",
+    "E um olhar calmo, com o corpo relaxado, é puro vínculo entre vocês dois.",
+    "Só cuidado com olhar fixo e corpo duro. Aí é aviso, e é melhor dar espaço.",
+    "O seu está te olhando agora? Confere, comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Por que ele fica te encarando? 👀\n\nVocê está quieto, olha pro lado, e lá está ele te encarando. O que ele quer?\n\n🐾 Às vezes é simples: ele sabe que dali pode sair comida.\n🐾 Mas cachorros são especialistas em ler gente. Ele procura pistas do que você vai fazer.\n🐾 Pegou o tênis? Ele já sabe que tem passeio.\n🐾 E um olhar calmo, com o corpo relaxado, é puro vínculo entre vocês dois.\n🐾 Só cuidado com olhar fixo e corpo duro. Aí é aviso, e é melhor dar espaço.\n\nO que o seu quer quando te encara? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/10-te-observa.mp3",
+  "duracoes": [
+    182,
+    147,
+    189,
+    101,
+    193,
+    189,
+    206
+  ],
+  "palavras": [
+    [
+      0,
+      "Você"
+    ],
+    [
+      10,
+      "está"
+    ],
+    [
+      19,
+      "quieto,"
+    ],
+    [
+      41,
+      "olha"
+    ],
+    [
+      51,
+      "pro"
+    ],
+    [
+      59,
+      "lado,"
+    ],
+    [
+      75,
+      "e"
+    ],
+    [
+      78,
+      "lá"
+    ],
+    [
+      83,
+      "está"
+    ],
+    [
+      94,
+      "ele"
+    ],
+    [
+      103,
+      "te"
+    ],
+    [
+      108,
+      "encarando."
+    ],
+    [
+      139,
+      "O"
+    ],
+    [
+      142,
+      "que"
+    ],
+    [
+      151,
+      "ele"
+    ],
+    [
+      159,
+      "quer?"
+    ],
+    [
+      184,
+      "Às"
+    ],
+    [
+      189,
+      "vezes"
+    ],
+    [
+      203,
+      "é"
+    ],
+    [
+      205,
+      "simples:"
+    ],
+    [
+      233,
+      "ele"
+    ],
+    [
+      242,
+      "sabe"
+    ],
+    [
+      254,
+      "que"
+    ],
+    [
+      263,
+      "dali"
+    ],
+    [
+      275,
+      "pode"
+    ],
+    [
+      287,
+      "sair"
+    ],
+    [
+      299,
+      "comida."
+    ],
+    [
+      330,
+      "Mas"
+    ],
+    [
+      337,
+      "cachorros"
+    ],
+    [
+      356,
+      "são"
+    ],
+    [
+      363,
+      "especialistas"
+    ],
+    [
+      391,
+      "em"
+    ],
+    [
+      395,
+      "ler"
+    ],
+    [
+      401,
+      "gente."
+    ],
+    [
+      422,
+      "Ele"
+    ],
+    [
+      430,
+      "procura"
+    ],
+    [
+      447,
+      "pistas"
+    ],
+    [
+      463,
+      "do"
+    ],
+    [
+      468,
+      "que"
+    ],
+    [
+      475,
+      "você"
+    ],
+    [
+      485,
+      "vai"
+    ],
+    [
+      493,
+      "fazer."
+    ],
+    [
+      518,
+      "Pegou"
+    ],
+    [
+      533,
+      "o"
+    ],
+    [
+      536,
+      "tênis?"
+    ],
+    [
+      553,
+      "Ele"
+    ],
+    [
+      560,
+      "já"
+    ],
+    [
+      565,
+      "sabe"
+    ],
+    [
+      575,
+      "que"
+    ],
+    [
+      583,
+      "tem"
+    ],
+    [
+      590,
+      "passeio."
+    ],
+    [
+      620,
+      "E"
+    ],
+    [
+      623,
+      "um"
+    ],
+    [
+      630,
+      "olhar"
+    ],
+    [
+      645,
+      "calmo,"
+    ],
+    [
+      667,
+      "com"
+    ],
+    [
+      675,
+      "o"
+    ],
+    [
+      677,
+      "corpo"
+    ],
+    [
+      691,
+      "relaxado,"
+    ],
+    [
+      720,
+      "é"
+    ],
+    [
+      723,
+      "puro"
+    ],
+    [
+      735,
+      "vínculo"
+    ],
+    [
+      756,
+      "entre"
+    ],
+    [
+      771,
+      "vocês"
+    ],
+    [
+      786,
+      "dois."
+    ],
+    [
+      812,
+      "Só"
+    ],
+    [
+      817,
+      "cuidado"
+    ],
+    [
+      835,
+      "com"
+    ],
+    [
+      843,
+      "olhar"
+    ],
+    [
+      856,
+      "fixo"
+    ],
+    [
+      866,
+      "e"
+    ],
+    [
+      869,
+      "corpo"
+    ],
+    [
+      882,
+      "duro."
+    ],
+    [
+      900,
+      "Aí"
+    ],
+    [
+      908,
+      "é"
+    ],
+    [
+      911,
+      "aviso,"
+    ],
+    [
+      933,
+      "e"
+    ],
+    [
+      937,
+      "é"
+    ],
+    [
+      940,
+      "melhor"
+    ],
+    [
+      960,
+      "dar"
+    ],
+    [
+      970,
+      "espaço."
+    ],
+    [
+      1003,
+      "O"
+    ],
+    [
+      1005,
+      "seu"
+    ],
+    [
+      1012,
+      "está"
+    ],
+    [
+      1022,
+      "te"
+    ],
+    [
+      1026,
+      "olhando"
+    ],
+    [
+      1043,
+      "agora?"
+    ],
+    [
+      1059,
+      "Confere,"
+    ],
+    [
+      1090,
+      "comenta,"
+    ],
+    [
+      1117,
+      "e"
+    ],
+    [
+      1120,
+      "segue"
+    ],
+    [
+      1138,
+      "o"
+    ],
+    [
+      1141,
+      "Cão"
+    ],
+    [
+      1152,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "modelo": "historia",
+  "titulo": "Filhote ou tubarão?",
+  "emoji": "🦈",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "convite",
+      "humor": "feliz"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "🦷"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "convite",
+      "humor": "feliz",
+      "dois": "branco"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "curioso",
+      "tutor": "mao",
+      "balao": "✋",
+      "sinal": "no"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "normal",
+      "itens": [
+        "🧸"
+      ],
+      "balao": "🔁",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "sala",
+      "pose": "dormindo",
+      "humor": "dormindo",
+      "fx": "zzz"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🧸"
+      ]
+    }
+  ],
+  "narracao": [
+    "Se o seu filhote parece um tubarão, calma. Dá pra ensinar.",
+    "Ele morde porque os dentes estão nascendo, e porque é assim que filhotes brincam.",
+    "Com os irmãos, quem morde forte demais fica sem parceiro de brincadeira.",
+    "Então, não use a sua mão como brinquedo.",
+    "Mordeu? Pare de brincar, e ofereça um mordedor no lugar.",
+    "Se ele estiver impossível, pode ser sono. Filhote cansado morde mais.",
+    "Manda pra quem acabou de pegar um filhote, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Filhote ou tubarão? 🦈\n\nSe o seu filhote parece um tubarão, calma. Dá pra ensinar.\n\n🐾 Ele morde porque os dentes estão nascendo, e porque é assim que filhotes brincam.\n🐾 Com os irmãos, quem morde forte demais fica sem parceiro de brincadeira.\n🐾 Então, não use a sua mão como brinquedo.\n🐾 Mordeu? Pare de brincar, e ofereça um mordedor no lugar.\n🐾 Se ele estiver impossível, pode ser sono. Filhote cansado morde mais.\n\nO seu filhote mordia muito? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/35-filhote-morde.mp3",
+  "duracoes": [
+    130,
+    190,
+    168,
+    105,
+    147,
+    181,
+    175
+  ],
+  "palavras": [
+    [
+      0,
+      "Se"
+    ],
+    [
+      2,
+      "o"
+    ],
+    [
+      4,
+      "seu"
+    ],
+    [
+      10,
+      "filhote"
+    ],
+    [
+      24,
+      "parece"
+    ],
+    [
+      36,
+      "um"
+    ],
+    [
+      40,
+      "tubarão,"
+    ],
+    [
+      60,
+      "calma."
+    ],
+    [
+      86,
+      "Dá"
+    ],
+    [
+      92,
+      "pra"
+    ],
+    [
+      100,
+      "ensinar."
+    ],
+    [
+      132,
+      "Ele"
+    ],
+    [
+      139,
+      "morde"
+    ],
+    [
+      151,
+      "porque"
+    ],
+    [
+      165,
+      "os"
+    ],
+    [
+      170,
+      "dentes"
+    ],
+    [
+      184,
+      "estão"
+    ],
+    [
+      196,
+      "nascendo,"
+    ],
+    [
+      223,
+      "e"
+    ],
+    [
+      226,
+      "porque"
+    ],
+    [
+      242,
+      "é"
+    ],
+    [
+      245,
+      "assim"
+    ],
+    [
+      259,
+      "que"
+    ],
+    [
+      267,
+      "filhotes"
+    ],
+    [
+      289,
+      "brincam."
+    ],
+    [
+      320,
+      "Com"
+    ],
+    [
+      328,
+      "os"
+    ],
+    [
+      334,
+      "irmãos,"
+    ],
+    [
+      355,
+      "quem"
+    ],
+    [
+      364,
+      "morde"
+    ],
+    [
+      376,
+      "forte"
+    ],
+    [
+      388,
+      "demais"
+    ],
+    [
+      402,
+      "fica"
+    ],
+    [
+      412,
+      "sem"
+    ],
+    [
+      419,
+      "parceiro"
+    ],
+    [
+      438,
+      "de"
+    ],
+    [
+      444,
+      "brincadeira."
+    ],
+    [
+      490,
+      "Então,"
+    ],
+    [
+      514,
+      "não"
+    ],
+    [
+      522,
+      "use"
+    ],
+    [
+      530,
+      "a"
+    ],
+    [
+      533,
+      "sua"
+    ],
+    [
+      541,
+      "mão"
+    ],
+    [
+      549,
+      "como"
+    ],
+    [
+      559,
+      "brinquedo."
+    ],
+    [
+      596,
+      "Mordeu?"
+    ],
+    [
+      632,
+      "Pare"
+    ],
+    [
+      641,
+      "de"
+    ],
+    [
+      646,
+      "brincar,"
+    ],
+    [
+      665,
+      "e"
+    ],
+    [
+      667,
+      "ofereça"
+    ],
+    [
+      686,
+      "um"
+    ],
+    [
+      691,
+      "mordedor"
+    ],
+    [
+      712,
+      "no"
+    ],
+    [
+      717,
+      "lugar."
+    ],
+    [
+      743,
+      "Se"
+    ],
+    [
+      747,
+      "ele"
+    ],
+    [
+      752,
+      "estiver"
+    ],
+    [
+      766,
+      "impossível,"
+    ],
+    [
+      792,
+      "pode"
+    ],
+    [
+      806,
+      "ser"
+    ],
+    [
+      816,
+      "sono."
+    ],
+    [
+      840,
+      "Filhote"
+    ],
+    [
+      862,
+      "cansado"
+    ],
+    [
+      884,
+      "morde"
+    ],
+    [
+      900,
+      "mais."
+    ],
+    [
+      925,
+      "Manda"
+    ],
+    [
+      936,
+      "pra"
+    ],
+    [
+      942,
+      "quem"
+    ],
+    [
+      950,
+      "acabou"
+    ],
+    [
+      963,
+      "de"
+    ],
+    [
+      967,
+      "pegar"
+    ],
+    [
+      978,
+      "um"
+    ],
+    [
+      982,
+      "filhote,"
+    ],
+    [
+      1002,
+      "e"
+    ],
+    [
+      1005,
+      "segue"
+    ],
+    [
+      1022,
+      "o"
+    ],
+    [
+      1025,
+      "Cão"
+    ],
+    [
+      1035,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "modelo": "historia",
+  "titulo": "O ano pelos olhos do seu cão",
+  "emoji": "🎉",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "parque",
+      "pose": "correndo",
+      "humor": "feliz"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "itens": [
+        "🩴",
+        "🧦"
+      ]
+    },
+    {
+      "cenario": "banheiro",
+      "pose": "sentado",
+      "humor": "triste",
+      "fx": "gotas"
+    },
+    {
+      "cenario": "portaaberta",
+      "pose": "sentado",
+      "humor": "amor",
+      "balao": "🔑"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "fogos",
+      "pose": "sentado",
+      "humor": "feliz",
+      "tutor": "mao"
+    }
+  ],
+  "narracao": [
+    "Se o seu cachorro fizesse a retrospectiva do ano, ela seria assim.",
+    "Passeios: todos maravilhosos. Até aqueles de cinco minutos.",
+    "Chinelos destruídos: prefiro não comentar.",
+    "Banhos: muitos. Um absurdo.",
+    "Vezes em que você voltou pra casa: todas. A minha parte favorita.",
+    "Pedido pro ano novo: mais tempo com você. Só isso.",
+    "Feliz ano novo! Marca o seu melhor amigo de quatro patas, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "O ano pelos olhos do seu cão 🎉\n\nSe o seu cachorro fizesse a retrospectiva do ano, ela seria assim.\n\n🐾 Passeios: todos maravilhosos. Até aqueles de cinco minutos.\n🐾 Chinelos destruídos: prefiro não comentar.\n🐾 Banhos: muitos. Um absurdo.\n🐾 Vezes em que você voltou pra casa: todas. A minha parte favorita.\n🐾 Pedido pro ano novo: mais tempo com você. Só isso.\n\nQual foi o melhor momento de vocês em 2026? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/40-retrospectiva.mp3",
+  "duracoes": [
+    154,
+    163,
+    88,
+    98,
+    160,
+    133,
+    206
+  ],
+  "palavras": [
+    [
+      0,
+      "Se"
+    ],
+    [
+      2,
+      "o"
+    ],
+    [
+      4,
+      "seu"
+    ],
+    [
+      10,
+      "cachorro"
+    ],
+    [
+      27,
+      "fizesse"
+    ],
+    [
+      41,
+      "a"
+    ],
+    [
+      43,
+      "retrospectiva"
+    ],
+    [
+      70,
+      "do"
+    ],
+    [
+      76,
+      "ano,"
+    ],
+    [
+      97,
+      "ela"
+    ],
+    [
+      107,
+      "seria"
+    ],
+    [
+      125,
+      "assim."
+    ],
+    [
+      155,
+      "Passeios:"
+    ],
+    [
+      188,
+      "todos"
+    ],
+    [
+      200,
+      "maravilhosos."
+    ],
+    [
+      237,
+      "Até"
+    ],
+    [
+      246,
+      "aqueles"
+    ],
+    [
+      266,
+      "de"
+    ],
+    [
+      272,
+      "cinco"
+    ],
+    [
+      286,
+      "minutos."
+    ],
+    [
+      319,
+      "Chinelos"
+    ],
+    [
+      336,
+      "destruídos:"
+    ],
+    [
+      357,
+      "prefiro"
+    ],
+    [
+      372,
+      "não"
+    ],
+    [
+      379,
+      "comentar."
+    ],
+    [
+      409,
+      "Banhos:"
+    ],
+    [
+      437,
+      "muitos."
+    ],
+    [
+      458,
+      "Um"
+    ],
+    [
+      466,
+      "absurdo."
+    ],
+    [
+      505,
+      "Vezes"
+    ],
+    [
+      515,
+      "em"
+    ],
+    [
+      519,
+      "que"
+    ],
+    [
+      525,
+      "você"
+    ],
+    [
+      533,
+      "voltou"
+    ],
+    [
+      545,
+      "pra"
+    ],
+    [
+      551,
+      "casa:"
+    ],
+    [
+      566,
+      "todas."
+    ],
+    [
+      591,
+      "A"
+    ],
+    [
+      594,
+      "minha"
+    ],
+    [
+      610,
+      "parte"
+    ],
+    [
+      626,
+      "favorita."
+    ],
+    [
+      664,
+      "Pedido"
+    ],
+    [
+      681,
+      "pro"
+    ],
+    [
+      689,
+      "ano"
+    ],
+    [
+      698,
+      "novo:"
+    ],
+    [
+      717,
+      "mais"
+    ],
+    [
+      727,
+      "tempo"
+    ],
+    [
+      740,
+      "com"
+    ],
+    [
+      747,
+      "você."
+    ],
+    [
+      759,
+      "Só"
+    ],
+    [
+      767,
+      "isso."
+    ],
+    [
+      797,
+      "Feliz"
+    ],
+    [
+      813,
+      "ano"
+    ],
+    [
+      823,
+      "novo!"
+    ],
+    [
+      842,
+      "Marca"
+    ],
+    [
+      853,
+      "o"
+    ],
+    [
+      855,
+      "seu"
+    ],
+    [
+      861,
+      "melhor"
+    ],
+    [
+      874,
+      "amigo"
+    ],
+    [
+      885,
+      "de"
+    ],
+    [
+      889,
+      "quatro"
+    ],
+    [
+      902,
+      "patas,"
+    ],
+    [
+      918,
+      "e"
+    ],
+    [
+      921,
+      "segue"
+    ],
+    [
+      938,
+      "o"
+    ],
+    [
+      941,
+      "Cão"
+    ],
+    [
+      951,
+      "Explicado!"
+    ]
+  ]
+}

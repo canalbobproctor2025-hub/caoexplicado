@@ -1,0 +1,402 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele se joga em você?",
+  "emoji": "🫂",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "🫂"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "medo",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "rua",
+      "pose": "sentado",
+      "humor": "normal",
+      "tutor": "pernas",
+      "raca": "dogue"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "O seu cachorro encosta o corpo em você, com todo o peso? Isso é um elogio.",
+    "Ele não quer te dominar. Ele quer contato.",
+    "É o mais parecido com um abraço que um cachorro faz por vontade própria.",
+    "Em lugar novo, ele também se encosta pra se sentir seguro.",
+    "Cachorros grandes, como o dogue alemão, são famosos por essa mania.",
+    "Então, se a sua perna ficou dormente, parabéns: você foi escolhido.",
+    "Comenta o tamanho do seu grudinho, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Por que ele se joga em você? 🫂\n\nO seu cachorro encosta o corpo em você, com todo o peso? Isso é um elogio.\n\n🐾 Ele não quer te dominar. Ele quer contato.\n🐾 É o mais parecido com um abraço que um cachorro faz por vontade própria.\n🐾 Em lugar novo, ele também se encosta pra se sentir seguro.\n🐾 Cachorros grandes, como o dogue alemão, são famosos por essa mania.\n🐾 Então, se a sua perna ficou dormente, parabéns: você foi escolhido.\n\nO seu encosta em você ou deita em cima? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/37-encosta-peso.mp3",
+  "duracoes": [
+    175,
+    100,
+    158,
+    127,
+    181,
+    202,
+    146
+  ],
+  "palavras": [
+    [
+      0,
+      "O"
+    ],
+    [
+      0,
+      "seu"
+    ],
+    [
+      7,
+      "cachorro"
+    ],
+    [
+      25,
+      "encosta"
+    ],
+    [
+      40,
+      "o"
+    ],
+    [
+      42,
+      "corpo"
+    ],
+    [
+      53,
+      "em"
+    ],
+    [
+      58,
+      "você,"
+    ],
+    [
+      72,
+      "com"
+    ],
+    [
+      81,
+      "todo"
+    ],
+    [
+      94,
+      "o"
+    ],
+    [
+      97,
+      "peso?"
+    ],
+    [
+      116,
+      "Isso"
+    ],
+    [
+      131,
+      "é"
+    ],
+    [
+      134,
+      "um"
+    ],
+    [
+      142,
+      "elogio."
+    ],
+    [
+      177,
+      "Ele"
+    ],
+    [
+      183,
+      "não"
+    ],
+    [
+      188,
+      "quer"
+    ],
+    [
+      196,
+      "te"
+    ],
+    [
+      200,
+      "dominar."
+    ],
+    [
+      219,
+      "Ele"
+    ],
+    [
+      229,
+      "quer"
+    ],
+    [
+      242,
+      "contato."
+    ],
+    [
+      277,
+      "É"
+    ],
+    [
+      279,
+      "o"
+    ],
+    [
+      282,
+      "mais"
+    ],
+    [
+      291,
+      "parecido"
+    ],
+    [
+      309,
+      "com"
+    ],
+    [
+      316,
+      "um"
+    ],
+    [
+      321,
+      "abraço"
+    ],
+    [
+      335,
+      "que"
+    ],
+    [
+      343,
+      "um"
+    ],
+    [
+      348,
+      "cachorro"
+    ],
+    [
+      370,
+      "faz"
+    ],
+    [
+      378,
+      "por"
+    ],
+    [
+      386,
+      "vontade"
+    ],
+    [
+      405,
+      "própria."
+    ],
+    [
+      436,
+      "Em"
+    ],
+    [
+      442,
+      "lugar"
+    ],
+    [
+      457,
+      "novo,"
+    ],
+    [
+      471,
+      "ele"
+    ],
+    [
+      477,
+      "também"
+    ],
+    [
+      491,
+      "se"
+    ],
+    [
+      495,
+      "encosta"
+    ],
+    [
+      510,
+      "pra"
+    ],
+    [
+      517,
+      "se"
+    ],
+    [
+      521,
+      "sentir"
+    ],
+    [
+      534,
+      "seguro."
+    ],
+    [
+      561,
+      "Cachorros"
+    ],
+    [
+      584,
+      "grandes,"
+    ],
+    [
+      608,
+      "como"
+    ],
+    [
+      618,
+      "o"
+    ],
+    [
+      621,
+      "dogue"
+    ],
+    [
+      634,
+      "alemão,"
+    ],
+    [
+      657,
+      "são"
+    ],
+    [
+      667,
+      "famosos"
+    ],
+    [
+      690,
+      "por"
+    ],
+    [
+      700,
+      "essa"
+    ],
+    [
+      714,
+      "mania."
+    ],
+    [
+      743,
+      "Então,"
+    ],
+    [
+      766,
+      "se"
+    ],
+    [
+      771,
+      "a"
+    ],
+    [
+      773,
+      "sua"
+    ],
+    [
+      780,
+      "perna"
+    ],
+    [
+      793,
+      "ficou"
+    ],
+    [
+      805,
+      "dormente,"
+    ],
+    [
+      831,
+      "parabéns:"
+    ],
+    [
+      867,
+      "você"
+    ],
+    [
+      880,
+      "foi"
+    ],
+    [
+      890,
+      "escolhido."
+    ],
+    [
+      933,
+      "Comenta"
+    ],
+    [
+      950,
+      "o"
+    ],
+    [
+      952,
+      "tamanho"
+    ],
+    [
+      969,
+      "do"
+    ],
+    [
+      974,
+      "seu"
+    ],
+    [
+      981,
+      "grudinho,"
+    ],
+    [
+      1005,
+      "e"
+    ],
+    [
+      1009,
+      "segue"
+    ],
+    [
+      1025,
+      "o"
+    ],
+    [
+      1029,
+      "Cão"
+    ],
+    [
+      1038,
+      "Explicado!"
+    ]
+  ]
+}

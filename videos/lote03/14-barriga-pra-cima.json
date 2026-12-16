@@ -1,0 +1,447 @@
+{
+  "modelo": "historia",
+  "titulo": "Barriga pra cima é carinho?",
+  "emoji": "🙃",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "barriga",
+      "humor": "feliz"
+    },
+    {
+      "cenario": "sala",
+      "pose": "barriga",
+      "humor": "amor",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "barriga",
+      "humor": "medo",
+      "balao": "✋"
+    },
+    {
+      "cenario": "sala",
+      "pose": "barriga",
+      "humor": "sono",
+      "balao": "🥵"
+    },
+    {
+      "cenario": "noite",
+      "pose": "barriga",
+      "humor": "dormindo",
+      "fx": "zzz"
+    },
+    {
+      "cenario": "sala",
+      "pose": "barriga",
+      "humor": "surpreso",
+      "camera": "perto",
+      "tutor": "mao"
+    },
+    {
+      "cenario": "sala",
+      "pose": "barriga",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Barriga pra cima nem sempre é pedido de carinho. Repare na diferença.",
+    "Corpo mole, boca aberta e rabo solto: pode coçar, que ele está adorando.",
+    "Mas corpo duro, rabo encolhido e boca fechada querem dizer: por favor, não me machuque.",
+    "Às vezes é só calor. A barriga tem pouco pelo, e ajuda a refrescar.",
+    "E quando ele dorme assim do seu lado, é confiança total.",
+    "Na dúvida, faça carinho por três segundos e pare. Se ele pedir mais, continue.",
+    "Posta uma foto do seu nessa pose e marca a gente. Segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Barriga pra cima é carinho? 🙃\n\nBarriga pra cima nem sempre é pedido de carinho. Repare na diferença.\n\n🐾 Corpo mole, boca aberta e rabo solto: pode coçar, que ele está adorando.\n🐾 Mas corpo duro, rabo encolhido e boca fechada querem dizer: por favor, não me machuque.\n🐾 Às vezes é só calor. A barriga tem pouco pelo, e ajuda a refrescar.\n🐾 E quando ele dorme assim do seu lado, é confiança total.\n🐾 Na dúvida, faça carinho por três segundos e pare. Se ele pedir mais, continue.\n\nO seu dorme de barriga pra cima? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/14-barriga-pra-cima.mp3",
+  "duracoes": [
+    175,
+    196,
+    232,
+    168,
+    134,
+    207,
+    192
+  ],
+  "palavras": [
+    [
+      0,
+      "Barriga"
+    ],
+    [
+      16,
+      "pra"
+    ],
+    [
+      23,
+      "cima"
+    ],
+    [
+      33,
+      "nem"
+    ],
+    [
+      40,
+      "sempre"
+    ],
+    [
+      54,
+      "é"
+    ],
+    [
+      57,
+      "pedido"
+    ],
+    [
+      71,
+      "de"
+    ],
+    [
+      77,
+      "carinho."
+    ],
+    [
+      105,
+      "Repare"
+    ],
+    [
+      125,
+      "na"
+    ],
+    [
+      131,
+      "diferença."
+    ],
+    [
+      174,
+      "Corpo"
+    ],
+    [
+      191,
+      "mole,"
+    ],
+    [
+      211,
+      "boca"
+    ],
+    [
+      223,
+      "aberta"
+    ],
+    [
+      242,
+      "e"
+    ],
+    [
+      245,
+      "rabo"
+    ],
+    [
+      257,
+      "solto:"
+    ],
+    [
+      284,
+      "pode"
+    ],
+    [
+      297,
+      "coçar,"
+    ],
+    [
+      318,
+      "que"
+    ],
+    [
+      325,
+      "ele"
+    ],
+    [
+      332,
+      "está"
+    ],
+    [
+      341,
+      "adorando."
+    ],
+    [
+      373,
+      "Mas"
+    ],
+    [
+      382,
+      "corpo"
+    ],
+    [
+      397,
+      "duro,"
+    ],
+    [
+      414,
+      "rabo"
+    ],
+    [
+      425,
+      "encolhido"
+    ],
+    [
+      449,
+      "e"
+    ],
+    [
+      451,
+      "boca"
+    ],
+    [
+      462,
+      "fechada"
+    ],
+    [
+      481,
+      "querem"
+    ],
+    [
+      497,
+      "dizer:"
+    ],
+    [
+      522,
+      "por"
+    ],
+    [
+      531,
+      "favor,"
+    ],
+    [
+      552,
+      "não"
+    ],
+    [
+      561,
+      "me"
+    ],
+    [
+      567,
+      "machuque."
+    ],
+    [
+      605,
+      "Às"
+    ],
+    [
+      611,
+      "vezes"
+    ],
+    [
+      627,
+      "é"
+    ],
+    [
+      631,
+      "só"
+    ],
+    [
+      637,
+      "calor."
+    ],
+    [
+      661,
+      "A"
+    ],
+    [
+      663,
+      "barriga"
+    ],
+    [
+      680,
+      "tem"
+    ],
+    [
+      687,
+      "pouco"
+    ],
+    [
+      698,
+      "pelo,"
+    ],
+    [
+      712,
+      "e"
+    ],
+    [
+      715,
+      "ajuda"
+    ],
+    [
+      730,
+      "a"
+    ],
+    [
+      733,
+      "refrescar."
+    ],
+    [
+      772,
+      "E"
+    ],
+    [
+      775,
+      "quando"
+    ],
+    [
+      788,
+      "ele"
+    ],
+    [
+      795,
+      "dorme"
+    ],
+    [
+      807,
+      "assim"
+    ],
+    [
+      818,
+      "do"
+    ],
+    [
+      823,
+      "seu"
+    ],
+    [
+      830,
+      "lado,"
+    ],
+    [
+      841,
+      "é"
+    ],
+    [
+      844,
+      "confiança"
+    ],
+    [
+      877,
+      "total."
+    ],
+    [
+      908,
+      "Na"
+    ],
+    [
+      913,
+      "dúvida,"
+    ],
+    [
+      930,
+      "faça"
+    ],
+    [
+      941,
+      "carinho"
+    ],
+    [
+      961,
+      "por"
+    ],
+    [
+      970,
+      "três"
+    ],
+    [
+      981,
+      "segundos"
+    ],
+    [
+      1004,
+      "e"
+    ],
+    [
+      1006,
+      "pare."
+    ],
+    [
+      1029,
+      "Se"
+    ],
+    [
+      1033,
+      "ele"
+    ],
+    [
+      1040,
+      "pedir"
+    ],
+    [
+      1051,
+      "mais,"
+    ],
+    [
+      1063,
+      "continue."
+    ],
+    [
+      1112,
+      "Posta"
+    ],
+    [
+      1125,
+      "uma"
+    ],
+    [
+      1132,
+      "foto"
+    ],
+    [
+      1143,
+      "do"
+    ],
+    [
+      1148,
+      "seu"
+    ],
+    [
+      1156,
+      "nessa"
+    ],
+    [
+      1169,
+      "pose"
+    ],
+    [
+      1179,
+      "e"
+    ],
+    [
+      1185,
+      "marca"
+    ],
+    [
+      1200,
+      "a"
+    ],
+    [
+      1203,
+      "gente."
+    ],
+    [
+      1227,
+      "Segue"
+    ],
+    [
+      1243,
+      "o"
+    ],
+    [
+      1246,
+      "Cão"
+    ],
+    [
+      1255,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele te olha nessa hora?",
+  "emoji": "💩",
+  "cenas": [
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "surpreso",
+      "itens": [
+        "💩"
+      ]
+    },
+    {
+      "cenario": "antigo",
+      "pose": "empe",
+      "humor": "medo",
+      "raca": "lobo",
+      "balao": "👁️"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "curioso",
+      "camera": "perto"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "normal",
+      "tutor": "pernas",
+      "balao": "🛡️"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🍪"
+    },
+    {
+      "cenario": "parque",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando",
+      "balao": "🛍️",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Por que o seu cachorro te encara bem na hora do cocô?",
+    "É que, nessa hora, ele não consegue correr nem se defender.",
+    "Muita gente que estuda cães acredita que ele olha pra você em busca de segurança.",
+    "É como se dissesse: fica de olho aí, que eu estou ocupado!",
+    "Ou ele só lembra que, depois, sempre vem um elogio ou um petisco.",
+    "Então respeite o momento, e depois recolha, por favor.",
+    "O seu te encara ou tem vergonha? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Por que ele te olha nessa hora? 💩\n\nPor que o seu cachorro te encara bem na hora do cocô?\n\n🐾 É que, nessa hora, ele não consegue correr nem se defender.\n🐾 Muita gente que estuda cães acredita que ele olha pra você em busca de segurança.\n🐾 É como se dissesse: fica de olho aí, que eu estou ocupado!\n🐾 Ou ele só lembra que, depois, sempre vem um elogio ou um petisco.\n🐾 Então respeite o momento, e depois recolha, por favor.\n\nO seu te encara nessa hora? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/39-olha-fazendo-coco.mp3",
+  "duracoes": [
+    106,
+    146,
+    169,
+    136,
+    163,
+    124,
+    179
+  ],
+  "palavras": [
+    [
+      0,
+      "Por"
+    ],
+    [
+      5,
+      "que"
+    ],
+    [
+      11,
+      "o"
+    ],
+    [
+      13,
+      "seu"
+    ],
+    [
+      19,
+      "cachorro"
+    ],
+    [
+      35,
+      "te"
+    ],
+    [
+      39,
+      "encara"
+    ],
+    [
+      51,
+      "bem"
+    ],
+    [
+      58,
+      "na"
+    ],
+    [
+      64,
+      "hora"
+    ],
+    [
+      77,
+      "do"
+    ],
+    [
+      84,
+      "cocô?"
+    ],
+    [
+      109,
+      "É"
+    ],
+    [
+      114,
+      "que,"
+    ],
+    [
+      133,
+      "nessa"
+    ],
+    [
+      147,
+      "hora,"
+    ],
+    [
+      163,
+      "ele"
+    ],
+    [
+      170,
+      "não"
+    ],
+    [
+      177,
+      "consegue"
+    ],
+    [
+      196,
+      "correr"
+    ],
+    [
+      211,
+      "nem"
+    ],
+    [
+      218,
+      "se"
+    ],
+    [
+      223,
+      "defender."
+    ],
+    [
+      254,
+      "Muita"
+    ],
+    [
+      264,
+      "gente"
+    ],
+    [
+      273,
+      "que"
+    ],
+    [
+      279,
+      "estuda"
+    ],
+    [
+      291,
+      "cães"
+    ],
+    [
+      298,
+      "acredita"
+    ],
+    [
+      314,
+      "que"
+    ],
+    [
+      319,
+      "ele"
+    ],
+    [
+      327,
+      "olha"
+    ],
+    [
+      338,
+      "pra"
+    ],
+    [
+      347,
+      "você"
+    ],
+    [
+      359,
+      "em"
+    ],
+    [
+      364,
+      "busca"
+    ],
+    [
+      379,
+      "de"
+    ],
+    [
+      384,
+      "segurança."
+    ],
+    [
+      424,
+      "É"
+    ],
+    [
+      426,
+      "como"
+    ],
+    [
+      437,
+      "se"
+    ],
+    [
+      443,
+      "dissesse:"
+    ],
+    [
+      472,
+      "fica"
+    ],
+    [
+      481,
+      "de"
+    ],
+    [
+      485,
+      "olho"
+    ],
+    [
+      495,
+      "aí,"
+    ],
+    [
+      500,
+      "que"
+    ],
+    [
+      508,
+      "eu"
+    ],
+    [
+      514,
+      "estou"
+    ],
+    [
+      527,
+      "ocupado!"
+    ],
+    [
+      559,
+      "Ou"
+    ],
+    [
+      564,
+      "ele"
+    ],
+    [
+      570,
+      "só"
+    ],
+    [
+      575,
+      "lembra"
+    ],
+    [
+      588,
+      "que,"
+    ],
+    [
+      595,
+      "depois,"
+    ],
+    [
+      623,
+      "sempre"
+    ],
+    [
+      641,
+      "vem"
+    ],
+    [
+      650,
+      "um"
+    ],
+    [
+      656,
+      "elogio"
+    ],
+    [
+      675,
+      "ou"
+    ],
+    [
+      681,
+      "um"
+    ],
+    [
+      687,
+      "petisco."
+    ],
+    [
+      721,
+      "Então"
+    ],
+    [
+      732,
+      "respeite"
+    ],
+    [
+      748,
+      "o"
+    ],
+    [
+      750,
+      "momento,"
+    ],
+    [
+      770,
+      "e"
+    ],
+    [
+      773,
+      "depois"
+    ],
+    [
+      788,
+      "recolha,"
+    ],
+    [
+      807,
+      "por"
+    ],
+    [
+      817,
+      "favor."
+    ],
+    [
+      847,
+      "O"
+    ],
+    [
+      849,
+      "seu"
+    ],
+    [
+      857,
+      "te"
+    ],
+    [
+      862,
+      "encara"
+    ],
+    [
+      878,
+      "ou"
+    ],
+    [
+      883,
+      "tem"
+    ],
+    [
+      891,
+      "vergonha?"
+    ],
+    [
+      918,
+      "Comenta,"
+    ],
+    [
+      941,
+      "e"
+    ],
+    [
+      944,
+      "segue"
+    ],
+    [
+      960,
+      "o"
+    ],
+    [
+      963,
+      "Cão"
+    ],
+    [
+      973,
+      "Explicado!"
+    ]
+  ]
+}

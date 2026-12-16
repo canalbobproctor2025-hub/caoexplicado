@@ -1,0 +1,448 @@
+{
+  "modelo": "historia",
+  "titulo": "5 cães gigantes de verdade",
+  "emoji": "🐘",
+  "cenas": [
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "dogue"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "saobernardo",
+      "placa": "São Bernardo",
+      "numero": "5"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "normal",
+      "raca": "terranova",
+      "placa": "Terra Nova",
+      "numero": "4"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "normal",
+      "raca": "mastim",
+      "placa": "Mastim Tibetano",
+      "numero": "3"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "wolfhound",
+      "placa": "Wolfhound Irlandês",
+      "numero": "2"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "dogue",
+      "placa": "Dogue Alemão",
+      "numero": "1",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "dogue",
+      "dois": "chihuahua"
+    }
+  ],
+  "narracao": [
+    "Cinco cachorros tão grandes, que parecem de mentira.",
+    "O são bernardo, resgatista famoso dos Alpes, pode passar dos setenta quilos.",
+    "O terra nova é um nadador incrível, com pele entre os dedos.",
+    "O mastim tibetano tem juba de leão, e guardava rebanhos nas montanhas.",
+    "O wolfhound irlandês é a raça mais alta, em média, e foi criado pra caçar lobos.",
+    "E o dogue alemão é dono do recorde: Zeus media mais de um metro e dez, até o ombro!",
+    "Qual deles caberia no seu sofá? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "5 cães gigantes de verdade 🐘\n\nCinco cachorros tão grandes, que parecem de mentira.\n\n🐾 O são bernardo, resgatista famoso dos Alpes, pode passar dos setenta quilos.\n🐾 O terra nova é um nadador incrível, com pele entre os dedos.\n🐾 O mastim tibetano tem juba de leão, e guardava rebanhos nas montanhas.\n🐾 O wolfhound irlandês é a raça mais alta, em média, e foi criado pra caçar lobos.\n🐾 E o dogue alemão é dono do recorde: Zeus media mais de um metro e dez, até o ombro!\n\nVocê teria um gigante em casa? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/24-gigantes.mp3",
+  "duracoes": [
+    123,
+    185,
+    151,
+    172,
+    191,
+    201,
+    179
+  ],
+  "palavras": [
+    [
+      0,
+      "Cinco"
+    ],
+    [
+      10,
+      "cachorros"
+    ],
+    [
+      28,
+      "tão"
+    ],
+    [
+      35,
+      "grandes,"
+    ],
+    [
+      54,
+      "que"
+    ],
+    [
+      63,
+      "parecem"
+    ],
+    [
+      84,
+      "de"
+    ],
+    [
+      90,
+      "mentira."
+    ],
+    [
+      125,
+      "O"
+    ],
+    [
+      128,
+      "são"
+    ],
+    [
+      136,
+      "bernardo,"
+    ],
+    [
+      158,
+      "resgatista"
+    ],
+    [
+      181,
+      "famoso"
+    ],
+    [
+      195,
+      "dos"
+    ],
+    [
+      202,
+      "Alpes,"
+    ],
+    [
+      220,
+      "pode"
+    ],
+    [
+      232,
+      "passar"
+    ],
+    [
+      250,
+      "dos"
+    ],
+    [
+      259,
+      "setenta"
+    ],
+    [
+      280,
+      "quilos."
+    ],
+    [
+      311,
+      "O"
+    ],
+    [
+      313,
+      "terra"
+    ],
+    [
+      328,
+      "nova"
+    ],
+    [
+      339,
+      "é"
+    ],
+    [
+      342,
+      "um"
+    ],
+    [
+      348,
+      "nadador"
+    ],
+    [
+      368,
+      "incrível,"
+    ],
+    [
+      399,
+      "com"
+    ],
+    [
+      407,
+      "pele"
+    ],
+    [
+      417,
+      "entre"
+    ],
+    [
+      430,
+      "os"
+    ],
+    [
+      435,
+      "dedos."
+    ],
+    [
+      461,
+      "O"
+    ],
+    [
+      464,
+      "mastim"
+    ],
+    [
+      480,
+      "tibetano"
+    ],
+    [
+      501,
+      "tem"
+    ],
+    [
+      509,
+      "juba"
+    ],
+    [
+      519,
+      "de"
+    ],
+    [
+      525,
+      "leão,"
+    ],
+    [
+      543,
+      "e"
+    ],
+    [
+      545,
+      "guardava"
+    ],
+    [
+      567,
+      "rebanhos"
+    ],
+    [
+      588,
+      "nas"
+    ],
+    [
+      596,
+      "montanhas."
+    ],
+    [
+      633,
+      "O"
+    ],
+    [
+      635,
+      "wolfhound"
+    ],
+    [
+      657,
+      "irlandês"
+    ],
+    [
+      677,
+      "é"
+    ],
+    [
+      679,
+      "a"
+    ],
+    [
+      682,
+      "raça"
+    ],
+    [
+      692,
+      "mais"
+    ],
+    [
+      702,
+      "alta,"
+    ],
+    [
+      712,
+      "em"
+    ],
+    [
+      719,
+      "média,"
+    ],
+    [
+      740,
+      "e"
+    ],
+    [
+      743,
+      "foi"
+    ],
+    [
+      752,
+      "criado"
+    ],
+    [
+      770,
+      "pra"
+    ],
+    [
+      779,
+      "caçar"
+    ],
+    [
+      794,
+      "lobos."
+    ],
+    [
+      822,
+      "E"
+    ],
+    [
+      825,
+      "o"
+    ],
+    [
+      828,
+      "dogue"
+    ],
+    [
+      841,
+      "alemão"
+    ],
+    [
+      857,
+      "é"
+    ],
+    [
+      860,
+      "dono"
+    ],
+    [
+      871,
+      "do"
+    ],
+    [
+      876,
+      "recorde:"
+    ],
+    [
+      906,
+      "Zeus"
+    ],
+    [
+      916,
+      "media"
+    ],
+    [
+      928,
+      "mais"
+    ],
+    [
+      937,
+      "de"
+    ],
+    [
+      942,
+      "um"
+    ],
+    [
+      947,
+      "metro"
+    ],
+    [
+      958,
+      "e"
+    ],
+    [
+      961,
+      "dez,"
+    ],
+    [
+      971,
+      "até"
+    ],
+    [
+      984,
+      "o"
+    ],
+    [
+      989,
+      "ombro!"
+    ],
+    [
+      1023,
+      "Qual"
+    ],
+    [
+      1033,
+      "deles"
+    ],
+    [
+      1045,
+      "caberia"
+    ],
+    [
+      1062,
+      "no"
+    ],
+    [
+      1067,
+      "seu"
+    ],
+    [
+      1074,
+      "sofá?"
+    ],
+    [
+      1092,
+      "Comenta,"
+    ],
+    [
+      1118,
+      "e"
+    ],
+    [
+      1122,
+      "segue"
+    ],
+    [
+      1138,
+      "o"
+    ],
+    [
+      1141,
+      "Cão"
+    ],
+    [
+      1151,
+      "Explicado!"
+    ]
+  ]
+}

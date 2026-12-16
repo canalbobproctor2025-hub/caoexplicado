@@ -1,0 +1,416 @@
+{
+  "modelo": "historia",
+  "titulo": "Seu cão virou um trenó?",
+  "emoji": "🛷",
+  "cenas": [
+    {
+      "cenario": "rua",
+      "pose": "correndo",
+      "humor": "feliz",
+      "tutor": "andando"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "curioso",
+      "camera": "perto",
+      "balao": "🌳"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "curioso",
+      "tutor": "pernas",
+      "placa": "Puxou? Pare",
+      "numero": "1"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "feliz",
+      "tutor": "pernas",
+      "placa": "Afrouxou? Ande",
+      "numero": "2"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🍪",
+      "sinal": "ok",
+      "placa": "Premie do seu lado",
+      "numero": "3"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "normal",
+      "fx": "cheiro"
+    },
+    {
+      "cenario": "rua",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando"
+    }
+  ],
+  "narracao": [
+    "Se o seu cachorro te arrasta no passeio, é porque puxar funciona.",
+    "Pensa na cabeça dele: eu puxo, e chego mais rápido na árvore.",
+    "Então faça assim. Puxou? Vire uma estátua. Não dê nem mais um passo.",
+    "A guia afrouxou? Elogie, e volte a andar na hora.",
+    "Quando ele andar do seu lado, dê um petisco ali mesmo.",
+    "E deixe ele cheirar bastante. Um passeio sem farejar não cansa de verdade.",
+    "Nos primeiros dias demora, depois vira hábito. Salva, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Seu cão virou um trenó? 🛷\n\nSe o seu cachorro te arrasta no passeio, é porque puxar funciona.\n\n🐾 Pensa na cabeça dele: eu puxo, e chego mais rápido na árvore.\n🐾 Então faça assim. Puxou? Vire uma estátua. Não dê nem mais um passo.\n🐾 A guia afrouxou? Elogie, e volte a andar na hora.\n🐾 Quando ele andar do seu lado, dê um petisco ali mesmo.\n🐾 E deixe ele cheirar bastante. Um passeio sem farejar não cansa de verdade.\n\nQuem passeia com quem aí na sua casa? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/16-puxa-guia.mp3",
+  "duracoes": [
+    147,
+    148,
+    183,
+    144,
+    113,
+    173,
+    202
+  ],
+  "palavras": [
+    [
+      0,
+      "Se"
+    ],
+    [
+      1,
+      "o"
+    ],
+    [
+      3,
+      "seu"
+    ],
+    [
+      9,
+      "cachorro"
+    ],
+    [
+      25,
+      "te"
+    ],
+    [
+      29,
+      "arrasta"
+    ],
+    [
+      42,
+      "no"
+    ],
+    [
+      46,
+      "passeio,"
+    ],
+    [
+      67,
+      "é"
+    ],
+    [
+      71,
+      "porque"
+    ],
+    [
+      91,
+      "puxar"
+    ],
+    [
+      107,
+      "funciona."
+    ],
+    [
+      147,
+      "Pensa"
+    ],
+    [
+      159,
+      "na"
+    ],
+    [
+      164,
+      "cabeça"
+    ],
+    [
+      179,
+      "dele:"
+    ],
+    [
+      193,
+      "eu"
+    ],
+    [
+      201,
+      "puxo,"
+    ],
+    [
+      219,
+      "e"
+    ],
+    [
+      222,
+      "chego"
+    ],
+    [
+      235,
+      "mais"
+    ],
+    [
+      246,
+      "rápido"
+    ],
+    [
+      262,
+      "na"
+    ],
+    [
+      267,
+      "árvore."
+    ],
+    [
+      297,
+      "Então"
+    ],
+    [
+      308,
+      "faça"
+    ],
+    [
+      318,
+      "assim."
+    ],
+    [
+      339,
+      "Puxou?"
+    ],
+    [
+      363,
+      "Vire"
+    ],
+    [
+      372,
+      "uma"
+    ],
+    [
+      379,
+      "estátua."
+    ],
+    [
+      400,
+      "Não"
+    ],
+    [
+      411,
+      "dê"
+    ],
+    [
+      418,
+      "nem"
+    ],
+    [
+      428,
+      "mais"
+    ],
+    [
+      442,
+      "um"
+    ],
+    [
+      449,
+      "passo."
+    ],
+    [
+      479,
+      "A"
+    ],
+    [
+      482,
+      "guia"
+    ],
+    [
+      494,
+      "afrouxou?"
+    ],
+    [
+      529,
+      "Elogie,"
+    ],
+    [
+      554,
+      "e"
+    ],
+    [
+      557,
+      "volte"
+    ],
+    [
+      572,
+      "a"
+    ],
+    [
+      575,
+      "andar"
+    ],
+    [
+      590,
+      "na"
+    ],
+    [
+      596,
+      "hora."
+    ],
+    [
+      620,
+      "Quando"
+    ],
+    [
+      632,
+      "ele"
+    ],
+    [
+      638,
+      "andar"
+    ],
+    [
+      648,
+      "do"
+    ],
+    [
+      652,
+      "seu"
+    ],
+    [
+      658,
+      "lado,"
+    ],
+    [
+      673,
+      "dê"
+    ],
+    [
+      678,
+      "um"
+    ],
+    [
+      683,
+      "petisco"
+    ],
+    [
+      702,
+      "ali"
+    ],
+    [
+      710,
+      "mesmo."
+    ],
+    [
+      736,
+      "E"
+    ],
+    [
+      739,
+      "deixe"
+    ],
+    [
+      751,
+      "ele"
+    ],
+    [
+      759,
+      "cheirar"
+    ],
+    [
+      776,
+      "bastante."
+    ],
+    [
+      805,
+      "Um"
+    ],
+    [
+      810,
+      "passeio"
+    ],
+    [
+      828,
+      "sem"
+    ],
+    [
+      836,
+      "farejar"
+    ],
+    [
+      853,
+      "não"
+    ],
+    [
+      861,
+      "cansa"
+    ],
+    [
+      874,
+      "de"
+    ],
+    [
+      879,
+      "verdade."
+    ],
+    [
+      910,
+      "Nos"
+    ],
+    [
+      916,
+      "primeiros"
+    ],
+    [
+      936,
+      "dias"
+    ],
+    [
+      945,
+      "demora,"
+    ],
+    [
+      960,
+      "depois"
+    ],
+    [
+      977,
+      "vira"
+    ],
+    [
+      988,
+      "hábito."
+    ],
+    [
+      1014,
+      "Salva,"
+    ],
+    [
+      1033,
+      "e"
+    ],
+    [
+      1036,
+      "segue"
+    ],
+    [
+      1050,
+      "o"
+    ],
+    [
+      1053,
+      "Cão"
+    ],
+    [
+      1062,
+      "Explicado!"
+    ]
+  ]
+}

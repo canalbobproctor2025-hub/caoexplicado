@@ -1,0 +1,435 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele cavouca a cama?",
+  "emoji": "🛌",
+  "cenas": [
+    {
+      "cenario": "quarto",
+      "pose": "cavando",
+      "humor": "normal"
+    },
+    {
+      "cenario": "antigo",
+      "pose": "cavando",
+      "humor": "normal",
+      "raca": "lobo",
+      "fx": "poeira"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "cavando",
+      "humor": "feliz",
+      "balao": "👃"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "deitado",
+      "humor": "feliz"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "empe",
+      "humor": "curioso",
+      "itens": [
+        "🧣"
+      ],
+      "balao": "💡"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "💅",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "dormindo",
+      "humor": "dormindo",
+      "fx": "zzz"
+    }
+  ],
+  "narracao": [
+    "Antes de dormir, ele cavouca a cama, como se fosse abrir um buraco no colchão.",
+    "Os ancestrais dele cavavam a terra, pra fazer um ninho na temperatura certa.",
+    "Além disso, as patinhas deixam cheiro. É tipo escrever: essa cama é minha!",
+    "E muitas vezes ele só está deixando a coberta fofinha.",
+    "Quer salvar o seu lençol? Dê uma mantinha velha, só pra ele bagunçar.",
+    "Mantenha as unhas aparadas, e repare se ele não faz isso o dia inteiro.",
+    "Marca quem já perdeu um lençol assim, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Por que ele cavouca a cama? 🛌\n\nAntes de dormir, ele cavouca a cama, como se fosse abrir um buraco no colchão.\n\n🐾 Os ancestrais dele cavavam a terra, pra fazer um ninho na temperatura certa.\n🐾 Além disso, as patinhas deixam cheiro. É tipo escrever: essa cama é minha!\n🐾 E muitas vezes ele só está deixando a coberta fofinha.\n🐾 Quer salvar o seu lençol? Dê uma mantinha velha, só pra ele bagunçar.\n🐾 Mantenha as unhas aparadas, e repare se ele não faz isso o dia inteiro.\n\nO seu cavouca a cama ou o sofá? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/34-escava-cama.mp3",
+  "duracoes": [
+    180,
+    203,
+    197,
+    109,
+    161,
+    163,
+    146
+  ],
+  "palavras": [
+    [
+      1,
+      "Antes"
+    ],
+    [
+      13,
+      "de"
+    ],
+    [
+      18,
+      "dormir,"
+    ],
+    [
+      38,
+      "ele"
+    ],
+    [
+      47,
+      "cavouca"
+    ],
+    [
+      68,
+      "a"
+    ],
+    [
+      71,
+      "cama,"
+    ],
+    [
+      90,
+      "como"
+    ],
+    [
+      100,
+      "se"
+    ],
+    [
+      105,
+      "fosse"
+    ],
+    [
+      117,
+      "abrir"
+    ],
+    [
+      129,
+      "um"
+    ],
+    [
+      134,
+      "buraco"
+    ],
+    [
+      149,
+      "no"
+    ],
+    [
+      154,
+      "colchão."
+    ],
+    [
+      183,
+      "Os"
+    ],
+    [
+      189,
+      "ancestrais"
+    ],
+    [
+      217,
+      "dele"
+    ],
+    [
+      229,
+      "cavavam"
+    ],
+    [
+      249,
+      "a"
+    ],
+    [
+      251,
+      "terra,"
+    ],
+    [
+      274,
+      "pra"
+    ],
+    [
+      283,
+      "fazer"
+    ],
+    [
+      298,
+      "um"
+    ],
+    [
+      304,
+      "ninho"
+    ],
+    [
+      319,
+      "na"
+    ],
+    [
+      325,
+      "temperatura"
+    ],
+    [
+      358,
+      "certa."
+    ],
+    [
+      386,
+      "Além"
+    ],
+    [
+      395,
+      "disso,"
+    ],
+    [
+      410,
+      "as"
+    ],
+    [
+      414,
+      "patinhas"
+    ],
+    [
+      432,
+      "deixam"
+    ],
+    [
+      445,
+      "cheiro."
+    ],
+    [
+      465,
+      "É"
+    ],
+    [
+      468,
+      "tipo"
+    ],
+    [
+      477,
+      "escrever:"
+    ],
+    [
+      508,
+      "essa"
+    ],
+    [
+      526,
+      "cama"
+    ],
+    [
+      543,
+      "é"
+    ],
+    [
+      548,
+      "minha!"
+    ],
+    [
+      582,
+      "E"
+    ],
+    [
+      584,
+      "muitas"
+    ],
+    [
+      594,
+      "vezes"
+    ],
+    [
+      602,
+      "ele"
+    ],
+    [
+      607,
+      "só"
+    ],
+    [
+      610,
+      "está"
+    ],
+    [
+      617,
+      "deixando"
+    ],
+    [
+      630,
+      "a"
+    ],
+    [
+      633,
+      "coberta"
+    ],
+    [
+      655,
+      "fofinha."
+    ],
+    [
+      690,
+      "Quer"
+    ],
+    [
+      699,
+      "salvar"
+    ],
+    [
+      713,
+      "o"
+    ],
+    [
+      715,
+      "seu"
+    ],
+    [
+      722,
+      "lençol?"
+    ],
+    [
+      745,
+      "Dê"
+    ],
+    [
+      750,
+      "uma"
+    ],
+    [
+      757,
+      "mantinha"
+    ],
+    [
+      775,
+      "velha,"
+    ],
+    [
+      793,
+      "só"
+    ],
+    [
+      799,
+      "pra"
+    ],
+    [
+      808,
+      "ele"
+    ],
+    [
+      817,
+      "bagunçar."
+    ],
+    [
+      853,
+      "Mantenha"
+    ],
+    [
+      870,
+      "as"
+    ],
+    [
+      875,
+      "unhas"
+    ],
+    [
+      886,
+      "aparadas,"
+    ],
+    [
+      907,
+      "e"
+    ],
+    [
+      910,
+      "repare"
+    ],
+    [
+      927,
+      "se"
+    ],
+    [
+      933,
+      "ele"
+    ],
+    [
+      941,
+      "não"
+    ],
+    [
+      950,
+      "faz"
+    ],
+    [
+      958,
+      "isso"
+    ],
+    [
+      969,
+      "o"
+    ],
+    [
+      974,
+      "dia"
+    ],
+    [
+      983,
+      "inteiro."
+    ],
+    [
+      1016,
+      "Marca"
+    ],
+    [
+      1025,
+      "quem"
+    ],
+    [
+      1033,
+      "já"
+    ],
+    [
+      1036,
+      "perdeu"
+    ],
+    [
+      1048,
+      "um"
+    ],
+    [
+      1052,
+      "lençol"
+    ],
+    [
+      1063,
+      "assim,"
+    ],
+    [
+      1077,
+      "e"
+    ],
+    [
+      1080,
+      "segue"
+    ],
+    [
+      1096,
+      "o"
+    ],
+    [
+      1100,
+      "Cão"
+    ],
+    [
+      1109,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "modelo": "historia",
+  "titulo": "Os 5 cães mais inteligentes",
+  "emoji": "🧠",
+  "cenas": [
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "border"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "doberman",
+      "placa": "Dobermann",
+      "numero": "5"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "golden",
+      "placa": "Golden Retriever",
+      "numero": "4"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "normal",
+      "raca": "pastor",
+      "placa": "Pastor Alemão",
+      "numero": "3"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "poodle",
+      "placa": "Poodle",
+      "numero": "2"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "border",
+      "placa": "Border Collie",
+      "numero": "1",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "caramelo",
+      "balao": "🏆"
+    }
+  ],
+  "narracao": [
+    "Estes são os cinco cachorros mais inteligentes do mundo, segundo um ranking famoso.",
+    "Em quinto, o dobermann, atento e rápido pra aprender.",
+    "Em quarto, o golden, que faz de tudo pra agradar.",
+    "Em terceiro, o pastor alemão, o preferido da polícia no mundo todo.",
+    "Em segundo, uma surpresa pra muita gente: o poodle!",
+    "E em primeiro, o border collie, que aprende uma ordem nova em poucas repetições.",
+    "O ranking mede obediência, e o vira lata ficou de fora. Injustiça? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Os 5 cães mais inteligentes 🧠\n\nEstes são os cinco cachorros mais inteligentes do mundo, segundo um ranking famoso.\n\n🐾 Em quinto, o dobermann, atento e rápido pra aprender.\n🐾 Em quarto, o golden, que faz de tudo pra agradar.\n🐾 Em terceiro, o pastor alemão, o preferido da polícia no mundo todo.\n🐾 Em segundo, uma surpresa pra muita gente: o poodle!\n🐾 E em primeiro, o border collie, que aprende uma ordem nova em poucas repetições.\n\nO seu está na lista ou ficou de fora? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/17-top5-inteligentes.mp3",
+  "duracoes": [
+    193,
+    152,
+    134,
+    157,
+    138,
+    191,
+    287
+  ],
+  "palavras": [
+    [
+      0,
+      "Estes"
+    ],
+    [
+      11,
+      "são"
+    ],
+    [
+      17,
+      "os"
+    ],
+    [
+      22,
+      "cinco"
+    ],
+    [
+      32,
+      "cachorros"
+    ],
+    [
+      52,
+      "mais"
+    ],
+    [
+      60,
+      "inteligentes"
+    ],
+    [
+      86,
+      "do"
+    ],
+    [
+      93,
+      "mundo,"
+    ],
+    [
+      116,
+      "segundo"
+    ],
+    [
+      137,
+      "um"
+    ],
+    [
+      143,
+      "ranking"
+    ],
+    [
+      164,
+      "famoso."
+    ],
+    [
+      195,
+      "Em"
+    ],
+    [
+      201,
+      "quinto,"
+    ],
+    [
+      226,
+      "o"
+    ],
+    [
+      228,
+      "dobermann,"
+    ],
+    [
+      259,
+      "atento"
+    ],
+    [
+      278,
+      "e"
+    ],
+    [
+      281,
+      "rápido"
+    ],
+    [
+      299,
+      "pra"
+    ],
+    [
+      309,
+      "aprender."
+    ],
+    [
+      347,
+      "Em"
+    ],
+    [
+      353,
+      "quarto,"
+    ],
+    [
+      375,
+      "o"
+    ],
+    [
+      379,
+      "golden,"
+    ],
+    [
+      410,
+      "que"
+    ],
+    [
+      418,
+      "faz"
+    ],
+    [
+      426,
+      "de"
+    ],
+    [
+      431,
+      "tudo"
+    ],
+    [
+      442,
+      "pra"
+    ],
+    [
+      449,
+      "agradar."
+    ],
+    [
+      481,
+      "Em"
+    ],
+    [
+      486,
+      "terceiro,"
+    ],
+    [
+      507,
+      "o"
+    ],
+    [
+      509,
+      "pastor"
+    ],
+    [
+      525,
+      "alemão,"
+    ],
+    [
+      552,
+      "o"
+    ],
+    [
+      554,
+      "preferido"
+    ],
+    [
+      576,
+      "da"
+    ],
+    [
+      581,
+      "polícia"
+    ],
+    [
+      598,
+      "no"
+    ],
+    [
+      602,
+      "mundo"
+    ],
+    [
+      615,
+      "todo."
+    ],
+    [
+      637,
+      "Em"
+    ],
+    [
+      644,
+      "segundo,"
+    ],
+    [
+      668,
+      "uma"
+    ],
+    [
+      675,
+      "surpresa"
+    ],
+    [
+      693,
+      "pra"
+    ],
+    [
+      700,
+      "muita"
+    ],
+    [
+      712,
+      "gente:"
+    ],
+    [
+      735,
+      "o"
+    ],
+    [
+      739,
+      "poodle!"
+    ],
+    [
+      775,
+      "E"
+    ],
+    [
+      778,
+      "em"
+    ],
+    [
+      783,
+      "primeiro,"
+    ],
+    [
+      805,
+      "o"
+    ],
+    [
+      808,
+      "border"
+    ],
+    [
+      826,
+      "collie,"
+    ],
+    [
+      854,
+      "que"
+    ],
+    [
+      861,
+      "aprende"
+    ],
+    [
+      879,
+      "uma"
+    ],
+    [
+      886,
+      "ordem"
+    ],
+    [
+      899,
+      "nova"
+    ],
+    [
+      909,
+      "em"
+    ],
+    [
+      914,
+      "poucas"
+    ],
+    [
+      929,
+      "repetições."
+    ],
+    [
+      967,
+      "O"
+    ],
+    [
+      970,
+      "ranking"
+    ],
+    [
+      991,
+      "mede"
+    ],
+    [
+      1003,
+      "obediência,"
+    ],
+    [
+      1038,
+      "e"
+    ],
+    [
+      1041,
+      "o"
+    ],
+    [
+      1044,
+      "vira"
+    ],
+    [
+      1057,
+      "lata"
+    ],
+    [
+      1070,
+      "ficou"
+    ],
+    [
+      1085,
+      "de"
+    ],
+    [
+      1092,
+      "fora."
+    ],
+    [
+      1114,
+      "Injustiça?"
+    ],
+    [
+      1150,
+      "Comenta,"
+    ],
+    [
+      1172,
+      "e"
+    ],
+    [
+      1175,
+      "segue"
+    ],
+    [
+      1191,
+      "o"
+    ],
+    [
+      1194,
+      "Cão"
+    ],
+    [
+      1203,
+      "Explicado!"
+    ]
+  ]
+}

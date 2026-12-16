@@ -1,0 +1,427 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele te segue até no banheiro!",
+  "emoji": "🚽",
+  "cenas": [
+    {
+      "cenario": "banheiro",
+      "pose": "sentado",
+      "humor": "curioso"
+    },
+    {
+      "cenario": "sala",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "amor",
+      "camera": "perto",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "andando",
+      "humor": "curioso",
+      "balao": "🍖"
+    },
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "triste",
+      "balao": "⏰"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "itens": [
+        "🦴"
+      ],
+      "balao": "⏱️",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "banheiro",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Nem no banheiro você tem paz, né? O seu cachorro vai atrás de você em todo lugar.",
+    "Você levanta, ele levanta. Você para, ele para.",
+    "Você é a base segura dele. Perto de você, ele se sente protegido.",
+    "E tem a curiosidade: vai que você está indo pra cozinha!",
+    "Agora, se ele chora e se desespera quando a porta fecha, pode ser ansiedade.",
+    "Aí vale treinar momentos curtinhos longe, com um brinquedo gostoso.",
+    "Se você nunca mais foi sozinho ao banheiro, comenta: eu! E segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Ele te segue até no banheiro! 🚽\n\nNem no banheiro você tem paz, né? O seu cachorro vai atrás de você em todo lugar.\n\n🐾 Você levanta, ele levanta. Você para, ele para.\n🐾 Você é a base segura dele. Perto de você, ele se sente protegido.\n🐾 E tem a curiosidade: vai que você está indo pra cozinha!\n🐾 Agora, se ele chora e se desespera quando a porta fecha, pode ser ansiedade.\n🐾 Aí vale treinar momentos curtinhos longe, com um brinquedo gostoso.\n\nO seu te segue até no banheiro? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/11-segue-banheiro.mp3",
+  "duracoes": [
+    183,
+    141,
+    158,
+    142,
+    195,
+    161,
+    203
+  ],
+  "palavras": [
+    [
+      0,
+      "Nem"
+    ],
+    [
+      6,
+      "no"
+    ],
+    [
+      10,
+      "banheiro"
+    ],
+    [
+      27,
+      "você"
+    ],
+    [
+      35,
+      "tem"
+    ],
+    [
+      41,
+      "paz,"
+    ],
+    [
+      49,
+      "né?"
+    ],
+    [
+      63,
+      "O"
+    ],
+    [
+      65,
+      "seu"
+    ],
+    [
+      73,
+      "cachorro"
+    ],
+    [
+      92,
+      "vai"
+    ],
+    [
+      99,
+      "atrás"
+    ],
+    [
+      112,
+      "de"
+    ],
+    [
+      116,
+      "você"
+    ],
+    [
+      126,
+      "em"
+    ],
+    [
+      136,
+      "todo"
+    ],
+    [
+      152,
+      "lugar."
+    ],
+    [
+      184,
+      "Você"
+    ],
+    [
+      196,
+      "levanta,"
+    ],
+    [
+      221,
+      "ele"
+    ],
+    [
+      230,
+      "levanta."
+    ],
+    [
+      257,
+      "Você"
+    ],
+    [
+      269,
+      "para,"
+    ],
+    [
+      283,
+      "ele"
+    ],
+    [
+      296,
+      "para."
+    ],
+    [
+      327,
+      "Você"
+    ],
+    [
+      338,
+      "é"
+    ],
+    [
+      341,
+      "a"
+    ],
+    [
+      344,
+      "base"
+    ],
+    [
+      355,
+      "segura"
+    ],
+    [
+      372,
+      "dele."
+    ],
+    [
+      391,
+      "Perto"
+    ],
+    [
+      403,
+      "de"
+    ],
+    [
+      408,
+      "você,"
+    ],
+    [
+      419,
+      "ele"
+    ],
+    [
+      427,
+      "se"
+    ],
+    [
+      433,
+      "sente"
+    ],
+    [
+      446,
+      "protegido."
+    ],
+    [
+      483,
+      "E"
+    ],
+    [
+      486,
+      "tem"
+    ],
+    [
+      495,
+      "a"
+    ],
+    [
+      498,
+      "curiosidade:"
+    ],
+    [
+      543,
+      "vai"
+    ],
+    [
+      551,
+      "que"
+    ],
+    [
+      558,
+      "você"
+    ],
+    [
+      568,
+      "está"
+    ],
+    [
+      578,
+      "indo"
+    ],
+    [
+      588,
+      "pra"
+    ],
+    [
+      596,
+      "cozinha!"
+    ],
+    [
+      626,
+      "Agora,"
+    ],
+    [
+      654,
+      "se"
+    ],
+    [
+      658,
+      "ele"
+    ],
+    [
+      665,
+      "chora"
+    ],
+    [
+      677,
+      "e"
+    ],
+    [
+      679,
+      "se"
+    ],
+    [
+      683,
+      "desespera"
+    ],
+    [
+      704,
+      "quando"
+    ],
+    [
+      718,
+      "a"
+    ],
+    [
+      722,
+      "porta"
+    ],
+    [
+      735,
+      "fecha,"
+    ],
+    [
+      755,
+      "pode"
+    ],
+    [
+      768,
+      "ser"
+    ],
+    [
+      778,
+      "ansiedade."
+    ],
+    [
+      820,
+      "Aí"
+    ],
+    [
+      825,
+      "vale"
+    ],
+    [
+      833,
+      "treinar"
+    ],
+    [
+      848,
+      "momentos"
+    ],
+    [
+      865,
+      "curtinhos"
+    ],
+    [
+      885,
+      "longe,"
+    ],
+    [
+      902,
+      "com"
+    ],
+    [
+      911,
+      "um"
+    ],
+    [
+      916,
+      "brinquedo"
+    ],
+    [
+      943,
+      "gostoso."
+    ],
+    [
+      977,
+      "Se"
+    ],
+    [
+      981,
+      "você"
+    ],
+    [
+      989,
+      "nunca"
+    ],
+    [
+      999,
+      "mais"
+    ],
+    [
+      1007,
+      "foi"
+    ],
+    [
+      1012,
+      "sozinho"
+    ],
+    [
+      1026,
+      "ao"
+    ],
+    [
+      1030,
+      "banheiro,"
+    ],
+    [
+      1046,
+      "comenta:"
+    ],
+    [
+      1075,
+      "eu!"
+    ],
+    [
+      1098,
+      "E"
+    ],
+    [
+      1102,
+      "segue"
+    ],
+    [
+      1118,
+      "o"
+    ],
+    [
+      1121,
+      "Cão"
+    ],
+    [
+      1131,
+      "Explicado!"
+    ]
+  ]
+}

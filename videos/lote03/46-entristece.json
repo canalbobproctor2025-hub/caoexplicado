@@ -1,0 +1,394 @@
+{
+  "modelo": "historia",
+  "titulo": "5 coisas que magoam seu cão",
+  "emoji": "💔",
+  "cenas": [
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "triste"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "fx": "latido",
+      "placa": "Gritar com ele",
+      "numero": "1"
+    },
+    {
+      "cenario": "porta",
+      "pose": "deitado",
+      "humor": "triste",
+      "placa": "Dias sem passeio",
+      "numero": "2"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "triste",
+      "placa": "Viver isolado",
+      "numero": "3"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "placa": "Bronca atrasada",
+      "numero": "4"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "triste",
+      "itens": [
+        "🧸"
+      ],
+      "balao": "📱",
+      "placa": "Ignorar o convite",
+      "numero": "5"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "Cinco atitudes que deixam o seu cachorro triste, e você nem percebe.",
+    "Um: gritar. Ele não entende a frase, só entende o medo.",
+    "Dois: passar dias sem sair. Pra ele, a casa vira uma caixa.",
+    "Três: deixar ele sempre sozinho no quintal, longe da família.",
+    "Quatro: brigar horas depois. Ele já não sabe o motivo.",
+    "Cinco: ignorar, toda vez que ele traz um brinquedo.",
+    "A boa notícia? Com ele, sempre dá pra recomeçar hoje. Segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "5 coisas que magoam seu cão 💔\n\nCinco atitudes que deixam o seu cachorro triste, e você nem percebe.\n\n🐾 Um: gritar. Ele não entende a frase, só entende o medo.\n🐾 Dois: passar dias sem sair. Pra ele, a casa vira uma caixa.\n🐾 Três: deixar ele sempre sozinho no quintal, longe da família.\n🐾 Quatro: brigar horas depois. Ele já não sabe o motivo.\n🐾 Cinco: ignorar, toda vez que ele traz um brinquedo.\n\nQual delas você vai mudar hoje? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/46-entristece.mp3",
+  "duracoes": [
+    128,
+    192,
+    202,
+    170,
+    144,
+    147,
+    214
+  ],
+  "palavras": [
+    [
+      1,
+      "Cinco"
+    ],
+    [
+      10,
+      "atitudes"
+    ],
+    [
+      24,
+      "que"
+    ],
+    [
+      29,
+      "deixam"
+    ],
+    [
+      39,
+      "o"
+    ],
+    [
+      41,
+      "seu"
+    ],
+    [
+      46,
+      "cachorro"
+    ],
+    [
+      60,
+      "triste,"
+    ],
+    [
+      71,
+      "e"
+    ],
+    [
+      74,
+      "você"
+    ],
+    [
+      87,
+      "nem"
+    ],
+    [
+      96,
+      "percebe."
+    ],
+    [
+      132,
+      "Um:"
+    ],
+    [
+      156,
+      "gritar."
+    ],
+    [
+      196,
+      "Ele"
+    ],
+    [
+      204,
+      "não"
+    ],
+    [
+      212,
+      "entende"
+    ],
+    [
+      231,
+      "a"
+    ],
+    [
+      234,
+      "frase,"
+    ],
+    [
+      253,
+      "só"
+    ],
+    [
+      262,
+      "entende"
+    ],
+    [
+      291,
+      "o"
+    ],
+    [
+      295,
+      "medo."
+    ],
+    [
+      324,
+      "Dois:"
+    ],
+    [
+      350,
+      "passar"
+    ],
+    [
+      371,
+      "dias"
+    ],
+    [
+      385,
+      "sem"
+    ],
+    [
+      396,
+      "sair."
+    ],
+    [
+      422,
+      "Pra"
+    ],
+    [
+      432,
+      "ele,"
+    ],
+    [
+      445,
+      "a"
+    ],
+    [
+      449,
+      "casa"
+    ],
+    [
+      464,
+      "vira"
+    ],
+    [
+      479,
+      "uma"
+    ],
+    [
+      490,
+      "caixa."
+    ],
+    [
+      521,
+      "Três:"
+    ],
+    [
+      547,
+      "deixar"
+    ],
+    [
+      562,
+      "ele"
+    ],
+    [
+      569,
+      "sempre"
+    ],
+    [
+      584,
+      "sozinho"
+    ],
+    [
+      601,
+      "no"
+    ],
+    [
+      605,
+      "quintal,"
+    ],
+    [
+      632,
+      "longe"
+    ],
+    [
+      649,
+      "da"
+    ],
+    [
+      656,
+      "família."
+    ],
+    [
+      693,
+      "Quatro:"
+    ],
+    [
+      721,
+      "brigar"
+    ],
+    [
+      737,
+      "horas"
+    ],
+    [
+      750,
+      "depois."
+    ],
+    [
+      771,
+      "Ele"
+    ],
+    [
+      780,
+      "já"
+    ],
+    [
+      785,
+      "não"
+    ],
+    [
+      794,
+      "sabe"
+    ],
+    [
+      806,
+      "o"
+    ],
+    [
+      809,
+      "motivo."
+    ],
+    [
+      839,
+      "Cinco:"
+    ],
+    [
+      868,
+      "ignorar,"
+    ],
+    [
+      903,
+      "toda"
+    ],
+    [
+      913,
+      "vez"
+    ],
+    [
+      921,
+      "que"
+    ],
+    [
+      928,
+      "ele"
+    ],
+    [
+      936,
+      "traz"
+    ],
+    [
+      946,
+      "um"
+    ],
+    [
+      951,
+      "brinquedo."
+    ],
+    [
+      986,
+      "A"
+    ],
+    [
+      989,
+      "boa"
+    ],
+    [
+      999,
+      "notícia?"
+    ],
+    [
+      1027,
+      "Com"
+    ],
+    [
+      1036,
+      "ele,"
+    ],
+    [
+      1047,
+      "sempre"
+    ],
+    [
+      1062,
+      "dá"
+    ],
+    [
+      1067,
+      "pra"
+    ],
+    [
+      1074,
+      "recomeçar"
+    ],
+    [
+      1096,
+      "hoje."
+    ],
+    [
+      1119,
+      "Segue"
+    ],
+    [
+      1135,
+      "o"
+    ],
+    [
+      1138,
+      "Cão"
+    ],
+    [
+      1147,
+      "Explicado!"
+    ]
+  ]
+}

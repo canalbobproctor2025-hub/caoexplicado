@@ -1,0 +1,434 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele se mete no abraço?",
+  "emoji": "🫂",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "curioso",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "camera": "perto",
+      "balao": "🫂"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "surpreso",
+      "dois": "branco"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "medo",
+      "balao": "❓"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🙋"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "estrelas"
+    }
+  ],
+  "narracao": [
+    "Você abraça alguém, e o seu cachorro se enfia bem no meio. Sabe por quê?",
+    "Pra nós, abraço é carinho. Mas cachorro não abraça cachorro.",
+    "Entre eles, ficar colado de frente, com as patas por cima, pode ser sinal de tensão.",
+    "Então alguns ficam confusos, e tentam separar vocês pra acalmar a situação.",
+    "Outros só querem participar, porque aprenderam que ali rola atenção.",
+    "De um jeito ou de outro, ele está dizendo: eu também faço parte dessa família.",
+    "Marca quem sempre é interrompido no abraço, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "Por que ele se mete no abraço? 🫂\n\nVocê abraça alguém, e o seu cachorro se enfia bem no meio. Sabe por quê?\n\n🐾 Pra nós, abraço é carinho. Mas cachorro não abraça cachorro.\n🐾 Entre eles, ficar colado de frente, com as patas por cima, pode ser sinal de tensão.\n🐾 Então alguns ficam confusos, e tentam separar vocês pra acalmar a situação.\n🐾 Outros só querem participar, porque aprenderam que ali rola atenção.\n🐾 De um jeito ou de outro, ele está dizendo: eu também faço parte dessa família.\n\nO seu também se mete no meio do abraço? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/02-abraco.mp3",
+  "duracoes": [
+    170,
+    147,
+    206,
+    200,
+    157,
+    181,
+    174
+  ],
+  "palavras": [
+    [
+      0,
+      "Você"
+    ],
+    [
+      9,
+      "abraça"
+    ],
+    [
+      24,
+      "alguém,"
+    ],
+    [
+      45,
+      "e"
+    ],
+    [
+      47,
+      "o"
+    ],
+    [
+      49,
+      "seu"
+    ],
+    [
+      55,
+      "cachorro"
+    ],
+    [
+      71,
+      "se"
+    ],
+    [
+      75,
+      "enfia"
+    ],
+    [
+      85,
+      "bem"
+    ],
+    [
+      91,
+      "no"
+    ],
+    [
+      96,
+      "meio."
+    ],
+    [
+      117,
+      "Sabe"
+    ],
+    [
+      133,
+      "por"
+    ],
+    [
+      145,
+      "quê?"
+    ],
+    [
+      169,
+      "Pra"
+    ],
+    [
+      179,
+      "nós,"
+    ],
+    [
+      192,
+      "abraço"
+    ],
+    [
+      207,
+      "é"
+    ],
+    [
+      210,
+      "carinho."
+    ],
+    [
+      241,
+      "Mas"
+    ],
+    [
+      248,
+      "cachorro"
+    ],
+    [
+      266,
+      "não"
+    ],
+    [
+      273,
+      "abraça"
+    ],
+    [
+      287,
+      "cachorro."
+    ],
+    [
+      319,
+      "Entre"
+    ],
+    [
+      332,
+      "eles,"
+    ],
+    [
+      346,
+      "ficar"
+    ],
+    [
+      362,
+      "colado"
+    ],
+    [
+      380,
+      "de"
+    ],
+    [
+      386,
+      "frente,"
+    ],
+    [
+      412,
+      "com"
+    ],
+    [
+      419,
+      "as"
+    ],
+    [
+      423,
+      "patas"
+    ],
+    [
+      435,
+      "por"
+    ],
+    [
+      442,
+      "cima,"
+    ],
+    [
+      456,
+      "pode"
+    ],
+    [
+      467,
+      "ser"
+    ],
+    [
+      476,
+      "sinal"
+    ],
+    [
+      489,
+      "de"
+    ],
+    [
+      495,
+      "tensão."
+    ],
+    [
+      524,
+      "Então"
+    ],
+    [
+      539,
+      "alguns"
+    ],
+    [
+      556,
+      "ficam"
+    ],
+    [
+      571,
+      "confusos,"
+    ],
+    [
+      601,
+      "e"
+    ],
+    [
+      604,
+      "tentam"
+    ],
+    [
+      622,
+      "separar"
+    ],
+    [
+      642,
+      "vocês"
+    ],
+    [
+      657,
+      "pra"
+    ],
+    [
+      666,
+      "acalmar"
+    ],
+    [
+      686,
+      "a"
+    ],
+    [
+      689,
+      "situação."
+    ],
+    [
+      725,
+      "Outros"
+    ],
+    [
+      737,
+      "só"
+    ],
+    [
+      742,
+      "querem"
+    ],
+    [
+      754,
+      "participar,"
+    ],
+    [
+      782,
+      "porque"
+    ],
+    [
+      798,
+      "aprenderam"
+    ],
+    [
+      824,
+      "que"
+    ],
+    [
+      832,
+      "ali"
+    ],
+    [
+      840,
+      "rola"
+    ],
+    [
+      851,
+      "atenção."
+    ],
+    [
+      882,
+      "De"
+    ],
+    [
+      887,
+      "um"
+    ],
+    [
+      891,
+      "jeito"
+    ],
+    [
+      902,
+      "ou"
+    ],
+    [
+      906,
+      "de"
+    ],
+    [
+      910,
+      "outro,"
+    ],
+    [
+      926,
+      "ele"
+    ],
+    [
+      933,
+      "está"
+    ],
+    [
+      942,
+      "dizendo:"
+    ],
+    [
+      970,
+      "eu"
+    ],
+    [
+      976,
+      "também"
+    ],
+    [
+      993,
+      "faço"
+    ],
+    [
+      1004,
+      "parte"
+    ],
+    [
+      1018,
+      "dessa"
+    ],
+    [
+      1032,
+      "família."
+    ],
+    [
+      1064,
+      "Marca"
+    ],
+    [
+      1075,
+      "quem"
+    ],
+    [
+      1084,
+      "sempre"
+    ],
+    [
+      1098,
+      "é"
+    ],
+    [
+      1100,
+      "interrompido"
+    ],
+    [
+      1126,
+      "no"
+    ],
+    [
+      1131,
+      "abraço,"
+    ],
+    [
+      1152,
+      "e"
+    ],
+    [
+      1155,
+      "segue"
+    ],
+    [
+      1171,
+      "o"
+    ],
+    [
+      1174,
+      "Cão"
+    ],
+    [
+      1184,
+      "Explicado!"
+    ]
+  ]
+}

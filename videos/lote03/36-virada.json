@@ -1,0 +1,420 @@
+{
+  "modelo": "historia",
+  "titulo": "Hoje tem fogos! Faça isso",
+  "emoji": "🎆",
+  "cenas": [
+    {
+      "cenario": "fogos",
+      "pose": "sentado",
+      "humor": "medo"
+    },
+    {
+      "cenario": "parque",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando",
+      "placa": "Passeio mais cedo",
+      "numero": "1"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "deitado",
+      "humor": "normal",
+      "placa": "Cantinho seguro",
+      "numero": "2"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "fx": "notas",
+      "placa": "Som ligado",
+      "numero": "3"
+    },
+    {
+      "cenario": "fogos",
+      "pose": "deitado",
+      "humor": "medo",
+      "tutor": "mao",
+      "placa": "Fique por perto",
+      "numero": "4"
+    },
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "medo",
+      "balao": "🔒",
+      "placa": "Nunca preso na corrente",
+      "numero": "5"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "estrelas"
+    }
+  ],
+  "narracao": [
+    "É hoje! Faça isso antes da meia noite, e proteja o seu cachorro dos fogos.",
+    "Um: passeie de dia, bem antes do barulho, sempre com a guia.",
+    "Dois: monte um cantinho num cômodo fechado, com a caminha e uma roupa sua.",
+    "Três: ligue a tevê ou uma música, pra disfarçar os estouros.",
+    "Quatro: pode fazer carinho, sim. Acolher não aumenta o medo.",
+    "Cinco: nunca deixe ele na corrente, ou sozinho no quintal.",
+    "Compartilha agora, ainda dá tempo de ajudar alguém. E segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Hoje tem fogos! Faça isso 🎆\n\nÉ hoje! Faça isso antes da meia noite, e proteja o seu cachorro dos fogos.\n\n🐾 Um: passeie de dia, bem antes do barulho, sempre com a guia.\n🐾 Dois: monte um cantinho num cômodo fechado, com a caminha e uma roupa sua.\n🐾 Três: ligue a tevê ou uma música, pra disfarçar os estouros.\n🐾 Quatro: pode fazer carinho, sim. Acolher não aumenta o medo.\n🐾 Cinco: nunca deixe ele na corrente, ou sozinho no quintal.\n\nComo o seu fica na hora dos fogos? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/36-virada.mp3",
+  "duracoes": [
+    189,
+    170,
+    203,
+    175,
+    171,
+    159,
+    191
+  ],
+  "palavras": [
+    [
+      1,
+      "É"
+    ],
+    [
+      6,
+      "hoje!"
+    ],
+    [
+      38,
+      "Faça"
+    ],
+    [
+      49,
+      "isso"
+    ],
+    [
+      60,
+      "antes"
+    ],
+    [
+      73,
+      "da"
+    ],
+    [
+      79,
+      "meia"
+    ],
+    [
+      90,
+      "noite,"
+    ],
+    [
+      108,
+      "e"
+    ],
+    [
+      111,
+      "proteja"
+    ],
+    [
+      129,
+      "o"
+    ],
+    [
+      131,
+      "seu"
+    ],
+    [
+      139,
+      "cachorro"
+    ],
+    [
+      159,
+      "dos"
+    ],
+    [
+      167,
+      "fogos."
+    ],
+    [
+      192,
+      "Um:"
+    ],
+    [
+      212,
+      "passeie"
+    ],
+    [
+      232,
+      "de"
+    ],
+    [
+      237,
+      "dia,"
+    ],
+    [
+      252,
+      "bem"
+    ],
+    [
+      260,
+      "antes"
+    ],
+    [
+      273,
+      "do"
+    ],
+    [
+      279,
+      "barulho,"
+    ],
+    [
+      304,
+      "sempre"
+    ],
+    [
+      324,
+      "com"
+    ],
+    [
+      334,
+      "a"
+    ],
+    [
+      337,
+      "guia."
+    ],
+    [
+      362,
+      "Dois:"
+    ],
+    [
+      394,
+      "monte"
+    ],
+    [
+      406,
+      "um"
+    ],
+    [
+      410,
+      "cantinho"
+    ],
+    [
+      429,
+      "num"
+    ],
+    [
+      437,
+      "cômodo"
+    ],
+    [
+      451,
+      "fechado,"
+    ],
+    [
+      473,
+      "com"
+    ],
+    [
+      483,
+      "a"
+    ],
+    [
+      486,
+      "caminha"
+    ],
+    [
+      509,
+      "e"
+    ],
+    [
+      513,
+      "uma"
+    ],
+    [
+      523,
+      "roupa"
+    ],
+    [
+      539,
+      "sua."
+    ],
+    [
+      562,
+      "Três:"
+    ],
+    [
+      594,
+      "ligue"
+    ],
+    [
+      609,
+      "a"
+    ],
+    [
+      612,
+      "tevê"
+    ],
+    [
+      625,
+      "ou"
+    ],
+    [
+      631,
+      "uma"
+    ],
+    [
+      640,
+      "música,"
+    ],
+    [
+      663,
+      "pra"
+    ],
+    [
+      671,
+      "disfarçar"
+    ],
+    [
+      697,
+      "os"
+    ],
+    [
+      702,
+      "estouros."
+    ],
+    [
+      738,
+      "Quatro:"
+    ],
+    [
+      768,
+      "pode"
+    ],
+    [
+      777,
+      "fazer"
+    ],
+    [
+      788,
+      "carinho,"
+    ],
+    [
+      804,
+      "sim."
+    ],
+    [
+      827,
+      "Acolher"
+    ],
+    [
+      849,
+      "não"
+    ],
+    [
+      859,
+      "aumenta"
+    ],
+    [
+      882,
+      "o"
+    ],
+    [
+      885,
+      "medo."
+    ],
+    [
+      911,
+      "Cinco:"
+    ],
+    [
+      944,
+      "nunca"
+    ],
+    [
+      956,
+      "deixe"
+    ],
+    [
+      968,
+      "ele"
+    ],
+    [
+      975,
+      "na"
+    ],
+    [
+      980,
+      "corrente,"
+    ],
+    [
+      1004,
+      "ou"
+    ],
+    [
+      1010,
+      "sozinho"
+    ],
+    [
+      1030,
+      "no"
+    ],
+    [
+      1036,
+      "quintal."
+    ],
+    [
+      1069,
+      "Compartilha"
+    ],
+    [
+      1095,
+      "agora,"
+    ],
+    [
+      1109,
+      "ainda"
+    ],
+    [
+      1121,
+      "dá"
+    ],
+    [
+      1125,
+      "tempo"
+    ],
+    [
+      1137,
+      "de"
+    ],
+    [
+      1142,
+      "ajudar"
+    ],
+    [
+      1157,
+      "alguém."
+    ],
+    [
+      1178,
+      "E"
+    ],
+    [
+      1181,
+      "segue"
+    ],
+    [
+      1196,
+      "o"
+    ],
+    [
+      1199,
+      "Cão"
+    ],
+    [
+      1208,
+      "Explicado!"
+    ]
+  ]
+}

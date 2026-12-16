@@ -1,0 +1,442 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele para e te olha?",
+  "emoji": "🦮",
+  "cenas": [
+    {
+      "cenario": "parque",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "curioso",
+      "camera": "perto"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "normal",
+      "balao": "❓"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "amor",
+      "balao": "🧪"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "feliz",
+      "tutor": "mao",
+      "balao": "🍪",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "parque",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando"
+    },
+    {
+      "cenario": "parque",
+      "pose": "sentado",
+      "humor": "amor",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "No meio do passeio, o seu cachorro para, vira, e olha pra você. Já reparou?",
+    "Parece coincidência. Mas é uma conversa silenciosa.",
+    "Ele está conferindo: você ainda está aí? Está tudo bem? Pra onde a gente vai?",
+    "Um estudo japonês viu que trocas de olhar aumentam a ocitocina, o hormônio do vínculo, nos dois.",
+    "Quando ele olhar, sorria, elogie, e de vez em quando dê um petisco.",
+    "Com o tempo, ele vai prestar mais atenção em você do que na rua.",
+    "Salva esse vídeo pro próximo passeio, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Por que ele para e te olha? 🦮\n\nNo meio do passeio, o seu cachorro para, vira, e olha pra você. Já reparou?\n\n🐾 Parece coincidência. Mas é uma conversa silenciosa.\n🐾 Ele está conferindo: você ainda está aí? Está tudo bem? Pra onde a gente vai?\n🐾 Um estudo japonês viu que trocas de olhar aumentam a ocitocina, o hormônio do vínculo, nos dois.\n🐾 Quando ele olhar, sorria, elogie, e de vez em quando dê um petisco.\n🐾 Com o tempo, ele vai prestar mais atenção em você do que na rua.\n\nO seu olha pra trás no passeio? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/12-para-e-olha.mp3",
+  "duracoes": [
+    181,
+    134,
+    179,
+    254,
+    154,
+    147,
+    156
+  ],
+  "palavras": [
+    [
+      0,
+      "No"
+    ],
+    [
+      4,
+      "meio"
+    ],
+    [
+      13,
+      "do"
+    ],
+    [
+      18,
+      "passeio,"
+    ],
+    [
+      36,
+      "o"
+    ],
+    [
+      38,
+      "seu"
+    ],
+    [
+      45,
+      "cachorro"
+    ],
+    [
+      64,
+      "para,"
+    ],
+    [
+      83,
+      "vira,"
+    ],
+    [
+      98,
+      "e"
+    ],
+    [
+      101,
+      "olha"
+    ],
+    [
+      112,
+      "pra"
+    ],
+    [
+      120,
+      "você."
+    ],
+    [
+      138,
+      "Já"
+    ],
+    [
+      145,
+      "reparou?"
+    ],
+    [
+      181,
+      "Parece"
+    ],
+    [
+      196,
+      "coincidência."
+    ],
+    [
+      238,
+      "Mas"
+    ],
+    [
+      246,
+      "é"
+    ],
+    [
+      249,
+      "uma"
+    ],
+    [
+      256,
+      "conversa"
+    ],
+    [
+      277,
+      "silenciosa."
+    ],
+    [
+      317,
+      "Ele"
+    ],
+    [
+      324,
+      "está"
+    ],
+    [
+      333,
+      "conferindo:"
+    ],
+    [
+      365,
+      "você"
+    ],
+    [
+      373,
+      "ainda"
+    ],
+    [
+      384,
+      "está"
+    ],
+    [
+      393,
+      "aí?"
+    ],
+    [
+      404,
+      "Está"
+    ],
+    [
+      413,
+      "tudo"
+    ],
+    [
+      423,
+      "bem?"
+    ],
+    [
+      435,
+      "Pra"
+    ],
+    [
+      444,
+      "onde"
+    ],
+    [
+      456,
+      "a"
+    ],
+    [
+      459,
+      "gente"
+    ],
+    [
+      474,
+      "vai?"
+    ],
+    [
+      495,
+      "Um"
+    ],
+    [
+      500,
+      "estudo"
+    ],
+    [
+      515,
+      "japonês"
+    ],
+    [
+      532,
+      "viu"
+    ],
+    [
+      539,
+      "que"
+    ],
+    [
+      547,
+      "trocas"
+    ],
+    [
+      561,
+      "de"
+    ],
+    [
+      566,
+      "olhar"
+    ],
+    [
+      587,
+      "aumentam"
+    ],
+    [
+      613,
+      "a"
+    ],
+    [
+      616,
+      "ocitocina,"
+    ],
+    [
+      653,
+      "o"
+    ],
+    [
+      655,
+      "hormônio"
+    ],
+    [
+      675,
+      "do"
+    ],
+    [
+      680,
+      "vínculo,"
+    ],
+    [
+      703,
+      "nos"
+    ],
+    [
+      717,
+      "dois."
+    ],
+    [
+      748,
+      "Quando"
+    ],
+    [
+      759,
+      "ele"
+    ],
+    [
+      765,
+      "olhar,"
+    ],
+    [
+      775,
+      "sorria,"
+    ],
+    [
+      794,
+      "elogie,"
+    ],
+    [
+      821,
+      "e"
+    ],
+    [
+      824,
+      "de"
+    ],
+    [
+      829,
+      "vez"
+    ],
+    [
+      837,
+      "em"
+    ],
+    [
+      843,
+      "quando"
+    ],
+    [
+      859,
+      "dê"
+    ],
+    [
+      864,
+      "um"
+    ],
+    [
+      870,
+      "petisco."
+    ],
+    [
+      901,
+      "Com"
+    ],
+    [
+      911,
+      "o"
+    ],
+    [
+      914,
+      "tempo,"
+    ],
+    [
+      931,
+      "ele"
+    ],
+    [
+      937,
+      "vai"
+    ],
+    [
+      944,
+      "prestar"
+    ],
+    [
+      960,
+      "mais"
+    ],
+    [
+      969,
+      "atenção"
+    ],
+    [
+      985,
+      "em"
+    ],
+    [
+      990,
+      "você"
+    ],
+    [
+      999,
+      "do"
+    ],
+    [
+      1005,
+      "que"
+    ],
+    [
+      1018,
+      "na"
+    ],
+    [
+      1026,
+      "rua."
+    ],
+    [
+      1051,
+      "Salva"
+    ],
+    [
+      1061,
+      "esse"
+    ],
+    [
+      1069,
+      "vídeo"
+    ],
+    [
+      1079,
+      "pro"
+    ],
+    [
+      1085,
+      "próximo"
+    ],
+    [
+      1099,
+      "passeio,"
+    ],
+    [
+      1118,
+      "e"
+    ],
+    [
+      1121,
+      "segue"
+    ],
+    [
+      1138,
+      "o"
+    ],
+    [
+      1142,
+      "Cão"
+    ],
+    [
+      1152,
+      "Explicado!"
+    ]
+  ]
+}

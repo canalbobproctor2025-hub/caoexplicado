@@ -1,0 +1,438 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele quer a sua cama?",
+  "emoji": "🛏️",
+  "cenas": [
+    {
+      "cenario": "noite",
+      "pose": "empe",
+      "humor": "curioso"
+    },
+    {
+      "cenario": "antigo",
+      "pose": "deitado",
+      "humor": "sono",
+      "raca": "lobo",
+      "dois": "lobo"
+    },
+    {
+      "cenario": "noite",
+      "pose": "deitado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "❤️"
+    },
+    {
+      "cenario": "noite",
+      "pose": "deitado",
+      "humor": "amor",
+      "balao": "👃"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "deitado",
+      "humor": "normal",
+      "balao": "🦟",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "🛏️"
+    },
+    {
+      "cenario": "noite",
+      "pose": "dormindo",
+      "humor": "dormindo",
+      "fx": "zzz"
+    }
+  ],
+  "narracao": [
+    "Toda noite é igual: ele deixa a caminha dele, e vem procurar você.",
+    "Na natureza, a família dorme junta, porque é mais quente e mais seguro.",
+    "Pro seu cachorro, essa família é você.",
+    "A sua cama tem o seu cheiro mais forte, e isso acalma.",
+    "Pode dormir junto? Se ele estiver limpo, vacinado e sem pulgas, é uma escolha sua.",
+    "Só combine uma regra, e siga sempre a mesma. Um dia pode, outro não, é que confunde.",
+    "Quem manda na sua cama, você ou ele? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Por que ele quer a sua cama? 🛏️\n\nToda noite é igual: ele deixa a caminha dele, e vem procurar você.\n\n🐾 Na natureza, a família dorme junta, porque é mais quente e mais seguro.\n🐾 Pro seu cachorro, essa família é você.\n🐾 A sua cama tem o seu cheiro mais forte, e isso acalma.\n🐾 Pode dormir junto? Se ele estiver limpo, vacinado e sem pulgas, é uma escolha sua.\n🐾 Só combine uma regra, e siga sempre a mesma. Um dia pode, outro não, é que confunde.\n\nO seu dorme na sua cama? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/08-cama-tutor.mp3",
+  "duracoes": [
+    185,
+    178,
+    99,
+    137,
+    187,
+    204,
+    209
+  ],
+  "palavras": [
+    [
+      0,
+      "Toda"
+    ],
+    [
+      13,
+      "noite"
+    ],
+    [
+      32,
+      "é"
+    ],
+    [
+      36,
+      "igual:"
+    ],
+    [
+      68,
+      "ele"
+    ],
+    [
+      76,
+      "deixa"
+    ],
+    [
+      88,
+      "a"
+    ],
+    [
+      90,
+      "caminha"
+    ],
+    [
+      107,
+      "dele,"
+    ],
+    [
+      118,
+      "e"
+    ],
+    [
+      121,
+      "vem"
+    ],
+    [
+      132,
+      "procurar"
+    ],
+    [
+      161,
+      "você."
+    ],
+    [
+      188,
+      "Na"
+    ],
+    [
+      194,
+      "natureza,"
+    ],
+    [
+      219,
+      "a"
+    ],
+    [
+      222,
+      "família"
+    ],
+    [
+      240,
+      "dorme"
+    ],
+    [
+      253,
+      "junta,"
+    ],
+    [
+      271,
+      "porque"
+    ],
+    [
+      288,
+      "é"
+    ],
+    [
+      291,
+      "mais"
+    ],
+    [
+      302,
+      "quente"
+    ],
+    [
+      319,
+      "e"
+    ],
+    [
+      322,
+      "mais"
+    ],
+    [
+      334,
+      "seguro."
+    ],
+    [
+      363,
+      "Pro"
+    ],
+    [
+      370,
+      "seu"
+    ],
+    [
+      377,
+      "cachorro,"
+    ],
+    [
+      401,
+      "essa"
+    ],
+    [
+      414,
+      "família"
+    ],
+    [
+      435,
+      "é"
+    ],
+    [
+      439,
+      "você."
+    ],
+    [
+      464,
+      "A"
+    ],
+    [
+      466,
+      "sua"
+    ],
+    [
+      472,
+      "cama"
+    ],
+    [
+      480,
+      "tem"
+    ],
+    [
+      486,
+      "o"
+    ],
+    [
+      488,
+      "seu"
+    ],
+    [
+      494,
+      "cheiro"
+    ],
+    [
+      506,
+      "mais"
+    ],
+    [
+      516,
+      "forte,"
+    ],
+    [
+      535,
+      "e"
+    ],
+    [
+      540,
+      "isso"
+    ],
+    [
+      558,
+      "acalma."
+    ],
+    [
+      599,
+      "Pode"
+    ],
+    [
+      610,
+      "dormir"
+    ],
+    [
+      625,
+      "junto?"
+    ],
+    [
+      645,
+      "Se"
+    ],
+    [
+      649,
+      "ele"
+    ],
+    [
+      655,
+      "estiver"
+    ],
+    [
+      669,
+      "limpo,"
+    ],
+    [
+      680,
+      "vacinado"
+    ],
+    [
+      702,
+      "e"
+    ],
+    [
+      705,
+      "sem"
+    ],
+    [
+      713,
+      "pulgas,"
+    ],
+    [
+      732,
+      "é"
+    ],
+    [
+      735,
+      "uma"
+    ],
+    [
+      744,
+      "escolha"
+    ],
+    [
+      765,
+      "sua."
+    ],
+    [
+      787,
+      "Só"
+    ],
+    [
+      792,
+      "combine"
+    ],
+    [
+      808,
+      "uma"
+    ],
+    [
+      815,
+      "regra,"
+    ],
+    [
+      828,
+      "e"
+    ],
+    [
+      831,
+      "siga"
+    ],
+    [
+      840,
+      "sempre"
+    ],
+    [
+      854,
+      "a"
+    ],
+    [
+      856,
+      "mesma."
+    ],
+    [
+      876,
+      "Um"
+    ],
+    [
+      882,
+      "dia"
+    ],
+    [
+      891,
+      "pode,"
+    ],
+    [
+      908,
+      "outro"
+    ],
+    [
+      919,
+      "não,"
+    ],
+    [
+      932,
+      "é"
+    ],
+    [
+      936,
+      "que"
+    ],
+    [
+      947,
+      "confunde."
+    ],
+    [
+      989,
+      "Quem"
+    ],
+    [
+      998,
+      "manda"
+    ],
+    [
+      1008,
+      "na"
+    ],
+    [
+      1012,
+      "sua"
+    ],
+    [
+      1018,
+      "cama,"
+    ],
+    [
+      1031,
+      "você"
+    ],
+    [
+      1050,
+      "ou"
+    ],
+    [
+      1059,
+      "ele?"
+    ],
+    [
+      1085,
+      "Comenta,"
+    ],
+    [
+      1109,
+      "e"
+    ],
+    [
+      1113,
+      "segue"
+    ],
+    [
+      1131,
+      "o"
+    ],
+    [
+      1135,
+      "Cão"
+    ],
+    [
+      1146,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "modelo": "historia",
+  "titulo": "Pequeno, mas se acha gigante",
+  "emoji": "😈",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "bravo",
+      "raca": "pinscher",
+      "fx": "latido"
+    },
+    {
+      "cenario": "antigo",
+      "pose": "correndo",
+      "humor": "bravo",
+      "raca": "pinscher",
+      "balao": "🐀"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "raca": "pinscher",
+      "camera": "perto"
+    },
+    {
+      "cenario": "rua",
+      "pose": "empe",
+      "humor": "bravo",
+      "raca": "pinscher",
+      "dois": "mastim"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "correndo",
+      "humor": "feliz",
+      "raca": "pinscher"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "amor",
+      "raca": "pinscher",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "pinscher"
+    }
+  ],
+  "narracao": [
+    "Quatro quilos de cachorro, e quarenta quilos de coragem. Com vocês, o pinscher!",
+    "Ele vem da Alemanha, onde ajudava a caçar ratos. Coragem era o trabalho dele.",
+    "Sabe aquele tremor? Pode ser frio, emoção ou medo, e não só raiva.",
+    "Ele late pra cachorro enorme, porque, de perto, qualquer um parece ameaça.",
+    "Ele tem muita energia, então precisa de passeio e treino, como um cão grande.",
+    "E com a família dele, vira um grude.",
+    "Marca o dono de um pinscher brabo, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Pequeno, mas se acha gigante 😈\n\nQuatro quilos de cachorro, e quarenta quilos de coragem. Com vocês, o pinscher!\n\n🐾 Ele vem da Alemanha, onde ajudava a caçar ratos. Coragem era o trabalho dele.\n🐾 Sabe aquele tremor? Pode ser frio, emoção ou medo, e não só raiva.\n🐾 Ele late pra cachorro enorme, porque, de perto, qualquer um parece ameaça.\n🐾 Ele tem muita energia, então precisa de passeio e treino, como um cão grande.\n🐾 E com a família dele, vira um grude.\n\nVocê conhece um pinscher brabo? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/28-pinscher.mp3",
+  "duracoes": [
+    197,
+    199,
+    171,
+    174,
+    175,
+    83,
+    148
+  ],
+  "palavras": [
+    [
+      0,
+      "Quatro"
+    ],
+    [
+      11,
+      "quilos"
+    ],
+    [
+      25,
+      "de"
+    ],
+    [
+      29,
+      "cachorro,"
+    ],
+    [
+      50,
+      "e"
+    ],
+    [
+      53,
+      "quarenta"
+    ],
+    [
+      77,
+      "quilos"
+    ],
+    [
+      94,
+      "de"
+    ],
+    [
+      100,
+      "coragem."
+    ],
+    [
+      132,
+      "Com"
+    ],
+    [
+      140,
+      "vocês,"
+    ],
+    [
+      155,
+      "o"
+    ],
+    [
+      158,
+      "pinscher!"
+    ],
+    [
+      198,
+      "Ele"
+    ],
+    [
+      206,
+      "vem"
+    ],
+    [
+      215,
+      "da"
+    ],
+    [
+      220,
+      "Alemanha,"
+    ],
+    [
+      247,
+      "onde"
+    ],
+    [
+      258,
+      "ajudava"
+    ],
+    [
+      276,
+      "a"
+    ],
+    [
+      279,
+      "caçar"
+    ],
+    [
+      292,
+      "ratos."
+    ],
+    [
+      317,
+      "Coragem"
+    ],
+    [
+      337,
+      "era"
+    ],
+    [
+      346,
+      "o"
+    ],
+    [
+      349,
+      "trabalho"
+    ],
+    [
+      373,
+      "dele."
+    ],
+    [
+      398,
+      "Sabe"
+    ],
+    [
+      407,
+      "aquele"
+    ],
+    [
+      422,
+      "tremor?"
+    ],
+    [
+      441,
+      "Pode"
+    ],
+    [
+      452,
+      "ser"
+    ],
+    [
+      460,
+      "frio,"
+    ],
+    [
+      472,
+      "emoção"
+    ],
+    [
+      491,
+      "ou"
+    ],
+    [
+      497,
+      "medo,"
+    ],
+    [
+      515,
+      "e"
+    ],
+    [
+      518,
+      "não"
+    ],
+    [
+      530,
+      "só"
+    ],
+    [
+      538,
+      "raiva."
+    ],
+    [
+      570,
+      "Ele"
+    ],
+    [
+      576,
+      "late"
+    ],
+    [
+      585,
+      "pra"
+    ],
+    [
+      592,
+      "cachorro"
+    ],
+    [
+      609,
+      "enorme,"
+    ],
+    [
+      629,
+      "porque,"
+    ],
+    [
+      642,
+      "de"
+    ],
+    [
+      648,
+      "perto,"
+    ],
+    [
+      666,
+      "qualquer"
+    ],
+    [
+      689,
+      "um"
+    ],
+    [
+      695,
+      "parece"
+    ],
+    [
+      712,
+      "ameaça."
+    ],
+    [
+      743,
+      "Ele"
+    ],
+    [
+      750,
+      "tem"
+    ],
+    [
+      757,
+      "muita"
+    ],
+    [
+      768,
+      "energia,"
+    ],
+    [
+      786,
+      "então"
+    ],
+    [
+      798,
+      "precisa"
+    ],
+    [
+      814,
+      "de"
+    ],
+    [
+      818,
+      "passeio"
+    ],
+    [
+      835,
+      "e"
+    ],
+    [
+      837,
+      "treino,"
+    ],
+    [
+      857,
+      "como"
+    ],
+    [
+      870,
+      "um"
+    ],
+    [
+      877,
+      "cão"
+    ],
+    [
+      886,
+      "grande."
+    ],
+    [
+      918,
+      "E"
+    ],
+    [
+      920,
+      "com"
+    ],
+    [
+      927,
+      "a"
+    ],
+    [
+      929,
+      "família"
+    ],
+    [
+      944,
+      "dele,"
+    ],
+    [
+      953,
+      "vira"
+    ],
+    [
+      966,
+      "um"
+    ],
+    [
+      973,
+      "grude."
+    ],
+    [
+      1002,
+      "Marca"
+    ],
+    [
+      1013,
+      "o"
+    ],
+    [
+      1015,
+      "dono"
+    ],
+    [
+      1024,
+      "de"
+    ],
+    [
+      1028,
+      "um"
+    ],
+    [
+      1032,
+      "pinscher"
+    ],
+    [
+      1050,
+      "brabo,"
+    ],
+    [
+      1066,
+      "e"
+    ],
+    [
+      1069,
+      "segue"
+    ],
+    [
+      1085,
+      "o"
+    ],
+    [
+      1088,
+      "Cão"
+    ],
+    [
+      1098,
+      "Explicado!"
+    ]
+  ]
+}

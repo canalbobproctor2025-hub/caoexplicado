@@ -1,0 +1,456 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele se reconhece no espelho?",
+  "emoji": "🪞",
+  "cenas": [
+    {
+      "cenario": "quarto",
+      "pose": "empe",
+      "humor": "curioso",
+      "itens": [
+        "🪞"
+      ]
+    },
+    {
+      "cenario": "quarto",
+      "pose": "convite",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "🐕"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "empe",
+      "humor": "curioso",
+      "balao": "👃",
+      "sinal": "no"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "🧪"
+    },
+    {
+      "cenario": "parque",
+      "pose": "empe",
+      "humor": "curioso",
+      "fx": "cheiro",
+      "balao": "👃",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "💡"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🪞"
+      ]
+    }
+  ],
+  "narracao": [
+    "O seu cachorro se vê no espelho, e acha que é outro cachorro? Mais ou menos isso.",
+    "Filhotes costumam latir, e chamar o reflexo pra brincar.",
+    "Só que aquele cachorro não tem cheiro. E, sem cheiro, perde a graça.",
+    "No teste do espelho, em geral, os cães não se reconhecem.",
+    "Mas, num teste com cheiro, eles souberam separar o próprio odor do odor dos outros.",
+    "Ou seja: a gente se conhece pelos olhos, e ele, pelo nariz.",
+    "Coloca o seu na frente do espelho, conta o que ele fez, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Ele se reconhece no espelho? 🪞\n\nO seu cachorro se vê no espelho, e acha que é outro cachorro? Mais ou menos isso.\n\n🐾 Filhotes costumam latir, e chamar o reflexo pra brincar.\n🐾 Só que aquele cachorro não tem cheiro. E, sem cheiro, perde a graça.\n🐾 No teste do espelho, em geral, os cães não se reconhecem.\n🐾 Mas, num teste com cheiro, eles souberam separar o próprio odor do odor dos outros.\n🐾 Ou seja: a gente se conhece pelos olhos, e ele, pelo nariz.\n\nO que o seu faz na frente do espelho? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/45-espelho.mp3",
+  "duracoes": [
+    194,
+    142,
+    166,
+    126,
+    200,
+    146,
+    188
+  ],
+  "palavras": [
+    [
+      1,
+      "O"
+    ],
+    [
+      3,
+      "seu"
+    ],
+    [
+      10,
+      "cachorro"
+    ],
+    [
+      29,
+      "se"
+    ],
+    [
+      34,
+      "vê"
+    ],
+    [
+      39,
+      "no"
+    ],
+    [
+      44,
+      "espelho,"
+    ],
+    [
+      66,
+      "e"
+    ],
+    [
+      69,
+      "acha"
+    ],
+    [
+      80,
+      "que"
+    ],
+    [
+      87,
+      "é"
+    ],
+    [
+      90,
+      "outro"
+    ],
+    [
+      103,
+      "cachorro?"
+    ],
+    [
+      134,
+      "Mais"
+    ],
+    [
+      146,
+      "ou"
+    ],
+    [
+      153,
+      "menos"
+    ],
+    [
+      168,
+      "isso."
+    ],
+    [
+      194,
+      "Filhotes"
+    ],
+    [
+      215,
+      "costumam"
+    ],
+    [
+      237,
+      "latir,"
+    ],
+    [
+      255,
+      "e"
+    ],
+    [
+      258,
+      "chamar"
+    ],
+    [
+      275,
+      "o"
+    ],
+    [
+      278,
+      "reflexo"
+    ],
+    [
+      297,
+      "pra"
+    ],
+    [
+      305,
+      "brincar."
+    ],
+    [
+      338,
+      "Só"
+    ],
+    [
+      342,
+      "que"
+    ],
+    [
+      348,
+      "aquele"
+    ],
+    [
+      360,
+      "cachorro"
+    ],
+    [
+      376,
+      "não"
+    ],
+    [
+      382,
+      "tem"
+    ],
+    [
+      389,
+      "cheiro."
+    ],
+    [
+      409,
+      "E,"
+    ],
+    [
+      416,
+      "sem"
+    ],
+    [
+      423,
+      "cheiro,"
+    ],
+    [
+      443,
+      "perde"
+    ],
+    [
+      465,
+      "a"
+    ],
+    [
+      469,
+      "graça."
+    ],
+    [
+      504,
+      "No"
+    ],
+    [
+      508,
+      "teste"
+    ],
+    [
+      519,
+      "do"
+    ],
+    [
+      524,
+      "espelho,"
+    ],
+    [
+      540,
+      "em"
+    ],
+    [
+      546,
+      "geral,"
+    ],
+    [
+      562,
+      "os"
+    ],
+    [
+      567,
+      "cães"
+    ],
+    [
+      578,
+      "não"
+    ],
+    [
+      586,
+      "se"
+    ],
+    [
+      591,
+      "reconhecem."
+    ],
+    [
+      631,
+      "Mas,"
+    ],
+    [
+      642,
+      "num"
+    ],
+    [
+      649,
+      "teste"
+    ],
+    [
+      660,
+      "com"
+    ],
+    [
+      666,
+      "cheiro,"
+    ],
+    [
+      687,
+      "eles"
+    ],
+    [
+      698,
+      "souberam"
+    ],
+    [
+      720,
+      "separar"
+    ],
+    [
+      740,
+      "o"
+    ],
+    [
+      742,
+      "próprio"
+    ],
+    [
+      762,
+      "odor"
+    ],
+    [
+      773,
+      "do"
+    ],
+    [
+      778,
+      "odor"
+    ],
+    [
+      791,
+      "dos"
+    ],
+    [
+      800,
+      "outros."
+    ],
+    [
+      831,
+      "Ou"
+    ],
+    [
+      839,
+      "seja:"
+    ],
+    [
+      862,
+      "a"
+    ],
+    [
+      864,
+      "gente"
+    ],
+    [
+      874,
+      "se"
+    ],
+    [
+      878,
+      "conhece"
+    ],
+    [
+      892,
+      "pelos"
+    ],
+    [
+      902,
+      "olhos,"
+    ],
+    [
+      913,
+      "e"
+    ],
+    [
+      917,
+      "ele,"
+    ],
+    [
+      929,
+      "pelo"
+    ],
+    [
+      943,
+      "nariz."
+    ],
+    [
+      975,
+      "Coloca"
+    ],
+    [
+      988,
+      "o"
+    ],
+    [
+      990,
+      "seu"
+    ],
+    [
+      996,
+      "na"
+    ],
+    [
+      1000,
+      "frente"
+    ],
+    [
+      1012,
+      "do"
+    ],
+    [
+      1016,
+      "espelho,"
+    ],
+    [
+      1037,
+      "conta"
+    ],
+    [
+      1050,
+      "o"
+    ],
+    [
+      1052,
+      "que"
+    ],
+    [
+      1060,
+      "ele"
+    ],
+    [
+      1067,
+      "fez,"
+    ],
+    [
+      1079,
+      "e"
+    ],
+    [
+      1083,
+      "segue"
+    ],
+    [
+      1100,
+      "o"
+    ],
+    [
+      1103,
+      "Cão"
+    ],
+    [
+      1113,
+      "Explicado!"
+    ]
+  ]
+}

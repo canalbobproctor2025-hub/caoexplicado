@@ -1,0 +1,447 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele quer derrubar a árvore!",
+  "emoji": "🎄",
+  "cenas": [
+    {
+      "cenario": "natal",
+      "pose": "empe",
+      "humor": "surpreso"
+    },
+    {
+      "cenario": "natal",
+      "pose": "sentado",
+      "humor": "curioso",
+      "camera": "perto",
+      "balao": "🌲"
+    },
+    {
+      "cenario": "natal",
+      "pose": "convite",
+      "humor": "feliz",
+      "itens": [
+        "🔴",
+        "🎁"
+      ]
+    },
+    {
+      "cenario": "natal",
+      "pose": "empe",
+      "humor": "medo",
+      "balao": "⚡",
+      "sinal": "no"
+    },
+    {
+      "cenario": "natal",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "⬆️",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "natal",
+      "pose": "deitado",
+      "humor": "feliz",
+      "itens": [
+        "🦴"
+      ]
+    },
+    {
+      "cenario": "natal",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "estrelas"
+    }
+  ],
+  "narracao": [
+    "Pra você, é uma árvore de Natal. Pro seu cachorro, é um parque de diversões.",
+    "Pensa bem: você trouxe uma árvore pra dentro de casa, cheia de bolinhas penduradas.",
+    "Brilha, balança e tem cheiro novo. Ele só quer brincar.",
+    "O perigo são os fios do pisca pisca, e os enfeites de vidro que quebram na boca.",
+    "Então prenda bem a base, e coloque os enfeites frágeis lá no alto.",
+    "Esconda os fios, e deixe um brinquedo só dele por perto.",
+    "Feliz Natal pra você e pro seu cachorro! Segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Ele quer derrubar a árvore! 🎄\n\nPra você, é uma árvore de Natal. Pro seu cachorro, é um parque de diversões.\n\n🐾 Pensa bem: você trouxe uma árvore pra dentro de casa, cheia de bolinhas penduradas.\n🐾 Brilha, balança e tem cheiro novo. Ele só quer brincar.\n🐾 O perigo são os fios do pisca pisca, e os enfeites de vidro que quebram na boca.\n🐾 Então prenda bem a base, e coloque os enfeites frágeis lá no alto.\n🐾 Esconda os fios, e deixe um brinquedo só dele por perto.\n\nA sua árvore de Natal sobreviveu esse ano? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/05-arvore-natal.mp3",
+  "duracoes": [
+    173,
+    192,
+    139,
+    179,
+    132,
+    126,
+    171
+  ],
+  "palavras": [
+    [
+      0,
+      "Pra"
+    ],
+    [
+      6,
+      "você,"
+    ],
+    [
+      19,
+      "é"
+    ],
+    [
+      21,
+      "uma"
+    ],
+    [
+      29,
+      "árvore"
+    ],
+    [
+      46,
+      "de"
+    ],
+    [
+      51,
+      "Natal."
+    ],
+    [
+      74,
+      "Pro"
+    ],
+    [
+      80,
+      "seu"
+    ],
+    [
+      86,
+      "cachorro,"
+    ],
+    [
+      104,
+      "é"
+    ],
+    [
+      106,
+      "um"
+    ],
+    [
+      112,
+      "parque"
+    ],
+    [
+      129,
+      "de"
+    ],
+    [
+      134,
+      "diversões."
+    ],
+    [
+      173,
+      "Pensa"
+    ],
+    [
+      188,
+      "bem:"
+    ],
+    [
+      208,
+      "você"
+    ],
+    [
+      217,
+      "trouxe"
+    ],
+    [
+      231,
+      "uma"
+    ],
+    [
+      238,
+      "árvore"
+    ],
+    [
+      252,
+      "pra"
+    ],
+    [
+      259,
+      "dentro"
+    ],
+    [
+      273,
+      "de"
+    ],
+    [
+      278,
+      "casa,"
+    ],
+    [
+      294,
+      "cheia"
+    ],
+    [
+      307,
+      "de"
+    ],
+    [
+      311,
+      "bolinhas"
+    ],
+    [
+      331,
+      "penduradas."
+    ],
+    [
+      368,
+      "Brilha,"
+    ],
+    [
+      385,
+      "balança"
+    ],
+    [
+      405,
+      "e"
+    ],
+    [
+      408,
+      "tem"
+    ],
+    [
+      417,
+      "cheiro"
+    ],
+    [
+      434,
+      "novo."
+    ],
+    [
+      455,
+      "Ele"
+    ],
+    [
+      462,
+      "só"
+    ],
+    [
+      467,
+      "quer"
+    ],
+    [
+      476,
+      "brincar."
+    ],
+    [
+      506,
+      "O"
+    ],
+    [
+      508,
+      "perigo"
+    ],
+    [
+      523,
+      "são"
+    ],
+    [
+      531,
+      "os"
+    ],
+    [
+      536,
+      "fios"
+    ],
+    [
+      546,
+      "do"
+    ],
+    [
+      551,
+      "pisca"
+    ],
+    [
+      564,
+      "pisca,"
+    ],
+    [
+      582,
+      "e"
+    ],
+    [
+      584,
+      "os"
+    ],
+    [
+      588,
+      "enfeites"
+    ],
+    [
+      605,
+      "de"
+    ],
+    [
+      610,
+      "vidro"
+    ],
+    [
+      620,
+      "que"
+    ],
+    [
+      627,
+      "quebram"
+    ],
+    [
+      641,
+      "na"
+    ],
+    [
+      648,
+      "boca."
+    ],
+    [
+      684,
+      "Então"
+    ],
+    [
+      695,
+      "prenda"
+    ],
+    [
+      708,
+      "bem"
+    ],
+    [
+      715,
+      "a"
+    ],
+    [
+      717,
+      "base,"
+    ],
+    [
+      726,
+      "e"
+    ],
+    [
+      728,
+      "coloque"
+    ],
+    [
+      745,
+      "os"
+    ],
+    [
+      749,
+      "enfeites"
+    ],
+    [
+      768,
+      "frágeis"
+    ],
+    [
+      784,
+      "lá"
+    ],
+    [
+      789,
+      "no"
+    ],
+    [
+      793,
+      "alto."
+    ],
+    [
+      816,
+      "Esconda"
+    ],
+    [
+      833,
+      "os"
+    ],
+    [
+      838,
+      "fios,"
+    ],
+    [
+      851,
+      "e"
+    ],
+    [
+      854,
+      "deixe"
+    ],
+    [
+      866,
+      "um"
+    ],
+    [
+      871,
+      "brinquedo"
+    ],
+    [
+      894,
+      "só"
+    ],
+    [
+      899,
+      "dele"
+    ],
+    [
+      909,
+      "por"
+    ],
+    [
+      916,
+      "perto."
+    ],
+    [
+      941,
+      "Feliz"
+    ],
+    [
+      954,
+      "Natal"
+    ],
+    [
+      966,
+      "pra"
+    ],
+    [
+      973,
+      "você"
+    ],
+    [
+      983,
+      "e"
+    ],
+    [
+      986,
+      "pro"
+    ],
+    [
+      993,
+      "seu"
+    ],
+    [
+      1001,
+      "cachorro!"
+    ],
+    [
+      1032,
+      "Segue"
+    ],
+    [
+      1048,
+      "o"
+    ],
+    [
+      1051,
+      "Cão"
+    ],
+    [
+      1061,
+      "Explicado!"
+    ]
+  ]
+}

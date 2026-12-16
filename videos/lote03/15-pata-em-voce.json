@@ -1,0 +1,433 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele põe a pata em você?",
+  "emoji": "🐾",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "curioso",
+      "tutor": "mao"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "🤲"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "🥣"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "💡"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "balao": "😟"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "O seu cachorro põe a pata em você do nada? Ele está tentando te contar algo.",
+    "Quase sempre é: ei, não para o carinho!",
+    "Também pode ser o jeito dele de pedir comida, água, ou passeio.",
+    "E funciona, porque toda vez que ele faz isso, você olha e responde.",
+    "Mas se vem com orelha baixa e bocejo, ele pode estar inseguro, buscando apoio.",
+    "E quando ele só encosta a patinha e relaxa, é companhia mesmo.",
+    "Pede a pata pro seu agora, comenta se ele deu, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Por que ele põe a pata em você? 🐾\n\nO seu cachorro põe a pata em você do nada? Ele está tentando te contar algo.\n\n🐾 Quase sempre é: ei, não para o carinho!\n🐾 Também pode ser o jeito dele de pedir comida, água, ou passeio.\n🐾 E funciona, porque toda vez que ele faz isso, você olha e responde.\n🐾 Mas se vem com orelha baixa e bocejo, ele pode estar inseguro, buscando apoio.\n🐾 E quando ele só encosta a patinha e relaxa, é companhia mesmo.\n\nO seu te dá a pata sem você pedir? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/15-pata-em-voce.mp3",
+  "duracoes": [
+    176,
+    106,
+    155,
+    175,
+    191,
+    133,
+    179
+  ],
+  "palavras": [
+    [
+      0,
+      "O"
+    ],
+    [
+      2,
+      "seu"
+    ],
+    [
+      9,
+      "cachorro"
+    ],
+    [
+      28,
+      "põe"
+    ],
+    [
+      35,
+      "a"
+    ],
+    [
+      37,
+      "pata"
+    ],
+    [
+      46,
+      "em"
+    ],
+    [
+      51,
+      "você"
+    ],
+    [
+      64,
+      "do"
+    ],
+    [
+      71,
+      "nada?"
+    ],
+    [
+      94,
+      "Ele"
+    ],
+    [
+      102,
+      "está"
+    ],
+    [
+      112,
+      "tentando"
+    ],
+    [
+      132,
+      "te"
+    ],
+    [
+      137,
+      "contar"
+    ],
+    [
+      152,
+      "algo."
+    ],
+    [
+      175,
+      "Quase"
+    ],
+    [
+      190,
+      "sempre"
+    ],
+    [
+      207,
+      "é:"
+    ],
+    [
+      220,
+      "ei,"
+    ],
+    [
+      234,
+      "não"
+    ],
+    [
+      241,
+      "para"
+    ],
+    [
+      250,
+      "o"
+    ],
+    [
+      252,
+      "carinho!"
+    ],
+    [
+      281,
+      "Também"
+    ],
+    [
+      294,
+      "pode"
+    ],
+    [
+      302,
+      "ser"
+    ],
+    [
+      308,
+      "o"
+    ],
+    [
+      310,
+      "jeito"
+    ],
+    [
+      320,
+      "dele"
+    ],
+    [
+      328,
+      "de"
+    ],
+    [
+      332,
+      "pedir"
+    ],
+    [
+      343,
+      "comida,"
+    ],
+    [
+      370,
+      "água,"
+    ],
+    [
+      391,
+      "ou"
+    ],
+    [
+      398,
+      "passeio."
+    ],
+    [
+      438,
+      "E"
+    ],
+    [
+      442,
+      "funciona,"
+    ],
+    [
+      472,
+      "porque"
+    ],
+    [
+      485,
+      "toda"
+    ],
+    [
+      493,
+      "vez"
+    ],
+    [
+      500,
+      "que"
+    ],
+    [
+      506,
+      "ele"
+    ],
+    [
+      512,
+      "faz"
+    ],
+    [
+      519,
+      "isso,"
+    ],
+    [
+      534,
+      "você"
+    ],
+    [
+      550,
+      "olha"
+    ],
+    [
+      565,
+      "e"
+    ],
+    [
+      569,
+      "responde."
+    ],
+    [
+      614,
+      "Mas"
+    ],
+    [
+      621,
+      "se"
+    ],
+    [
+      626,
+      "vem"
+    ],
+    [
+      633,
+      "com"
+    ],
+    [
+      640,
+      "orelha"
+    ],
+    [
+      655,
+      "baixa"
+    ],
+    [
+      667,
+      "e"
+    ],
+    [
+      669,
+      "bocejo,"
+    ],
+    [
+      690,
+      "ele"
+    ],
+    [
+      698,
+      "pode"
+    ],
+    [
+      709,
+      "estar"
+    ],
+    [
+      723,
+      "inseguro,"
+    ],
+    [
+      751,
+      "buscando"
+    ],
+    [
+      776,
+      "apoio."
+    ],
+    [
+      805,
+      "E"
+    ],
+    [
+      807,
+      "quando"
+    ],
+    [
+      818,
+      "ele"
+    ],
+    [
+      824,
+      "só"
+    ],
+    [
+      828,
+      "encosta"
+    ],
+    [
+      841,
+      "a"
+    ],
+    [
+      843,
+      "patinha"
+    ],
+    [
+      856,
+      "e"
+    ],
+    [
+      859,
+      "relaxa,"
+    ],
+    [
+      882,
+      "é"
+    ],
+    [
+      885,
+      "companhia"
+    ],
+    [
+      910,
+      "mesmo."
+    ],
+    [
+      937,
+      "Pede"
+    ],
+    [
+      947,
+      "a"
+    ],
+    [
+      949,
+      "pata"
+    ],
+    [
+      959,
+      "pro"
+    ],
+    [
+      966,
+      "seu"
+    ],
+    [
+      974,
+      "agora,"
+    ],
+    [
+      988,
+      "comenta"
+    ],
+    [
+      1006,
+      "se"
+    ],
+    [
+      1011,
+      "ele"
+    ],
+    [
+      1019,
+      "deu,"
+    ],
+    [
+      1034,
+      "e"
+    ],
+    [
+      1037,
+      "segue"
+    ],
+    [
+      1052,
+      "o"
+    ],
+    [
+      1055,
+      "Cão"
+    ],
+    [
+      1065,
+      "Explicado!"
+    ]
+  ]
+}

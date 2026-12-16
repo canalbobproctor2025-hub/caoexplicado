@@ -1,0 +1,472 @@
+{
+  "modelo": "historia",
+  "titulo": "O cão que salvou uma cidade",
+  "emoji": "🛷",
+  "cenas": [
+    {
+      "cenario": "neve",
+      "pose": "empe",
+      "humor": "normal",
+      "raca": "husky"
+    },
+    {
+      "cenario": "neve",
+      "pose": "sentado",
+      "humor": "triste",
+      "raca": "husky",
+      "balao": "🏥"
+    },
+    {
+      "cenario": "neve",
+      "pose": "empe",
+      "humor": "medo",
+      "raca": "husky",
+      "balao": "✈️",
+      "sinal": "no"
+    },
+    {
+      "cenario": "neve",
+      "pose": "correndo",
+      "humor": "normal",
+      "raca": "husky",
+      "dois": "lobo"
+    },
+    {
+      "cenario": "neve",
+      "pose": "correndo",
+      "humor": "bravo",
+      "raca": "husky"
+    },
+    {
+      "cenario": "neve",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "husky",
+      "balao": "💉",
+      "sinal": "ok",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "neve",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "husky",
+      "dois": "lobo"
+    }
+  ],
+  "narracao": [
+    "Esse cachorro ajudou a salvar uma cidade inteira. O nome dele era Balto.",
+    "Em mil novecentos e vinte e cinco, uma doença grave ameaçava as crianças de Nome, no Alasca.",
+    "O remédio estava muito longe, e nenhum avião conseguia voar naquele frio.",
+    "Então, equipes de cães correram em revezamento, por mais de mil quilômetros de neve.",
+    "Balto liderou o trecho final, numa nevasca em que quase não se via nada.",
+    "O remédio chegou a tempo, e ele ganhou uma estátua em Nova York.",
+    "E um viva pro Togo, que correu o trecho mais longo! Segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "O cão que salvou uma cidade 🛷\n\nEsse cachorro ajudou a salvar uma cidade inteira. O nome dele era Balto.\n\n🐾 Em mil novecentos e vinte e cinco, uma doença grave ameaçava as crianças de Nome, no Alasca.\n🐾 O remédio estava muito longe, e nenhum avião conseguia voar naquele frio.\n🐾 Então, equipes de cães correram em revezamento, por mais de mil quilômetros de neve.\n🐾 Balto liderou o trecho final, numa nevasca em que quase não se via nada.\n🐾 O remédio chegou a tempo, e ele ganhou uma estátua em Nova York.\n\nVocê já conhecia a história do Balto? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/19-balto.mp3",
+  "duracoes": [
+    180,
+    238,
+    174,
+    201,
+    187,
+    151,
+    191
+  ],
+  "palavras": [
+    [
+      0,
+      "Esse"
+    ],
+    [
+      9,
+      "cachorro"
+    ],
+    [
+      28,
+      "ajudou"
+    ],
+    [
+      41,
+      "a"
+    ],
+    [
+      44,
+      "salvar"
+    ],
+    [
+      58,
+      "uma"
+    ],
+    [
+      64,
+      "cidade"
+    ],
+    [
+      78,
+      "inteira."
+    ],
+    [
+      106,
+      "O"
+    ],
+    [
+      109,
+      "nome"
+    ],
+    [
+      124,
+      "dele"
+    ],
+    [
+      139,
+      "era"
+    ],
+    [
+      150,
+      "Balto."
+    ],
+    [
+      182,
+      "Em"
+    ],
+    [
+      187,
+      "mil"
+    ],
+    [
+      195,
+      "novecentos"
+    ],
+    [
+      222,
+      "e"
+    ],
+    [
+      224,
+      "vinte"
+    ],
+    [
+      238,
+      "e"
+    ],
+    [
+      240,
+      "cinco,"
+    ],
+    [
+      260,
+      "uma"
+    ],
+    [
+      268,
+      "doença"
+    ],
+    [
+      285,
+      "grave"
+    ],
+    [
+      299,
+      "ameaçava"
+    ],
+    [
+      321,
+      "as"
+    ],
+    [
+      326,
+      "crianças"
+    ],
+    [
+      349,
+      "de"
+    ],
+    [
+      354,
+      "Nome,"
+    ],
+    [
+      374,
+      "no"
+    ],
+    [
+      382,
+      "Alasca."
+    ],
+    [
+      420,
+      "O"
+    ],
+    [
+      423,
+      "remédio"
+    ],
+    [
+      439,
+      "estava"
+    ],
+    [
+      453,
+      "muito"
+    ],
+    [
+      465,
+      "longe,"
+    ],
+    [
+      483,
+      "e"
+    ],
+    [
+      486,
+      "nenhum"
+    ],
+    [
+      502,
+      "avião"
+    ],
+    [
+      515,
+      "conseguia"
+    ],
+    [
+      540,
+      "voar"
+    ],
+    [
+      551,
+      "naquele"
+    ],
+    [
+      570,
+      "frio."
+    ],
+    [
+      593,
+      "Então,"
+    ],
+    [
+      616,
+      "equipes"
+    ],
+    [
+      632,
+      "de"
+    ],
+    [
+      637,
+      "cães"
+    ],
+    [
+      646,
+      "correram"
+    ],
+    [
+      665,
+      "em"
+    ],
+    [
+      670,
+      "revezamento,"
+    ],
+    [
+      704,
+      "por"
+    ],
+    [
+      712,
+      "mais"
+    ],
+    [
+      723,
+      "de"
+    ],
+    [
+      728,
+      "mil"
+    ],
+    [
+      736,
+      "quilômetros"
+    ],
+    [
+      767,
+      "de"
+    ],
+    [
+      772,
+      "neve."
+    ],
+    [
+      796,
+      "Balto"
+    ],
+    [
+      809,
+      "liderou"
+    ],
+    [
+      828,
+      "o"
+    ],
+    [
+      830,
+      "trecho"
+    ],
+    [
+      846,
+      "final,"
+    ],
+    [
+      867,
+      "numa"
+    ],
+    [
+      877,
+      "nevasca"
+    ],
+    [
+      894,
+      "em"
+    ],
+    [
+      899,
+      "que"
+    ],
+    [
+      906,
+      "quase"
+    ],
+    [
+      919,
+      "não"
+    ],
+    [
+      926,
+      "se"
+    ],
+    [
+      931,
+      "via"
+    ],
+    [
+      942,
+      "nada."
+    ],
+    [
+      981,
+      "O"
+    ],
+    [
+      984,
+      "remédio"
+    ],
+    [
+      1003,
+      "chegou"
+    ],
+    [
+      1019,
+      "a"
+    ],
+    [
+      1021,
+      "tempo,"
+    ],
+    [
+      1040,
+      "e"
+    ],
+    [
+      1043,
+      "ele"
+    ],
+    [
+      1051,
+      "ganhou"
+    ],
+    [
+      1067,
+      "uma"
+    ],
+    [
+      1075,
+      "estátua"
+    ],
+    [
+      1094,
+      "em"
+    ],
+    [
+      1099,
+      "Nova"
+    ],
+    [
+      1110,
+      "York."
+    ],
+    [
+      1133,
+      "E"
+    ],
+    [
+      1137,
+      "um"
+    ],
+    [
+      1143,
+      "viva"
+    ],
+    [
+      1155,
+      "pro"
+    ],
+    [
+      1165,
+      "Togo,"
+    ],
+    [
+      1181,
+      "que"
+    ],
+    [
+      1188,
+      "correu"
+    ],
+    [
+      1202,
+      "o"
+    ],
+    [
+      1204,
+      "trecho"
+    ],
+    [
+      1218,
+      "mais"
+    ],
+    [
+      1227,
+      "longo!"
+    ],
+    [
+      1248,
+      "Segue"
+    ],
+    [
+      1263,
+      "o"
+    ],
+    [
+      1266,
+      "Cão"
+    ],
+    [
+      1274,
+      "Explicado!"
+    ]
+  ]
+}

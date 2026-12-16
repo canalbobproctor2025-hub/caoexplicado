@@ -1,0 +1,381 @@
+{
+  "modelo": "historia",
+  "titulo": "5 metas pro seu cão em 2027",
+  "emoji": "🎯",
+  "cenas": [
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "normal",
+      "placa": "Check-up no veterinário",
+      "numero": "1"
+    },
+    {
+      "cenario": "parque",
+      "pose": "andando",
+      "humor": "feliz",
+      "tutor": "andando",
+      "placa": "Passeio todo dia",
+      "numero": "2"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "⚖️",
+      "sinal": "ok",
+      "placa": "Comida na medida",
+      "numero": "3"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🪥",
+      "sinal": "ok",
+      "placa": "Dentes limpos",
+      "numero": "4"
+    },
+    {
+      "cenario": "sala",
+      "pose": "convite",
+      "humor": "feliz",
+      "itens": [
+        "🧸"
+      ],
+      "placa": "15 minutos só dele",
+      "numero": "5"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "amor",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "Ano novo! Cinco metas simples, pra fazer o seu cachorro viver melhor.",
+    "Um: marque uma consulta, mesmo que ele pareça ótimo.",
+    "Dois: passeio todo dia, com tempo pra cheirar.",
+    "Três: use um medidor na ração. Cão no peso certo tende a viver mais.",
+    "Quatro: comece a escovar os dentes dele, com pasta de cachorro.",
+    "Cinco: quinze minutos de brincadeira por dia, sem celular.",
+    "Salva essa lista, e cumpra com ele. Segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "5 metas pro seu cão em 2027 🎯\n\nAno novo! Cinco metas simples, pra fazer o seu cachorro viver melhor.\n\n🐾 Um: marque uma consulta, mesmo que ele pareça ótimo.\n🐾 Dois: passeio todo dia, com tempo pra cheirar.\n🐾 Três: use um medidor na ração. Cão no peso certo tende a viver mais.\n🐾 Quatro: comece a escovar os dentes dele, com pasta de cachorro.\n🐾 Cinco: quinze minutos de brincadeira por dia, sem celular.\n\nQual meta você vai cumprir primeiro? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/41-metas-cao.mp3",
+  "duracoes": [
+    160,
+    142,
+    144,
+    183,
+    160,
+    139,
+    154
+  ],
+  "palavras": [
+    [
+      1,
+      "Ano"
+    ],
+    [
+      12,
+      "novo!"
+    ],
+    [
+      37,
+      "Cinco"
+    ],
+    [
+      49,
+      "metas"
+    ],
+    [
+      61,
+      "simples,"
+    ],
+    [
+      78,
+      "pra"
+    ],
+    [
+      85,
+      "fazer"
+    ],
+    [
+      97,
+      "o"
+    ],
+    [
+      99,
+      "seu"
+    ],
+    [
+      106,
+      "cachorro"
+    ],
+    [
+      125,
+      "viver"
+    ],
+    [
+      136,
+      "melhor."
+    ],
+    [
+      163,
+      "Um:"
+    ],
+    [
+      187,
+      "marque"
+    ],
+    [
+      201,
+      "uma"
+    ],
+    [
+      208,
+      "consulta,"
+    ],
+    [
+      235,
+      "mesmo"
+    ],
+    [
+      248,
+      "que"
+    ],
+    [
+      256,
+      "ele"
+    ],
+    [
+      264,
+      "pareça"
+    ],
+    [
+      280,
+      "ótimo."
+    ],
+    [
+      306,
+      "Dois:"
+    ],
+    [
+      336,
+      "passeio"
+    ],
+    [
+      358,
+      "todo"
+    ],
+    [
+      370,
+      "dia,"
+    ],
+    [
+      383,
+      "com"
+    ],
+    [
+      392,
+      "tempo"
+    ],
+    [
+      405,
+      "pra"
+    ],
+    [
+      414,
+      "cheirar."
+    ],
+    [
+      446,
+      "Três:"
+    ],
+    [
+      472,
+      "use"
+    ],
+    [
+      480,
+      "um"
+    ],
+    [
+      485,
+      "medidor"
+    ],
+    [
+      504,
+      "na"
+    ],
+    [
+      509,
+      "ração."
+    ],
+    [
+      531,
+      "Cão"
+    ],
+    [
+      540,
+      "no"
+    ],
+    [
+      546,
+      "peso"
+    ],
+    [
+      558,
+      "certo"
+    ],
+    [
+      573,
+      "tende"
+    ],
+    [
+      587,
+      "a"
+    ],
+    [
+      590,
+      "viver"
+    ],
+    [
+      605,
+      "mais."
+    ],
+    [
+      630,
+      "Quatro:"
+    ],
+    [
+      660,
+      "comece"
+    ],
+    [
+      674,
+      "a"
+    ],
+    [
+      676,
+      "escovar"
+    ],
+    [
+      692,
+      "os"
+    ],
+    [
+      697,
+      "dentes"
+    ],
+    [
+      710,
+      "dele,"
+    ],
+    [
+      722,
+      "com"
+    ],
+    [
+      731,
+      "pasta"
+    ],
+    [
+      747,
+      "de"
+    ],
+    [
+      754,
+      "cachorro."
+    ],
+    [
+      792,
+      "Cinco:"
+    ],
+    [
+      818,
+      "quinze"
+    ],
+    [
+      829,
+      "minutos"
+    ],
+    [
+      842,
+      "de"
+    ],
+    [
+      846,
+      "brincadeira"
+    ],
+    [
+      867,
+      "por"
+    ],
+    [
+      872,
+      "dia,"
+    ],
+    [
+      881,
+      "sem"
+    ],
+    [
+      892,
+      "celular."
+    ],
+    [
+      930,
+      "Salva"
+    ],
+    [
+      942,
+      "essa"
+    ],
+    [
+      952,
+      "lista,"
+    ],
+    [
+      965,
+      "e"
+    ],
+    [
+      968,
+      "cumpra"
+    ],
+    [
+      985,
+      "com"
+    ],
+    [
+      993,
+      "ele."
+    ],
+    [
+      1009,
+      "Segue"
+    ],
+    [
+      1023,
+      "o"
+    ],
+    [
+      1026,
+      "Cão"
+    ],
+    [
+      1035,
+      "Explicado!"
+    ]
+  ]
+}

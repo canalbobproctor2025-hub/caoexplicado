@@ -38,6 +38,15 @@ Roteiros em `videos/<lote>.txt` (formato no topo de `videos/lote02.txt`; bandeir
 `python scripts/lote.py roteiros|narrar|cortar|render <lote>` → `python scripts/postar_ig.py nuvem` → commit + push.
 `narrar` gasta 1 áudio; `render` é retomável. lote02 = 50 Reels (dez/2026); não repetir esses temas.
 
+## Modelo "História animada" (composição `Historia`) — padrão atual, inspirado nos virais do nicho
+Mascote de corpo inteiro encenando o que a narração diz, um tema por vídeo, 30 a 45 s, legenda palavra por palavra.
+- Roteiros + cenas em `videos/<lote>.txt` (formato no topo de `videos/lote03.txt`). Depois, com 1 áudio só:
+  `python scripts/historias.py roteiros|narrar|cortar|render <lote>` → `python scripts/postar_ig.py nuvem` → commit + push.
+  `narrar` gasta 1 áudio; `render` é retomável (pula os prontos).
+- Código: `src/Historia.tsx` (vídeo e `CapaHistoria`), `src/Cao.tsx` (poses, humores, raças), `src/Cenario.tsx` (cenários).
+- Referências: @contadocaramelo, @segredos_do_bad, @doutor_beagle (tema e gancho; texto e visual sempre próprios).
+- lote03 = 50 Reels, 24/12/2026 a 02/01/2027, com temas de Natal e virada presos à data; não repetir esses temas.
+
 Paleta: roxo #8A3FFC→#3A0CA3, amarelo #FFD166/#FFA620, laranja #FF7A1A, rosa #FF4D8D,
 azul #2EE6FF/#1F9BFF, verde #3DDC84, contorno #2B1055.
 

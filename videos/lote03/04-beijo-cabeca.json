@@ -1,0 +1,457 @@
+{
+  "modelo": "historia",
+  "titulo": "O que ele sente com seu beijo?",
+  "emoji": "💋",
+  "cenas": [
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "amor",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "surpreso",
+      "camera": "perto",
+      "balao": "⚠️"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "👃"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🧠"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "sono"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "deitado",
+      "humor": "feliz",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "sentado",
+      "humor": "amor"
+    }
+  ],
+  "narracao": [
+    "Você beija a cabeça do seu cachorro? Olha o que pode passar na cabecinha dele.",
+    "No começo, um rosto chegando por cima pode parecer meio assustador.",
+    "Só que aí ele sente o seu cheiro.",
+    "Cientistas viram que o cheiro do tutor ativa a área de recompensa do cérebro do cão.",
+    "Se ele vira o rosto, lambe o focinho ou fica duro, é o jeito dele de pedir espaço.",
+    "Mas se ele relaxa e se encosta em você, o beijo foi aprovado.",
+    "Dá um beijo no seu agora, conta a reação dele, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "O que ele sente com seu beijo? 💋\n\nVocê beija a cabeça do seu cachorro? Olha o que pode passar na cabecinha dele.\n\n🐾 No começo, um rosto chegando por cima pode parecer meio assustador.\n🐾 Só que aí ele sente o seu cheiro.\n🐾 Cientistas viram que o cheiro do tutor ativa a área de recompensa do cérebro do cão.\n🐾 Se ele vira o rosto, lambe o focinho ou fica duro, é o jeito dele de pedir espaço.\n🐾 Mas se ele relaxa e se encosta em você, o beijo foi aprovado.\n\nO seu gosta de beijo ou foge? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/04-beijo-cabeca.mp3",
+  "duracoes": [
+    177,
+    172,
+    70,
+    185,
+    197,
+    138,
+    175
+  ],
+  "palavras": [
+    [
+      0,
+      "Você"
+    ],
+    [
+      8,
+      "beija"
+    ],
+    [
+      19,
+      "a"
+    ],
+    [
+      22,
+      "cabeça"
+    ],
+    [
+      35,
+      "do"
+    ],
+    [
+      39,
+      "seu"
+    ],
+    [
+      46,
+      "cachorro?"
+    ],
+    [
+      74,
+      "Olha"
+    ],
+    [
+      85,
+      "o"
+    ],
+    [
+      87,
+      "que"
+    ],
+    [
+      96,
+      "pode"
+    ],
+    [
+      107,
+      "passar"
+    ],
+    [
+      124,
+      "na"
+    ],
+    [
+      129,
+      "cabecinha"
+    ],
+    [
+      154,
+      "dele."
+    ],
+    [
+      178,
+      "No"
+    ],
+    [
+      185,
+      "começo,"
+    ],
+    [
+      207,
+      "um"
+    ],
+    [
+      213,
+      "rosto"
+    ],
+    [
+      226,
+      "chegando"
+    ],
+    [
+      247,
+      "por"
+    ],
+    [
+      255,
+      "cima"
+    ],
+    [
+      265,
+      "pode"
+    ],
+    [
+      276,
+      "parecer"
+    ],
+    [
+      294,
+      "meio"
+    ],
+    [
+      306,
+      "assustador."
+    ],
+    [
+      348,
+      "Só"
+    ],
+    [
+      353,
+      "que"
+    ],
+    [
+      360,
+      "aí"
+    ],
+    [
+      365,
+      "ele"
+    ],
+    [
+      372,
+      "sente"
+    ],
+    [
+      384,
+      "o"
+    ],
+    [
+      387,
+      "seu"
+    ],
+    [
+      394,
+      "cheiro."
+    ],
+    [
+      421,
+      "Cientistas"
+    ],
+    [
+      447,
+      "viram"
+    ],
+    [
+      460,
+      "que"
+    ],
+    [
+      467,
+      "o"
+    ],
+    [
+      470,
+      "cheiro"
+    ],
+    [
+      485,
+      "do"
+    ],
+    [
+      490,
+      "tutor"
+    ],
+    [
+      503,
+      "ativa"
+    ],
+    [
+      517,
+      "a"
+    ],
+    [
+      519,
+      "área"
+    ],
+    [
+      529,
+      "de"
+    ],
+    [
+      533,
+      "recompensa"
+    ],
+    [
+      557,
+      "do"
+    ],
+    [
+      561,
+      "cérebro"
+    ],
+    [
+      578,
+      "do"
+    ],
+    [
+      583,
+      "cão."
+    ],
+    [
+      603,
+      "Se"
+    ],
+    [
+      608,
+      "ele"
+    ],
+    [
+      616,
+      "vira"
+    ],
+    [
+      626,
+      "o"
+    ],
+    [
+      628,
+      "rosto,"
+    ],
+    [
+      649,
+      "lambe"
+    ],
+    [
+      662,
+      "o"
+    ],
+    [
+      665,
+      "focinho"
+    ],
+    [
+      683,
+      "ou"
+    ],
+    [
+      689,
+      "fica"
+    ],
+    [
+      699,
+      "duro,"
+    ],
+    [
+      718,
+      "é"
+    ],
+    [
+      721,
+      "o"
+    ],
+    [
+      724,
+      "jeito"
+    ],
+    [
+      739,
+      "dele"
+    ],
+    [
+      751,
+      "de"
+    ],
+    [
+      757,
+      "pedir"
+    ],
+    [
+      772,
+      "espaço."
+    ],
+    [
+      803,
+      "Mas"
+    ],
+    [
+      810,
+      "se"
+    ],
+    [
+      815,
+      "ele"
+    ],
+    [
+      823,
+      "relaxa"
+    ],
+    [
+      837,
+      "e"
+    ],
+    [
+      840,
+      "se"
+    ],
+    [
+      845,
+      "encosta"
+    ],
+    [
+      862,
+      "em"
+    ],
+    [
+      869,
+      "você,"
+    ],
+    [
+      883,
+      "o"
+    ],
+    [
+      885,
+      "beijo"
+    ],
+    [
+      898,
+      "foi"
+    ],
+    [
+      906,
+      "aprovado."
+    ],
+    [
+      940,
+      "Dá"
+    ],
+    [
+      944,
+      "um"
+    ],
+    [
+      949,
+      "beijo"
+    ],
+    [
+      960,
+      "no"
+    ],
+    [
+      965,
+      "seu"
+    ],
+    [
+      971,
+      "agora,"
+    ],
+    [
+      985,
+      "conta"
+    ],
+    [
+      998,
+      "a"
+    ],
+    [
+      1000,
+      "reação"
+    ],
+    [
+      1015,
+      "dele,"
+    ],
+    [
+      1032,
+      "e"
+    ],
+    [
+      1035,
+      "segue"
+    ],
+    [
+      1050,
+      "o"
+    ],
+    [
+      1053,
+      "Cão"
+    ],
+    [
+      1062,
+      "Explicado!"
+    ]
+  ]
+}

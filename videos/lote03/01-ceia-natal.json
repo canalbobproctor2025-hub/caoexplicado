@@ -1,0 +1,466 @@
+{
+  "modelo": "historia",
+  "titulo": "O perigo escondido na ceia",
+  "emoji": "🍗",
+  "cenas": [
+    {
+      "cenario": "natal",
+      "pose": "sentado",
+      "humor": "curioso",
+      "itens": [
+        "🍗"
+      ]
+    },
+    {
+      "cenario": "natal",
+      "pose": "sentado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "🍖"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "surpreso",
+      "balao": "🦴",
+      "sinal": "no"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "empe",
+      "humor": "triste",
+      "itens": [
+        "🧅",
+        "🍇"
+      ]
+    },
+    {
+      "cenario": "natal",
+      "pose": "deitado",
+      "humor": "sono",
+      "balao": "🍗",
+      "sinal": "no"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🥕",
+      "sinal": "ok",
+      "tutor": "mao"
+    },
+    {
+      "cenario": "natal",
+      "pose": "sentado",
+      "humor": "amor",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "Cuidado! A ceia de Natal pode mandar o seu cachorro pro veterinário.",
+    "Ele vai fazer aquela carinha de pidão, e alguém da família vai querer dar um pedacinho.",
+    "Mas osso cozido quebra em lascas, e pode machucar por dentro.",
+    "Cebola, alho e uva passa, que vão em quase todo prato, são tóxicos pra ele.",
+    "E a pele gordurosa do peru pode causar uma inflamação séria no pâncreas.",
+    "Quer agradar? Separe um pouco de carne magra e cenoura, cozidas sem tempero nenhum.",
+    "Manda esse vídeo no grupo da família antes da ceia, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "O perigo escondido na ceia 🍗\n\nCuidado! A ceia de Natal pode mandar o seu cachorro pro veterinário.\n\n🐾 Ele vai fazer aquela carinha de pidão, e alguém da família vai querer dar um pedacinho.\n🐾 Mas osso cozido quebra em lascas, e pode machucar por dentro.\n🐾 Cebola, alho e uva passa, que vão em quase todo prato, são tóxicos pra ele.\n🐾 E a pele gordurosa do peru pode causar uma inflamação séria no pâncreas.\n🐾 Quer agradar? Separe um pouco de carne magra e cenoura, cozidas sem tempero nenhum.\n\nO seu já ficou pidão embaixo da mesa na ceia? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/01-ceia-natal.mp3",
+  "duracoes": [
+    153,
+    181,
+    149,
+    205,
+    171,
+    190,
+    190
+  ],
+  "palavras": [
+    [
+      0,
+      "Cuidado!"
+    ],
+    [
+      32,
+      "A"
+    ],
+    [
+      34,
+      "ceia"
+    ],
+    [
+      42,
+      "de"
+    ],
+    [
+      46,
+      "Natal"
+    ],
+    [
+      56,
+      "pode"
+    ],
+    [
+      65,
+      "mandar"
+    ],
+    [
+      77,
+      "o"
+    ],
+    [
+      79,
+      "seu"
+    ],
+    [
+      86,
+      "cachorro"
+    ],
+    [
+      106,
+      "pro"
+    ],
+    [
+      114,
+      "veterinário."
+    ],
+    [
+      154,
+      "Ele"
+    ],
+    [
+      161,
+      "vai"
+    ],
+    [
+      167,
+      "fazer"
+    ],
+    [
+      178,
+      "aquela"
+    ],
+    [
+      190,
+      "carinha"
+    ],
+    [
+      205,
+      "de"
+    ],
+    [
+      209,
+      "pidão,"
+    ],
+    [
+      226,
+      "e"
+    ],
+    [
+      228,
+      "alguém"
+    ],
+    [
+      241,
+      "da"
+    ],
+    [
+      245,
+      "família"
+    ],
+    [
+      259,
+      "vai"
+    ],
+    [
+      266,
+      "querer"
+    ],
+    [
+      278,
+      "dar"
+    ],
+    [
+      284,
+      "um"
+    ],
+    [
+      291,
+      "pedacinho."
+    ],
+    [
+      337,
+      "Mas"
+    ],
+    [
+      344,
+      "osso"
+    ],
+    [
+      354,
+      "cozido"
+    ],
+    [
+      369,
+      "quebra"
+    ],
+    [
+      384,
+      "em"
+    ],
+    [
+      389,
+      "lascas,"
+    ],
+    [
+      409,
+      "e"
+    ],
+    [
+      411,
+      "pode"
+    ],
+    [
+      423,
+      "machucar"
+    ],
+    [
+      446,
+      "por"
+    ],
+    [
+      455,
+      "dentro."
+    ],
+    [
+      485,
+      "Cebola,"
+    ],
+    [
+      511,
+      "alho"
+    ],
+    [
+      524,
+      "e"
+    ],
+    [
+      527,
+      "uva"
+    ],
+    [
+      537,
+      "passa,"
+    ],
+    [
+      560,
+      "que"
+    ],
+    [
+      568,
+      "vão"
+    ],
+    [
+      576,
+      "em"
+    ],
+    [
+      581,
+      "quase"
+    ],
+    [
+      594,
+      "todo"
+    ],
+    [
+      604,
+      "prato,"
+    ],
+    [
+      624,
+      "são"
+    ],
+    [
+      634,
+      "tóxicos"
+    ],
+    [
+      656,
+      "pra"
+    ],
+    [
+      666,
+      "ele."
+    ],
+    [
+      689,
+      "E"
+    ],
+    [
+      691,
+      "a"
+    ],
+    [
+      693,
+      "pele"
+    ],
+    [
+      702,
+      "gordurosa"
+    ],
+    [
+      723,
+      "do"
+    ],
+    [
+      728,
+      "peru"
+    ],
+    [
+      737,
+      "pode"
+    ],
+    [
+      746,
+      "causar"
+    ],
+    [
+      761,
+      "uma"
+    ],
+    [
+      770,
+      "inflamação"
+    ],
+    [
+      800,
+      "séria"
+    ],
+    [
+      816,
+      "no"
+    ],
+    [
+      822,
+      "pâncreas."
+    ],
+    [
+      859,
+      "Quer"
+    ],
+    [
+      870,
+      "agradar?"
+    ],
+    [
+      897,
+      "Separe"
+    ],
+    [
+      911,
+      "um"
+    ],
+    [
+      916,
+      "pouco"
+    ],
+    [
+      928,
+      "de"
+    ],
+    [
+      933,
+      "carne"
+    ],
+    [
+      944,
+      "magra"
+    ],
+    [
+      956,
+      "e"
+    ],
+    [
+      958,
+      "cenoura,"
+    ],
+    [
+      976,
+      "cozidas"
+    ],
+    [
+      995,
+      "sem"
+    ],
+    [
+      1003,
+      "tempero"
+    ],
+    [
+      1022,
+      "nenhum."
+    ],
+    [
+      1051,
+      "Manda"
+    ],
+    [
+      1062,
+      "esse"
+    ],
+    [
+      1070,
+      "vídeo"
+    ],
+    [
+      1081,
+      "no"
+    ],
+    [
+      1085,
+      "grupo"
+    ],
+    [
+      1096,
+      "da"
+    ],
+    [
+      1100,
+      "família"
+    ],
+    [
+      1114,
+      "antes"
+    ],
+    [
+      1126,
+      "da"
+    ],
+    [
+      1133,
+      "ceia,"
+    ],
+    [
+      1153,
+      "e"
+    ],
+    [
+      1156,
+      "segue"
+    ],
+    [
+      1173,
+      "o"
+    ],
+    [
+      1176,
+      "Cão"
+    ],
+    [
+      1186,
+      "Explicado!"
+    ]
+  ]
+}

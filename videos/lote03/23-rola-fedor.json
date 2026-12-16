@@ -1,0 +1,387 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele rola no fedor?",
+  "emoji": "🤢",
+  "cenas": [
+    {
+      "cenario": "quintal",
+      "pose": "barriga",
+      "humor": "feliz",
+      "fx": "cheiro"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "feliz",
+      "camera": "perto",
+      "balao": "🤩"
+    },
+    {
+      "cenario": "antigo",
+      "pose": "andando",
+      "humor": "normal",
+      "raca": "lobo",
+      "fx": "cheiro"
+    },
+    {
+      "cenario": "antigo",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "lobo",
+      "dois": "lobo",
+      "balao": "📰"
+    },
+    {
+      "cenario": "antigo",
+      "pose": "andando",
+      "humor": "normal",
+      "raca": "lobo",
+      "balao": "🥷"
+    },
+    {
+      "cenario": "banheiro",
+      "pose": "sentado",
+      "humor": "triste",
+      "fx": "gotas",
+      "balao": "🌸",
+      "sinal": "no"
+    },
+    {
+      "cenario": "banheiro",
+      "pose": "sentado",
+      "humor": "feliz",
+      "fx": "gotas"
+    }
+  ],
+  "narracao": [
+    "Acabou o banho, e ele foi rolar justo na coisa mais fedida do quintal.",
+    "Pra você é nojento. Pra ele, é perfume importado.",
+    "Lobos também fazem isso, e cientistas ainda discutem o porquê.",
+    "Uma ideia é levar a notícia pro grupo: olha só o que eu achei!",
+    "Outra é disfarçar o próprio cheiro.",
+    "E tem a vingança do banho: muitos querem tirar aquele cheiro de xampu.",
+    "Marca o dono de um porquinho, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Por que ele rola no fedor? 🤢\n\nAcabou o banho, e ele foi rolar justo na coisa mais fedida do quintal.\n\n🐾 Pra você é nojento. Pra ele, é perfume importado.\n🐾 Lobos também fazem isso, e cientistas ainda discutem o porquê.\n🐾 Uma ideia é levar a notícia pro grupo: olha só o que eu achei!\n🐾 Outra é disfarçar o próprio cheiro.\n🐾 E tem a vingança do banho: muitos querem tirar aquele cheiro de xampu.\n\nEm que coisa nojenta o seu já rolou? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/23-rola-fedor.mp3",
+  "duracoes": [
+    168,
+    123,
+    142,
+    157,
+    77,
+    179,
+    134
+  ],
+  "palavras": [
+    [
+      0,
+      "Acabou"
+    ],
+    [
+      16,
+      "o"
+    ],
+    [
+      19,
+      "banho,"
+    ],
+    [
+      40,
+      "e"
+    ],
+    [
+      42,
+      "ele"
+    ],
+    [
+      50,
+      "foi"
+    ],
+    [
+      57,
+      "rolar"
+    ],
+    [
+      70,
+      "justo"
+    ],
+    [
+      82,
+      "na"
+    ],
+    [
+      87,
+      "coisa"
+    ],
+    [
+      99,
+      "mais"
+    ],
+    [
+      111,
+      "fedida"
+    ],
+    [
+      128,
+      "do"
+    ],
+    [
+      134,
+      "quintal."
+    ],
+    [
+      168,
+      "Pra"
+    ],
+    [
+      176,
+      "você"
+    ],
+    [
+      187,
+      "é"
+    ],
+    [
+      190,
+      "nojento."
+    ],
+    [
+      219,
+      "Pra"
+    ],
+    [
+      226,
+      "ele,"
+    ],
+    [
+      235,
+      "é"
+    ],
+    [
+      237,
+      "perfume"
+    ],
+    [
+      256,
+      "importado."
+    ],
+    [
+      293,
+      "Lobos"
+    ],
+    [
+      304,
+      "também"
+    ],
+    [
+      317,
+      "fazem"
+    ],
+    [
+      329,
+      "isso,"
+    ],
+    [
+      343,
+      "e"
+    ],
+    [
+      346,
+      "cientistas"
+    ],
+    [
+      371,
+      "ainda"
+    ],
+    [
+      384,
+      "discutem"
+    ],
+    [
+      404,
+      "o"
+    ],
+    [
+      407,
+      "porquê."
+    ],
+    [
+      435,
+      "Uma"
+    ],
+    [
+      444,
+      "ideia"
+    ],
+    [
+      458,
+      "é"
+    ],
+    [
+      461,
+      "levar"
+    ],
+    [
+      475,
+      "a"
+    ],
+    [
+      478,
+      "notícia"
+    ],
+    [
+      498,
+      "pro"
+    ],
+    [
+      506,
+      "grupo:"
+    ],
+    [
+      532,
+      "olha"
+    ],
+    [
+      543,
+      "só"
+    ],
+    [
+      548,
+      "o"
+    ],
+    [
+      551,
+      "que"
+    ],
+    [
+      559,
+      "eu"
+    ],
+    [
+      565,
+      "achei!"
+    ],
+    [
+      592,
+      "Outra"
+    ],
+    [
+      603,
+      "é"
+    ],
+    [
+      605,
+      "disfarçar"
+    ],
+    [
+      625,
+      "o"
+    ],
+    [
+      627,
+      "próprio"
+    ],
+    [
+      643,
+      "cheiro."
+    ],
+    [
+      669,
+      "E"
+    ],
+    [
+      672,
+      "tem"
+    ],
+    [
+      682,
+      "a"
+    ],
+    [
+      685,
+      "vingança"
+    ],
+    [
+      711,
+      "do"
+    ],
+    [
+      718,
+      "banho:"
+    ],
+    [
+      745,
+      "muitos"
+    ],
+    [
+      760,
+      "querem"
+    ],
+    [
+      776,
+      "tirar"
+    ],
+    [
+      788,
+      "aquele"
+    ],
+    [
+      803,
+      "cheiro"
+    ],
+    [
+      818,
+      "de"
+    ],
+    [
+      823,
+      "xampu."
+    ],
+    [
+      849,
+      "Marca"
+    ],
+    [
+      859,
+      "o"
+    ],
+    [
+      860,
+      "dono"
+    ],
+    [
+      868,
+      "de"
+    ],
+    [
+      872,
+      "um"
+    ],
+    [
+      876,
+      "porquinho,"
+    ],
+    [
+      899,
+      "e"
+    ],
+    [
+      902,
+      "segue"
+    ],
+    [
+      918,
+      "o"
+    ],
+    [
+      921,
+      "Cão"
+    ],
+    [
+      931,
+      "Explicado!"
+    ]
+  ]
+}

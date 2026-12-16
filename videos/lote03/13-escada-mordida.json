@@ -1,0 +1,449 @@
+{
+  "modelo": "historia",
+  "titulo": "Todo cão avisa antes de morder",
+  "emoji": "⚠️",
+  "cenas": [
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "bravo"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "sono",
+      "placa": "Boceja e lambe o focinho",
+      "numero": "1"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "medo",
+      "placa": "Se afasta",
+      "numero": "2"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "surpreso",
+      "placa": "Fica congelado",
+      "numero": "3"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "bravo",
+      "placa": "Rosna",
+      "fx": "latido",
+      "numero": "4"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "empe",
+      "humor": "bravo",
+      "placa": "Mostra os dentes",
+      "numero": "5"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "normal",
+      "balao": "🗣️",
+      "sinal": "no"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Cachorro quase nunca morde do nada. Ele sobe uma escada de avisos.",
+    "Primeiro ele boceja, lambe o focinho e desvia o olhar.",
+    "Depois vira o corpo, se encolhe, e tenta sair dali.",
+    "Se ninguém entende, ele fica duro, parado, quase sem respirar.",
+    "Aí vem o rosnado, que é um aviso, e não falta de educação.",
+    "E por último, ele mostra os dentes.",
+    "Nunca brigue com o rosnado. Pare e dê espaço. Quem perde o aviso, pode ganhar a mordida.",
+    "Compartilha com quem tem criança em casa, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Todo cão avisa antes de morder ⚠️\n\nCachorro quase nunca morde do nada. Ele sobe uma escada de avisos.\n\n🐾 Primeiro ele boceja, lambe o focinho e desvia o olhar.\n🐾 Depois vira o corpo, se encolhe, e tenta sair dali.\n🐾 Se ninguém entende, ele fica duro, parado, quase sem respirar.\n🐾 Aí vem o rosnado, que é um aviso, e não falta de educação.\n🐾 E por último, ele mostra os dentes.\n🐾 Nunca brigue com o rosnado. Pare e dê espaço. Quem perde o aviso, pode ganhar a mordida.\n\nQuais desses avisos você já viu? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/13-escada-mordida.mp3",
+  "duracoes": [
+    163,
+    124,
+    130,
+    163,
+    145,
+    85,
+    221,
+    157
+  ],
+  "palavras": [
+    [
+      0,
+      "Cachorro"
+    ],
+    [
+      19,
+      "quase"
+    ],
+    [
+      32,
+      "nunca"
+    ],
+    [
+      45,
+      "morde"
+    ],
+    [
+      58,
+      "do"
+    ],
+    [
+      63,
+      "nada."
+    ],
+    [
+      83,
+      "Ele"
+    ],
+    [
+      92,
+      "sobe"
+    ],
+    [
+      103,
+      "uma"
+    ],
+    [
+      111,
+      "escada"
+    ],
+    [
+      128,
+      "de"
+    ],
+    [
+      133,
+      "avisos."
+    ],
+    [
+      163,
+      "Primeiro"
+    ],
+    [
+      181,
+      "ele"
+    ],
+    [
+      187,
+      "boceja,"
+    ],
+    [
+      210,
+      "lambe"
+    ],
+    [
+      223,
+      "o"
+    ],
+    [
+      225,
+      "focinho"
+    ],
+    [
+      243,
+      "e"
+    ],
+    [
+      246,
+      "desvia"
+    ],
+    [
+      261,
+      "o"
+    ],
+    [
+      263,
+      "olhar."
+    ],
+    [
+      288,
+      "Depois"
+    ],
+    [
+      304,
+      "vira"
+    ],
+    [
+      314,
+      "o"
+    ],
+    [
+      317,
+      "corpo,"
+    ],
+    [
+      335,
+      "se"
+    ],
+    [
+      340,
+      "encolhe,"
+    ],
+    [
+      359,
+      "e"
+    ],
+    [
+      362,
+      "tenta"
+    ],
+    [
+      378,
+      "sair"
+    ],
+    [
+      391,
+      "dali."
+    ],
+    [
+      417,
+      "Se"
+    ],
+    [
+      421,
+      "ninguém"
+    ],
+    [
+      437,
+      "entende,"
+    ],
+    [
+      454,
+      "ele"
+    ],
+    [
+      463,
+      "fica"
+    ],
+    [
+      475,
+      "duro,"
+    ],
+    [
+      495,
+      "parado,"
+    ],
+    [
+      524,
+      "quase"
+    ],
+    [
+      538,
+      "sem"
+    ],
+    [
+      546,
+      "respirar."
+    ],
+    [
+      581,
+      "Aí"
+    ],
+    [
+      587,
+      "vem"
+    ],
+    [
+      596,
+      "o"
+    ],
+    [
+      599,
+      "rosnado,"
+    ],
+    [
+      627,
+      "que"
+    ],
+    [
+      634,
+      "é"
+    ],
+    [
+      637,
+      "um"
+    ],
+    [
+      641,
+      "aviso,"
+    ],
+    [
+      660,
+      "e"
+    ],
+    [
+      663,
+      "não"
+    ],
+    [
+      671,
+      "falta"
+    ],
+    [
+      685,
+      "de"
+    ],
+    [
+      691,
+      "educação."
+    ],
+    [
+      726,
+      "E"
+    ],
+    [
+      729,
+      "por"
+    ],
+    [
+      735,
+      "último,"
+    ],
+    [
+      752,
+      "ele"
+    ],
+    [
+      760,
+      "mostra"
+    ],
+    [
+      777,
+      "os"
+    ],
+    [
+      783,
+      "dentes."
+    ],
+    [
+      813,
+      "Nunca"
+    ],
+    [
+      826,
+      "brigue"
+    ],
+    [
+      841,
+      "com"
+    ],
+    [
+      849,
+      "o"
+    ],
+    [
+      851,
+      "rosnado."
+    ],
+    [
+      875,
+      "Pare"
+    ],
+    [
+      891,
+      "e"
+    ],
+    [
+      894,
+      "dê"
+    ],
+    [
+      902,
+      "espaço."
+    ],
+    [
+      935,
+      "Quem"
+    ],
+    [
+      943,
+      "perde"
+    ],
+    [
+      953,
+      "o"
+    ],
+    [
+      955,
+      "aviso,"
+    ],
+    [
+      966,
+      "pode"
+    ],
+    [
+      978,
+      "ganhar"
+    ],
+    [
+      995,
+      "a"
+    ],
+    [
+      998,
+      "mordida."
+    ],
+    [
+      1031,
+      "Compartilha"
+    ],
+    [
+      1053,
+      "com"
+    ],
+    [
+      1059,
+      "quem"
+    ],
+    [
+      1067,
+      "tem"
+    ],
+    [
+      1073,
+      "criança"
+    ],
+    [
+      1088,
+      "em"
+    ],
+    [
+      1092,
+      "casa,"
+    ],
+    [
+      1101,
+      "e"
+    ],
+    [
+      1104,
+      "segue"
+    ],
+    [
+      1121,
+      "o"
+    ],
+    [
+      1124,
+      "Cão"
+    ],
+    [
+      1134,
+      "Explicado!"
+    ]
+  ]
+}

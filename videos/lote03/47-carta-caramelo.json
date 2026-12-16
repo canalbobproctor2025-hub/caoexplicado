@@ -1,0 +1,393 @@
+{
+  "modelo": "historia",
+  "titulo": "Carta de um vira-lata caramelo",
+  "emoji": "🧡",
+  "cenas": [
+    {
+      "cenario": "rua",
+      "pose": "sentado",
+      "humor": "triste",
+      "raca": "caramelo"
+    },
+    {
+      "cenario": "rua",
+      "pose": "andando",
+      "humor": "normal",
+      "raca": "caramelo",
+      "balao": "🍞"
+    },
+    {
+      "cenario": "rua",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "caramelo",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "carro",
+      "pose": "sentado",
+      "humor": "surpreso",
+      "raca": "caramelo"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "raca": "caramelo",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "portaaberta",
+      "pose": "sentado",
+      "humor": "amor",
+      "raca": "caramelo"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "caramelo",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "Oi, humano. Aqui é o caramelo, aquele que você via na calçada.",
+    "Eu já dormi na chuva, e já dividi pão com pombo.",
+    "Um dia, uma pessoa parou, se abaixou, e perguntou se eu queria ir pra casa.",
+    "Eu nem sabia o que era casa.",
+    "Hoje eu tenho cama, pote, nome, e alguém que reclama do meu pelo no sofá.",
+    "Obrigado por não ter passado direto.",
+    "Se você já adotou, marca o seu caramelo. E segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Carta de um vira-lata caramelo 🧡\n\nOi, humano. Aqui é o caramelo, aquele que você via na calçada.\n\n🐾 Eu já dormi na chuva, e já dividi pão com pombo.\n🐾 Um dia, uma pessoa parou, se abaixou, e perguntou se eu queria ir pra casa.\n🐾 Eu nem sabia o que era casa.\n🐾 Hoje eu tenho cama, pote, nome, e alguém que reclama do meu pelo no sofá.\n🐾 Obrigado por não ter passado direto.\n\nVocê já adotou um vira-lata? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/47-carta-caramelo.mp3",
+  "duracoes": [
+    140,
+    123,
+    188,
+    67,
+    199,
+    88,
+    182
+  ],
+  "palavras": [
+    [
+      2,
+      "Oi,"
+    ],
+    [
+      11,
+      "humano."
+    ],
+    [
+      34,
+      "Aqui"
+    ],
+    [
+      43,
+      "é"
+    ],
+    [
+      46,
+      "o"
+    ],
+    [
+      48,
+      "caramelo,"
+    ],
+    [
+      70,
+      "aquele"
+    ],
+    [
+      84,
+      "que"
+    ],
+    [
+      92,
+      "você"
+    ],
+    [
+      101,
+      "via"
+    ],
+    [
+      108,
+      "na"
+    ],
+    [
+      113,
+      "calçada."
+    ],
+    [
+      143,
+      "Eu"
+    ],
+    [
+      148,
+      "já"
+    ],
+    [
+      153,
+      "dormi"
+    ],
+    [
+      165,
+      "na"
+    ],
+    [
+      170,
+      "chuva,"
+    ],
+    [
+      188,
+      "e"
+    ],
+    [
+      191,
+      "já"
+    ],
+    [
+      198,
+      "dividi"
+    ],
+    [
+      217,
+      "pão"
+    ],
+    [
+      227,
+      "com"
+    ],
+    [
+      237,
+      "pombo."
+    ],
+    [
+      266,
+      "Um"
+    ],
+    [
+      274,
+      "dia,"
+    ],
+    [
+      292,
+      "uma"
+    ],
+    [
+      300,
+      "pessoa"
+    ],
+    [
+      317,
+      "parou,"
+    ],
+    [
+      338,
+      "se"
+    ],
+    [
+      344,
+      "abaixou,"
+    ],
+    [
+      368,
+      "e"
+    ],
+    [
+      370,
+      "perguntou"
+    ],
+    [
+      393,
+      "se"
+    ],
+    [
+      398,
+      "eu"
+    ],
+    [
+      403,
+      "queria"
+    ],
+    [
+      419,
+      "ir"
+    ],
+    [
+      424,
+      "pra"
+    ],
+    [
+      431,
+      "casa."
+    ],
+    [
+      454,
+      "Eu"
+    ],
+    [
+      459,
+      "nem"
+    ],
+    [
+      467,
+      "sabia"
+    ],
+    [
+      480,
+      "o"
+    ],
+    [
+      482,
+      "que"
+    ],
+    [
+      490,
+      "era"
+    ],
+    [
+      498,
+      "casa."
+    ],
+    [
+      521,
+      "Hoje"
+    ],
+    [
+      532,
+      "eu"
+    ],
+    [
+      538,
+      "tenho"
+    ],
+    [
+      551,
+      "cama,"
+    ],
+    [
+      568,
+      "pote,"
+    ],
+    [
+      595,
+      "nome,"
+    ],
+    [
+      618,
+      "e"
+    ],
+    [
+      620,
+      "alguém"
+    ],
+    [
+      634,
+      "que"
+    ],
+    [
+      641,
+      "reclama"
+    ],
+    [
+      657,
+      "do"
+    ],
+    [
+      661,
+      "meu"
+    ],
+    [
+      668,
+      "pelo"
+    ],
+    [
+      677,
+      "no"
+    ],
+    [
+      683,
+      "sofá."
+    ],
+    [
+      720,
+      "Obrigado"
+    ],
+    [
+      739,
+      "por"
+    ],
+    [
+      746,
+      "não"
+    ],
+    [
+      753,
+      "ter"
+    ],
+    [
+      761,
+      "passado"
+    ],
+    [
+      778,
+      "direto."
+    ],
+    [
+      805,
+      "Se"
+    ],
+    [
+      810,
+      "você"
+    ],
+    [
+      820,
+      "já"
+    ],
+    [
+      825,
+      "adotou,"
+    ],
+    [
+      850,
+      "marca"
+    ],
+    [
+      863,
+      "o"
+    ],
+    [
+      865,
+      "seu"
+    ],
+    [
+      873,
+      "caramelo."
+    ],
+    [
+      901,
+      "E"
+    ],
+    [
+      905,
+      "segue"
+    ],
+    [
+      922,
+      "o"
+    ],
+    [
+      925,
+      "Cão"
+    ],
+    [
+      936,
+      "Explicado!"
+    ]
+  ]
+}

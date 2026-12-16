@@ -1,0 +1,428 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele caça o próprio rabo?",
+  "emoji": "🌀",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "girando",
+      "humor": "feliz"
+    },
+    {
+      "cenario": "sala",
+      "pose": "girando",
+      "humor": "curioso",
+      "balao": "❓"
+    },
+    {
+      "cenario": "quintal",
+      "pose": "girando",
+      "humor": "feliz",
+      "balao": "⚡"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "😂"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "triste",
+      "balao": "🩺"
+    },
+    {
+      "cenario": "parque",
+      "pose": "correndo",
+      "humor": "feliz",
+      "itens": [
+        "🥎"
+      ]
+    },
+    {
+      "cenario": "sala",
+      "pose": "girando",
+      "humor": "feliz"
+    }
+  ],
+  "narracao": [
+    "Roda, roda, roda, e nunca pega! Por que ele corre atrás do próprio rabo?",
+    "Filhotes fazem isso pra explorar. Eles ainda estão descobrindo o próprio corpo!",
+    "Nos adultos, costuma ser energia sobrando, ou tédio.",
+    "E se todo mundo ri, ele aprende que é um show, e repete.",
+    "Mas se ele não consegue parar, ou morde o rabo, pode ser pulga, dor ou compulsão.",
+    "Aí é caso de veterinário. E no dia a dia, mais passeio e mais brincadeira.",
+    "Manda pro seu amigo mais avoado, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Por que ele caça o próprio rabo? 🌀\n\nRoda, roda, roda, e nunca pega! Por que ele corre atrás do próprio rabo?\n\n🐾 Filhotes fazem isso pra explorar. Eles ainda estão descobrindo o próprio corpo!\n🐾 Nos adultos, costuma ser energia sobrando, ou tédio.\n🐾 E se todo mundo ri, ele aprende que é um show, e repete.\n🐾 Mas se ele não consegue parar, ou morde o rabo, pode ser pulga, dor ou compulsão.\n🐾 Aí é caso de veterinário. E no dia a dia, mais passeio e mais brincadeira.\n\nO seu já conseguiu pegar o rabo? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/43-persegue-rabo.mp3",
+  "duracoes": [
+    162,
+    193,
+    130,
+    135,
+    193,
+    178,
+    141
+  ],
+  "palavras": [
+    [
+      0,
+      "Roda,"
+    ],
+    [
+      14,
+      "roda,"
+    ],
+    [
+      24,
+      "roda,"
+    ],
+    [
+      36,
+      "e"
+    ],
+    [
+      39,
+      "nunca"
+    ],
+    [
+      55,
+      "pega!"
+    ],
+    [
+      74,
+      "Por"
+    ],
+    [
+      81,
+      "que"
+    ],
+    [
+      88,
+      "ele"
+    ],
+    [
+      95,
+      "corre"
+    ],
+    [
+      107,
+      "atrás"
+    ],
+    [
+      119,
+      "do"
+    ],
+    [
+      124,
+      "próprio"
+    ],
+    [
+      140,
+      "rabo?"
+    ],
+    [
+      163,
+      "Filhotes"
+    ],
+    [
+      183,
+      "fazem"
+    ],
+    [
+      196,
+      "isso"
+    ],
+    [
+      206,
+      "pra"
+    ],
+    [
+      213,
+      "explorar."
+    ],
+    [
+      245,
+      "Eles"
+    ],
+    [
+      256,
+      "ainda"
+    ],
+    [
+      269,
+      "estão"
+    ],
+    [
+      282,
+      "descobrindo"
+    ],
+    [
+      311,
+      "o"
+    ],
+    [
+      314,
+      "próprio"
+    ],
+    [
+      332,
+      "corpo!"
+    ],
+    [
+      358,
+      "Nos"
+    ],
+    [
+      365,
+      "adultos,"
+    ],
+    [
+      382,
+      "costuma"
+    ],
+    [
+      396,
+      "ser"
+    ],
+    [
+      402,
+      "energia"
+    ],
+    [
+      416,
+      "sobrando,"
+    ],
+    [
+      439,
+      "ou"
+    ],
+    [
+      449,
+      "tédio."
+    ],
+    [
+      488,
+      "E"
+    ],
+    [
+      490,
+      "se"
+    ],
+    [
+      495,
+      "todo"
+    ],
+    [
+      505,
+      "mundo"
+    ],
+    [
+      517,
+      "ri,"
+    ],
+    [
+      526,
+      "ele"
+    ],
+    [
+      532,
+      "aprende"
+    ],
+    [
+      548,
+      "que"
+    ],
+    [
+      555,
+      "é"
+    ],
+    [
+      557,
+      "um"
+    ],
+    [
+      561,
+      "show,"
+    ],
+    [
+      576,
+      "e"
+    ],
+    [
+      581,
+      "repete."
+    ],
+    [
+      623,
+      "Mas"
+    ],
+    [
+      629,
+      "se"
+    ],
+    [
+      633,
+      "ele"
+    ],
+    [
+      639,
+      "não"
+    ],
+    [
+      645,
+      "consegue"
+    ],
+    [
+      661,
+      "parar,"
+    ],
+    [
+      678,
+      "ou"
+    ],
+    [
+      683,
+      "morde"
+    ],
+    [
+      697,
+      "o"
+    ],
+    [
+      699,
+      "rabo,"
+    ],
+    [
+      711,
+      "pode"
+    ],
+    [
+      722,
+      "ser"
+    ],
+    [
+      731,
+      "pulga,"
+    ],
+    [
+      754,
+      "dor"
+    ],
+    [
+      765,
+      "ou"
+    ],
+    [
+      772,
+      "compulsão."
+    ],
+    [
+      816,
+      "Aí"
+    ],
+    [
+      822,
+      "é"
+    ],
+    [
+      824,
+      "caso"
+    ],
+    [
+      835,
+      "de"
+    ],
+    [
+      841,
+      "veterinário."
+    ],
+    [
+      879,
+      "E"
+    ],
+    [
+      881,
+      "no"
+    ],
+    [
+      887,
+      "dia"
+    ],
+    [
+      895,
+      "a"
+    ],
+    [
+      898,
+      "dia,"
+    ],
+    [
+      908,
+      "mais"
+    ],
+    [
+      919,
+      "passeio"
+    ],
+    [
+      938,
+      "e"
+    ],
+    [
+      941,
+      "mais"
+    ],
+    [
+      952,
+      "brincadeira."
+    ],
+    [
+      995,
+      "Manda"
+    ],
+    [
+      1005,
+      "pro"
+    ],
+    [
+      1012,
+      "seu"
+    ],
+    [
+      1018,
+      "amigo"
+    ],
+    [
+      1028,
+      "mais"
+    ],
+    [
+      1036,
+      "avoado,"
+    ],
+    [
+      1050,
+      "e"
+    ],
+    [
+      1053,
+      "segue"
+    ],
+    [
+      1069,
+      "o"
+    ],
+    [
+      1073,
+      "Cão"
+    ],
+    [
+      1082,
+      "Explicado!"
+    ]
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que seu cachorro treme?",
+  "emoji": "🥶",
+  "cenas": [
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "medo",
+      "camera": "perto"
+    },
+    {
+      "cenario": "quarto",
+      "pose": "deitado",
+      "humor": "medo",
+      "balao": "🥶"
+    },
+    {
+      "cenario": "fogos",
+      "pose": "sentado",
+      "humor": "medo",
+      "balao": "🎆"
+    },
+    {
+      "cenario": "porta",
+      "pose": "empe",
+      "humor": "feliz",
+      "balao": "🦮"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "triste",
+      "balao": "🤕"
+    },
+    {
+      "cenario": "vet",
+      "pose": "sentado",
+      "humor": "triste",
+      "balao": "🚨"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "tutor": "mao",
+      "fx": "coracoes"
+    }
+  ],
+  "narracao": [
+    "O seu cachorro está tremendo? Nem sempre é frio.",
+    "Pode ser frio, principalmente em cães pequenos e de pelo curto.",
+    "Pode ser medo de barulho, de trovão, ou de ir ao veterinário.",
+    "Pode ser pura emoção, quando você pega a guia.",
+    "E pode ser dor, febre ou intoxicação.",
+    "Se ele treme e também vomita, fica mole ou não quer comer, corra pro veterinário.",
+    "Salva esse vídeo, um dia pode ajudar. E segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Por que seu cachorro treme? 🥶\n\nO seu cachorro está tremendo? Nem sempre é frio.\n\n🐾 Pode ser frio, principalmente em cães pequenos e de pelo curto.\n🐾 Pode ser medo de barulho, de trovão, ou de ir ao veterinário.\n🐾 Pode ser pura emoção, quando você pega a guia.\n🐾 E pode ser dor, febre ou intoxicação.\n🐾 Se ele treme e também vomita, fica mole ou não quer comer, corra pro veterinário.\n\nQuando é que o seu treme? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/31-treme.mp3",
+  "duracoes": [
+    127,
+    145,
+    145,
+    92,
+    99,
+    208,
+    155
+  ],
+  "palavras": [
+    [
+      1,
+      "O"
+    ],
+    [
+      3,
+      "seu"
+    ],
+    [
+      10,
+      "cachorro"
+    ],
+    [
+      29,
+      "está"
+    ],
+    [
+      38,
+      "tremendo?"
+    ],
+    [
+      66,
+      "Nem"
+    ],
+    [
+      76,
+      "sempre"
+    ],
+    [
+      98,
+      "é"
+    ],
+    [
+      101,
+      "frio."
+    ],
+    [
+      128,
+      "Pode"
+    ],
+    [
+      139,
+      "ser"
+    ],
+    [
+      147,
+      "frio,"
+    ],
+    [
+      165,
+      "principalmente"
+    ],
+    [
+      198,
+      "em"
+    ],
+    [
+      203,
+      "cães"
+    ],
+    [
+      212,
+      "pequenos"
+    ],
+    [
+      231,
+      "e"
+    ],
+    [
+      233,
+      "de"
+    ],
+    [
+      238,
+      "pelo"
+    ],
+    [
+      247,
+      "curto."
+    ],
+    [
+      272,
+      "Pode"
+    ],
+    [
+      281,
+      "ser"
+    ],
+    [
+      287,
+      "medo"
+    ],
+    [
+      296,
+      "de"
+    ],
+    [
+      300,
+      "barulho,"
+    ],
+    [
+      320,
+      "de"
+    ],
+    [
+      326,
+      "trovão,"
+    ],
+    [
+      353,
+      "ou"
+    ],
+    [
+      358,
+      "de"
+    ],
+    [
+      364,
+      "ir"
+    ],
+    [
+      369,
+      "ao"
+    ],
+    [
+      375,
+      "veterinário."
+    ],
+    [
+      417,
+      "Pode"
+    ],
+    [
+      426,
+      "ser"
+    ],
+    [
+      433,
+      "pura"
+    ],
+    [
+      441,
+      "emoção,"
+    ],
+    [
+      455,
+      "quando"
+    ],
+    [
+      469,
+      "você"
+    ],
+    [
+      478,
+      "pega"
+    ],
+    [
+      487,
+      "a"
+    ],
+    [
+      489,
+      "guia."
+    ],
+    [
+      511,
+      "E"
+    ],
+    [
+      514,
+      "pode"
+    ],
+    [
+      527,
+      "ser"
+    ],
+    [
+      536,
+      "dor,"
+    ],
+    [
+      547,
+      "febre"
+    ],
+    [
+      561,
+      "ou"
+    ],
+    [
+      567,
+      "intoxicação."
+    ],
+    [
+      611,
+      "Se"
+    ],
+    [
+      617,
+      "ele"
+    ],
+    [
+      625,
+      "treme"
+    ],
+    [
+      640,
+      "e"
+    ],
+    [
+      643,
+      "também"
+    ],
+    [
+      660,
+      "vomita,"
+    ],
+    [
+      685,
+      "fica"
+    ],
+    [
+      697,
+      "mole"
+    ],
+    [
+      709,
+      "ou"
+    ],
+    [
+      715,
+      "não"
+    ],
+    [
+      724,
+      "quer"
+    ],
+    [
+      735,
+      "comer,"
+    ],
+    [
+      762,
+      "corra"
+    ],
+    [
+      773,
+      "pro"
+    ],
+    [
+      780,
+      "veterinário."
+    ],
+    [
+      818,
+      "Salva"
+    ],
+    [
+      829,
+      "esse"
+    ],
+    [
+      838,
+      "vídeo,"
+    ],
+    [
+      852,
+      "um"
+    ],
+    [
+      857,
+      "dia"
+    ],
+    [
+      864,
+      "pode"
+    ],
+    [
+      873,
+      "ajudar."
+    ],
+    [
+      894,
+      "E"
+    ],
+    [
+      897,
+      "segue"
+    ],
+    [
+      911,
+      "o"
+    ],
+    [
+      914,
+      "Cão"
+    ],
+    [
+      923,
+      "Explicado!"
+    ]
+  ]
+}

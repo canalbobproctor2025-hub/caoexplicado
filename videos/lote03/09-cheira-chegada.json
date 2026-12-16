@@ -1,0 +1,450 @@
+{
+  "modelo": "historia",
+  "titulo": "Ele descobre onde você foi!",
+  "emoji": "👃",
+  "cenas": [
+    {
+      "cenario": "portaaberta",
+      "pose": "empe",
+      "humor": "curioso",
+      "tutor": "pernas"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "curioso",
+      "camera": "perto",
+      "balao": "👃",
+      "fx": "cheiro"
+    },
+    {
+      "cenario": "rua",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "🍔"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "surpreso",
+      "balao": "🐕"
+    },
+    {
+      "cenario": "roxo",
+      "pose": "sentado",
+      "humor": "curioso",
+      "balao": "😰"
+    },
+    {
+      "cenario": "sala",
+      "pose": "empe",
+      "humor": "feliz",
+      "tutor": "mao",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "bravo"
+    }
+  ],
+  "narracao": [
+    "Quando você chega em casa, o seu cachorro lê o seu dia inteiro em segundos.",
+    "Aquela cheirada na sua roupa é uma investigação completa.",
+    "Ele percebe que você comeu, que andou na rua, e que encontrou gente diferente.",
+    "E se você fez carinho em outro cachorro, sim, ele descobre.",
+    "Estudos mostram que cães distinguem até o cheiro do suor de uma pessoa estressada.",
+    "Então, da próxima vez, espere ele terminar. É o jeito dele de perguntar como foi o seu dia.",
+    "O seu já descobriu uma traição? Conta aqui, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-01.mp3",
+  "legenda": "Ele descobre onde você foi! 👃\n\nQuando você chega em casa, o seu cachorro lê o seu dia inteiro em segundos.\n\n🐾 Aquela cheirada na sua roupa é uma investigação completa.\n🐾 Ele percebe que você comeu, que andou na rua, e que encontrou gente diferente.\n🐾 E se você fez carinho em outro cachorro, sim, ele descobre.\n🐾 Estudos mostram que cães distinguem até o cheiro do suor de uma pessoa estressada.\n🐾 Então, da próxima vez, espere ele terminar. É o jeito dele de perguntar como foi o seu dia.\n\nO seu te investiga quando você chega? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/09-cheira-chegada.mp3",
+  "duracoes": [
+    146,
+    128,
+    178,
+    144,
+    188,
+    243,
+    199
+  ],
+  "palavras": [
+    [
+      0,
+      "Quando"
+    ],
+    [
+      9,
+      "você"
+    ],
+    [
+      17,
+      "chega"
+    ],
+    [
+      27,
+      "em"
+    ],
+    [
+      31,
+      "casa,"
+    ],
+    [
+      42,
+      "o"
+    ],
+    [
+      44,
+      "seu"
+    ],
+    [
+      51,
+      "cachorro"
+    ],
+    [
+      68,
+      "lê"
+    ],
+    [
+      73,
+      "o"
+    ],
+    [
+      75,
+      "seu"
+    ],
+    [
+      81,
+      "dia"
+    ],
+    [
+      88,
+      "inteiro"
+    ],
+    [
+      104,
+      "em"
+    ],
+    [
+      110,
+      "segundos."
+    ],
+    [
+      148,
+      "Aquela"
+    ],
+    [
+      159,
+      "cheirada"
+    ],
+    [
+      175,
+      "na"
+    ],
+    [
+      179,
+      "sua"
+    ],
+    [
+      185,
+      "roupa"
+    ],
+    [
+      194,
+      "é"
+    ],
+    [
+      196,
+      "uma"
+    ],
+    [
+      202,
+      "investigação"
+    ],
+    [
+      227,
+      "completa."
+    ],
+    [
+      275,
+      "Ele"
+    ],
+    [
+      282,
+      "percebe"
+    ],
+    [
+      298,
+      "que"
+    ],
+    [
+      304,
+      "você"
+    ],
+    [
+      314,
+      "comeu,"
+    ],
+    [
+      332,
+      "que"
+    ],
+    [
+      339,
+      "andou"
+    ],
+    [
+      351,
+      "na"
+    ],
+    [
+      356,
+      "rua,"
+    ],
+    [
+      368,
+      "e"
+    ],
+    [
+      371,
+      "que"
+    ],
+    [
+      379,
+      "encontrou"
+    ],
+    [
+      402,
+      "gente"
+    ],
+    [
+      415,
+      "diferente."
+    ],
+    [
+      452,
+      "E"
+    ],
+    [
+      454,
+      "se"
+    ],
+    [
+      458,
+      "você"
+    ],
+    [
+      466,
+      "fez"
+    ],
+    [
+      472,
+      "carinho"
+    ],
+    [
+      486,
+      "em"
+    ],
+    [
+      491,
+      "outro"
+    ],
+    [
+      501,
+      "cachorro,"
+    ],
+    [
+      524,
+      "sim,"
+    ],
+    [
+      539,
+      "ele"
+    ],
+    [
+      549,
+      "descobre."
+    ],
+    [
+      589,
+      "Estudos"
+    ],
+    [
+      609,
+      "mostram"
+    ],
+    [
+      629,
+      "que"
+    ],
+    [
+      638,
+      "cães"
+    ],
+    [
+      650,
+      "distinguem"
+    ],
+    [
+      678,
+      "até"
+    ],
+    [
+      687,
+      "o"
+    ],
+    [
+      690,
+      "cheiro"
+    ],
+    [
+      709,
+      "do"
+    ],
+    [
+      714,
+      "suor"
+    ],
+    [
+      723,
+      "de"
+    ],
+    [
+      728,
+      "uma"
+    ],
+    [
+      735,
+      "pessoa"
+    ],
+    [
+      749,
+      "estressada."
+    ],
+    [
+      786,
+      "Então,"
+    ],
+    [
+      813,
+      "da"
+    ],
+    [
+      818,
+      "próxima"
+    ],
+    [
+      838,
+      "vez,"
+    ],
+    [
+      849,
+      "espere"
+    ],
+    [
+      868,
+      "ele"
+    ],
+    [
+      878,
+      "terminar."
+    ],
+    [
+      914,
+      "É"
+    ],
+    [
+      917,
+      "o"
+    ],
+    [
+      919,
+      "jeito"
+    ],
+    [
+      931,
+      "dele"
+    ],
+    [
+      941,
+      "de"
+    ],
+    [
+      946,
+      "perguntar"
+    ],
+    [
+      968,
+      "como"
+    ],
+    [
+      977,
+      "foi"
+    ],
+    [
+      986,
+      "o"
+    ],
+    [
+      990,
+      "seu"
+    ],
+    [
+      1003,
+      "dia."
+    ],
+    [
+      1029,
+      "O"
+    ],
+    [
+      1031,
+      "seu"
+    ],
+    [
+      1039,
+      "já"
+    ],
+    [
+      1045,
+      "descobriu"
+    ],
+    [
+      1068,
+      "uma"
+    ],
+    [
+      1076,
+      "traição?"
+    ],
+    [
+      1103,
+      "Conta"
+    ],
+    [
+      1116,
+      "aqui,"
+    ],
+    [
+      1131,
+      "e"
+    ],
+    [
+      1134,
+      "segue"
+    ],
+    [
+      1150,
+      "o"
+    ],
+    [
+      1154,
+      "Cão"
+    ],
+    [
+      1164,
+      "Explicado!"
+    ]
+  ]
+}

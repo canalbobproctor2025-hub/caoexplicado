@@ -1,0 +1,448 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele dorme na porta?",
+  "emoji": "🚪",
+  "cenas": [
+    {
+      "cenario": "porta",
+      "pose": "dormindo",
+      "humor": "dormindo",
+      "fx": "zzz"
+    },
+    {
+      "cenario": "porta",
+      "pose": "deitado",
+      "humor": "normal",
+      "camera": "perto"
+    },
+    {
+      "cenario": "porta",
+      "pose": "deitado",
+      "humor": "curioso",
+      "balao": "👃"
+    },
+    {
+      "cenario": "noite",
+      "pose": "deitado",
+      "humor": "sono",
+      "balao": "👂"
+    },
+    {
+      "cenario": "porta",
+      "pose": "deitado",
+      "humor": "feliz",
+      "balao": "👣"
+    },
+    {
+      "cenario": "portaaberta",
+      "pose": "empe",
+      "humor": "amor",
+      "fx": "coracoes"
+    },
+    {
+      "cenario": "porta",
+      "pose": "sentado",
+      "humor": "feliz",
+      "tutor": "mao"
+    }
+  ],
+  "narracao": [
+    "O seu cachorro dorme encostado na porta? Isso diz muito sobre ele.",
+    "Ele tem cama, tem sofá, tem tapete. E mesmo assim escolhe aquele cantinho.",
+    "Pela fresta entram os cheiros e os sons de tudo o que acontece do outro lado.",
+    "Dali, ele percebe qualquer movimento antes de todo mundo da casa.",
+    "E se a porta é a do seu quarto, é o lugar mais perto de você que ele conseguiu.",
+    "Assim, ninguém entra, e você não sai, sem ele saber.",
+    "Se o seu dorme na porta, comenta: guardião! E segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-03.mp3",
+  "legenda": "Por que ele dorme na porta? 🚪\n\nO seu cachorro dorme encostado na porta? Isso diz muito sobre ele.\n\n🐾 Ele tem cama, tem sofá, tem tapete. E mesmo assim escolhe aquele cantinho.\n🐾 Pela fresta entram os cheiros e os sons de tudo o que acontece do outro lado.\n🐾 Dali, ele percebe qualquer movimento antes de todo mundo da casa.\n🐾 E se a porta é a do seu quarto, é o lugar mais perto de você que ele conseguiu.\n🐾 Assim, ninguém entra, e você não sai, sem ele saber.\n\nOnde o seu cachorro gosta de dormir? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/03-porta.mp3",
+  "duracoes": [
+    161,
+    224,
+    178,
+    174,
+    168,
+    128,
+    195
+  ],
+  "palavras": [
+    [
+      0,
+      "O"
+    ],
+    [
+      2,
+      "seu"
+    ],
+    [
+      9,
+      "cachorro"
+    ],
+    [
+      28,
+      "dorme"
+    ],
+    [
+      40,
+      "encostado"
+    ],
+    [
+      62,
+      "na"
+    ],
+    [
+      66,
+      "porta?"
+    ],
+    [
+      86,
+      "Isso"
+    ],
+    [
+      98,
+      "diz"
+    ],
+    [
+      108,
+      "muito"
+    ],
+    [
+      123,
+      "sobre"
+    ],
+    [
+      139,
+      "ele."
+    ],
+    [
+      162,
+      "Ele"
+    ],
+    [
+      171,
+      "tem"
+    ],
+    [
+      181,
+      "cama,"
+    ],
+    [
+      200,
+      "tem"
+    ],
+    [
+      212,
+      "sofá,"
+    ],
+    [
+      235,
+      "tem"
+    ],
+    [
+      246,
+      "tapete."
+    ],
+    [
+      278,
+      "E"
+    ],
+    [
+      281,
+      "mesmo"
+    ],
+    [
+      295,
+      "assim"
+    ],
+    [
+      310,
+      "escolhe"
+    ],
+    [
+      331,
+      "aquele"
+    ],
+    [
+      349,
+      "cantinho."
+    ],
+    [
+      385,
+      "Pela"
+    ],
+    [
+      395,
+      "fresta"
+    ],
+    [
+      410,
+      "entram"
+    ],
+    [
+      425,
+      "os"
+    ],
+    [
+      430,
+      "cheiros"
+    ],
+    [
+      447,
+      "e"
+    ],
+    [
+      450,
+      "os"
+    ],
+    [
+      455,
+      "sons"
+    ],
+    [
+      475,
+      "de"
+    ],
+    [
+      480,
+      "tudo"
+    ],
+    [
+      491,
+      "o"
+    ],
+    [
+      493,
+      "que"
+    ],
+    [
+      501,
+      "acontece"
+    ],
+    [
+      523,
+      "do"
+    ],
+    [
+      528,
+      "outro"
+    ],
+    [
+      542,
+      "lado."
+    ],
+    [
+      565,
+      "Dali,"
+    ],
+    [
+      591,
+      "ele"
+    ],
+    [
+      599,
+      "percebe"
+    ],
+    [
+      615,
+      "qualquer"
+    ],
+    [
+      634,
+      "movimento"
+    ],
+    [
+      656,
+      "antes"
+    ],
+    [
+      668,
+      "de"
+    ],
+    [
+      672,
+      "todo"
+    ],
+    [
+      682,
+      "mundo"
+    ],
+    [
+      696,
+      "da"
+    ],
+    [
+      706,
+      "casa."
+    ],
+    [
+      739,
+      "E"
+    ],
+    [
+      741,
+      "se"
+    ],
+    [
+      746,
+      "a"
+    ],
+    [
+      748,
+      "porta"
+    ],
+    [
+      761,
+      "é"
+    ],
+    [
+      763,
+      "a"
+    ],
+    [
+      766,
+      "do"
+    ],
+    [
+      771,
+      "seu"
+    ],
+    [
+      781,
+      "quarto,"
+    ],
+    [
+      808,
+      "é"
+    ],
+    [
+      810,
+      "o"
+    ],
+    [
+      812,
+      "lugar"
+    ],
+    [
+      822,
+      "mais"
+    ],
+    [
+      831,
+      "perto"
+    ],
+    [
+      842,
+      "de"
+    ],
+    [
+      846,
+      "você"
+    ],
+    [
+      854,
+      "que"
+    ],
+    [
+      861,
+      "ele"
+    ],
+    [
+      869,
+      "conseguiu."
+    ],
+    [
+      906,
+      "Assim,"
+    ],
+    [
+      928,
+      "ninguém"
+    ],
+    [
+      944,
+      "entra,"
+    ],
+    [
+      957,
+      "e"
+    ],
+    [
+      959,
+      "você"
+    ],
+    [
+      970,
+      "não"
+    ],
+    [
+      977,
+      "sai,"
+    ],
+    [
+      986,
+      "sem"
+    ],
+    [
+      995,
+      "ele"
+    ],
+    [
+      1004,
+      "saber."
+    ],
+    [
+      1032,
+      "Se"
+    ],
+    [
+      1037,
+      "o"
+    ],
+    [
+      1039,
+      "seu"
+    ],
+    [
+      1046,
+      "dorme"
+    ],
+    [
+      1059,
+      "na"
+    ],
+    [
+      1064,
+      "porta,"
+    ],
+    [
+      1077,
+      "comenta:"
+    ],
+    [
+      1106,
+      "guardião!"
+    ],
+    [
+      1141,
+      "E"
+    ],
+    [
+      1144,
+      "segue"
+    ],
+    [
+      1161,
+      "o"
+    ],
+    [
+      1165,
+      "Cão"
+    ],
+    [
+      1175,
+      "Explicado!"
+    ]
+  ]
+}

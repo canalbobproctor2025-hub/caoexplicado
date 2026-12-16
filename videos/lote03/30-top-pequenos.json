@@ -1,0 +1,416 @@
+{
+  "modelo": "historia",
+  "titulo": "5 cães que cabem na bolsa",
+  "emoji": "🤏",
+  "cenas": [
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "chihuahua"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "bravo",
+      "raca": "pinscher",
+      "placa": "Pinscher Miniatura",
+      "numero": "5"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "maltes",
+      "placa": "Maltês",
+      "numero": "4"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "spitz",
+      "placa": "Spitz Alemão Anão",
+      "numero": "3"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "normal",
+      "raca": "yorkshire",
+      "placa": "Yorkshire",
+      "numero": "2"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "feliz",
+      "raca": "chihuahua",
+      "placa": "Chihuahua",
+      "numero": "1",
+      "fx": "estrelas"
+    },
+    {
+      "cenario": "palco",
+      "pose": "sentado",
+      "humor": "curioso",
+      "raca": "chihuahua",
+      "dois": "spitz"
+    }
+  ],
+  "narracao": [
+    "Cinco cachorros tão pequenos, que cabem dentro de uma bolsa.",
+    "O pinscher miniatura, menor e mais valente que muito cachorro grande.",
+    "O maltês, que já era companhia de famílias ricas na Antiguidade.",
+    "O spitz alemão anão, aquela bolinha de pelo. Os parentes dele puxavam trenó!",
+    "O yorkshire, que de luxo não tinha nada: ele caçava ratos nas fábricas.",
+    "E o chihuahua, do México, a menor raça do mundo.",
+    "Pequeno também precisa de passeio, viu? Escolhe o seu preferido, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-02.mp3",
+  "legenda": "5 cães que cabem na bolsa 🤏\n\nCinco cachorros tão pequenos, que cabem dentro de uma bolsa.\n\n🐾 O pinscher miniatura, menor e mais valente que muito cachorro grande.\n🐾 O maltês, que já era companhia de famílias ricas na Antiguidade.\n🐾 O spitz alemão anão, aquela bolinha de pelo. Os parentes dele puxavam trenó!\n🐾 O yorkshire, que de luxo não tinha nada: ele caçava ratos nas fábricas.\n🐾 E o chihuahua, do México, a menor raça do mundo.\n\nQual desses é o mais fofo? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/30-top-pequenos.mp3",
+  "duracoes": [
+    140,
+    191,
+    143,
+    203,
+    167,
+    128,
+    237
+  ],
+  "palavras": [
+    [
+      1,
+      "Cinco"
+    ],
+    [
+      12,
+      "cachorros"
+    ],
+    [
+      32,
+      "tão"
+    ],
+    [
+      39,
+      "pequenos,"
+    ],
+    [
+      62,
+      "que"
+    ],
+    [
+      70,
+      "cabem"
+    ],
+    [
+      84,
+      "dentro"
+    ],
+    [
+      101,
+      "de"
+    ],
+    [
+      107,
+      "uma"
+    ],
+    [
+      115,
+      "bolsa."
+    ],
+    [
+      142,
+      "O"
+    ],
+    [
+      145,
+      "pinscher"
+    ],
+    [
+      167,
+      "miniatura,"
+    ],
+    [
+      199,
+      "menor"
+    ],
+    [
+      214,
+      "e"
+    ],
+    [
+      217,
+      "mais"
+    ],
+    [
+      230,
+      "valente"
+    ],
+    [
+      252,
+      "que"
+    ],
+    [
+      261,
+      "muito"
+    ],
+    [
+      277,
+      "cachorro"
+    ],
+    [
+      302,
+      "grande."
+    ],
+    [
+      333,
+      "O"
+    ],
+    [
+      337,
+      "maltês,"
+    ],
+    [
+      367,
+      "que"
+    ],
+    [
+      373,
+      "já"
+    ],
+    [
+      376,
+      "era"
+    ],
+    [
+      382,
+      "companhia"
+    ],
+    [
+      398,
+      "de"
+    ],
+    [
+      401,
+      "famílias"
+    ],
+    [
+      416,
+      "ricas"
+    ],
+    [
+      425,
+      "na"
+    ],
+    [
+      429,
+      "Antiguidade."
+    ],
+    [
+      476,
+      "O"
+    ],
+    [
+      480,
+      "spitz"
+    ],
+    [
+      498,
+      "alemão"
+    ],
+    [
+      520,
+      "anão,"
+    ],
+    [
+      542,
+      "aquela"
+    ],
+    [
+      557,
+      "bolinha"
+    ],
+    [
+      575,
+      "de"
+    ],
+    [
+      580,
+      "pelo."
+    ],
+    [
+      597,
+      "Os"
+    ],
+    [
+      603,
+      "parentes"
+    ],
+    [
+      624,
+      "dele"
+    ],
+    [
+      635,
+      "puxavam"
+    ],
+    [
+      653,
+      "trenó!"
+    ],
+    [
+      680,
+      "O"
+    ],
+    [
+      682,
+      "yorkshire,"
+    ],
+    [
+      711,
+      "que"
+    ],
+    [
+      718,
+      "de"
+    ],
+    [
+      723,
+      "luxo"
+    ],
+    [
+      732,
+      "não"
+    ],
+    [
+      739,
+      "tinha"
+    ],
+    [
+      751,
+      "nada:"
+    ],
+    [
+      768,
+      "ele"
+    ],
+    [
+      776,
+      "caçava"
+    ],
+    [
+      792,
+      "ratos"
+    ],
+    [
+      804,
+      "nas"
+    ],
+    [
+      812,
+      "fábricas."
+    ],
+    [
+      846,
+      "E"
+    ],
+    [
+      848,
+      "o"
+    ],
+    [
+      851,
+      "chihuahua,"
+    ],
+    [
+      873,
+      "do"
+    ],
+    [
+      880,
+      "México,"
+    ],
+    [
+      905,
+      "a"
+    ],
+    [
+      908,
+      "menor"
+    ],
+    [
+      924,
+      "raça"
+    ],
+    [
+      937,
+      "do"
+    ],
+    [
+      944,
+      "mundo."
+    ],
+    [
+      973,
+      "Pequeno"
+    ],
+    [
+      987,
+      "também"
+    ],
+    [
+      1000,
+      "precisa"
+    ],
+    [
+      1015,
+      "de"
+    ],
+    [
+      1019,
+      "passeio,"
+    ],
+    [
+      1035,
+      "viu?"
+    ],
+    [
+      1059,
+      "Escolhe"
+    ],
+    [
+      1076,
+      "o"
+    ],
+    [
+      1078,
+      "seu"
+    ],
+    [
+      1085,
+      "preferido,"
+    ],
+    [
+      1112,
+      "e"
+    ],
+    [
+      1116,
+      "segue"
+    ],
+    [
+      1137,
+      "o"
+    ],
+    [
+      1141,
+      "Cão"
+    ],
+    [
+      1153,
+      "Explicado!"
+    ]
+  ]
+}

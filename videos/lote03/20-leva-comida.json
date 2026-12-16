@@ -1,0 +1,432 @@
+{
+  "modelo": "historia",
+  "titulo": "Por que ele foge com a comida?",
+  "emoji": "🥣",
+  "cenas": [
+    {
+      "cenario": "cozinha",
+      "pose": "andando",
+      "humor": "curioso",
+      "itens": [
+        "🥣"
+      ]
+    },
+    {
+      "cenario": "antigo",
+      "pose": "empe",
+      "humor": "normal",
+      "raca": "lobo",
+      "dois": "lobo"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "feliz",
+      "itens": [
+        "🍖"
+      ]
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "empe",
+      "humor": "medo",
+      "balao": "🔊"
+    },
+    {
+      "cenario": "sala",
+      "pose": "deitado",
+      "humor": "amor",
+      "balao": "👨‍👩‍👧"
+    },
+    {
+      "cenario": "cozinha",
+      "pose": "sentado",
+      "humor": "feliz",
+      "balao": "🥣",
+      "sinal": "ok"
+    },
+    {
+      "cenario": "sala",
+      "pose": "sentado",
+      "humor": "feliz",
+      "itens": [
+        "🥣"
+      ]
+    }
+  ],
+  "narracao": [
+    "Ele pega a ração no pote, e vai comer em outro lugar. Que mania é essa?",
+    "Na natureza, quem levava o pedaço pra longe comia em paz, sem disputa.",
+    "O seu não tem concorrência, mas o instinto continua lá.",
+    "Também pode ser o pote: se é de metal e faz barulho, ou reflete, alguns se assustam.",
+    "E tem cachorro que só quer comer perto da família.",
+    "Teste um pote diferente, num canto calmo, longe da passagem.",
+    "O seu faz piquenique no tapete? Comenta, e segue o Cão Explicado!"
+  ],
+  "musica": "musica/trilha-04.mp3",
+  "legenda": "Por que ele foge com a comida? 🥣\n\nEle pega a ração no pote, e vai comer em outro lugar. Que mania é essa?\n\n🐾 Na natureza, quem levava o pedaço pra longe comia em paz, sem disputa.\n🐾 O seu não tem concorrência, mas o instinto continua lá.\n🐾 Também pode ser o pote: se é de metal e faz barulho, ou reflete, alguns se assustam.\n🐾 E tem cachorro que só quer comer perto da família.\n🐾 Teste um pote diferente, num canto calmo, longe da passagem.\n\nO seu come no pote ou faz piquenique? Comenta aqui 👇\n\n💾 Salva e manda pra quem ama cachorro\n💛 Segue o @caoexplicado: vídeo novo todo dia\n\n#cachorro #comportamentocanino #amocachorro #curiosidades #caoexplicado",
+  "audio": "audio/lote03/20-leva-comida.mp3",
+  "duracoes": [
+    179,
+    174,
+    134,
+    209,
+    119,
+    147,
+    175
+  ],
+  "palavras": [
+    [
+      0,
+      "Ele"
+    ],
+    [
+      8,
+      "pega"
+    ],
+    [
+      19,
+      "a"
+    ],
+    [
+      22,
+      "ração"
+    ],
+    [
+      36,
+      "no"
+    ],
+    [
+      42,
+      "pote,"
+    ],
+    [
+      58,
+      "e"
+    ],
+    [
+      61,
+      "vai"
+    ],
+    [
+      68,
+      "comer"
+    ],
+    [
+      80,
+      "em"
+    ],
+    [
+      85,
+      "outro"
+    ],
+    [
+      98,
+      "lugar."
+    ],
+    [
+      122,
+      "Que"
+    ],
+    [
+      132,
+      "mania"
+    ],
+    [
+      151,
+      "é"
+    ],
+    [
+      154,
+      "essa?"
+    ],
+    [
+      182,
+      "Na"
+    ],
+    [
+      187,
+      "natureza,"
+    ],
+    [
+      213,
+      "quem"
+    ],
+    [
+      221,
+      "levava"
+    ],
+    [
+      233,
+      "o"
+    ],
+    [
+      235,
+      "pedaço"
+    ],
+    [
+      248,
+      "pra"
+    ],
+    [
+      254,
+      "longe"
+    ],
+    [
+      264,
+      "comia"
+    ],
+    [
+      275,
+      "em"
+    ],
+    [
+      282,
+      "paz,"
+    ],
+    [
+      306,
+      "sem"
+    ],
+    [
+      317,
+      "disputa."
+    ],
+    [
+      355,
+      "O"
+    ],
+    [
+      357,
+      "seu"
+    ],
+    [
+      364,
+      "não"
+    ],
+    [
+      372,
+      "tem"
+    ],
+    [
+      379,
+      "concorrência,"
+    ],
+    [
+      415,
+      "mas"
+    ],
+    [
+      423,
+      "o"
+    ],
+    [
+      426,
+      "instinto"
+    ],
+    [
+      447,
+      "continua"
+    ],
+    [
+      469,
+      "lá."
+    ],
+    [
+      487,
+      "Também"
+    ],
+    [
+      504,
+      "pode"
+    ],
+    [
+      515,
+      "ser"
+    ],
+    [
+      524,
+      "o"
+    ],
+    [
+      526,
+      "pote:"
+    ],
+    [
+      547,
+      "se"
+    ],
+    [
+      552,
+      "é"
+    ],
+    [
+      554,
+      "de"
+    ],
+    [
+      559,
+      "metal"
+    ],
+    [
+      571,
+      "e"
+    ],
+    [
+      573,
+      "faz"
+    ],
+    [
+      580,
+      "barulho,"
+    ],
+    [
+      599,
+      "ou"
+    ],
+    [
+      605,
+      "reflete,"
+    ],
+    [
+      634,
+      "alguns"
+    ],
+    [
+      653,
+      "se"
+    ],
+    [
+      659,
+      "assustam."
+    ],
+    [
+      698,
+      "E"
+    ],
+    [
+      700,
+      "tem"
+    ],
+    [
+      707,
+      "cachorro"
+    ],
+    [
+      725,
+      "que"
+    ],
+    [
+      732,
+      "só"
+    ],
+    [
+      736,
+      "quer"
+    ],
+    [
+      745,
+      "comer"
+    ],
+    [
+      756,
+      "perto"
+    ],
+    [
+      769,
+      "da"
+    ],
+    [
+      776,
+      "família."
+    ],
+    [
+      814,
+      "Teste"
+    ],
+    [
+      826,
+      "um"
+    ],
+    [
+      830,
+      "pote"
+    ],
+    [
+      839,
+      "diferente,"
+    ],
+    [
+      868,
+      "num"
+    ],
+    [
+      876,
+      "canto"
+    ],
+    [
+      889,
+      "calmo,"
+    ],
+    [
+      911,
+      "longe"
+    ],
+    [
+      925,
+      "da"
+    ],
+    [
+      930,
+      "passagem."
+    ],
+    [
+      964,
+      "O"
+    ],
+    [
+      967,
+      "seu"
+    ],
+    [
+      974,
+      "faz"
+    ],
+    [
+      982,
+      "piquenique"
+    ],
+    [
+      1006,
+      "no"
+    ],
+    [
+      1011,
+      "tapete?"
+    ],
+    [
+      1032,
+      "Comenta,"
+    ],
+    [
+      1056,
+      "e"
+    ],
+    [
+      1060,
+      "segue"
+    ],
+    [
+      1075,
+      "o"
+    ],
+    [
+      1078,
+      "Cão"
+    ],
+    [
+      1088,
+      "Explicado!"
+    ]
+  ]
+}

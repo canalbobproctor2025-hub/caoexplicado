@@ -14,4 +14,16 @@ export type VoceSabia = {
   legenda?: string; // legenda do post
 };
 
+/** História animada — o mascote vive a cena (1 frase da narração por cena) */
+export type CenaHistoria = {
+  cenario: string; pose: string; humor: string; raca?: string; dois?: string; // dois = raça do 2º cão
+  balao?: string; sinal?: string; itens?: string[]; fx?: string; tutor?: string; camera?: string;
+  placa?: string; numero?: string;
+};
+export type HistoriaT = {
+  modelo: "historia"; titulo: string; emoji: string; cenas: CenaHistoria[]; capaCena?: number;
+  narracao?: string[]; audio?: string; duracoes?: number[]; palavras?: [number, string][]; // [quadro, palavra]
+  musica?: string; legenda?: string;
+};
+
 export type Video = VoceSabia;
