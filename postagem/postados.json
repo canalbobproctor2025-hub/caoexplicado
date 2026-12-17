@@ -147,8 +147,12 @@
   "status": "publicado"
  },
  "lote02/18-uivo": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18071294627632637",
+  "container_em": 1797527762.4738057,
+  "link": "https://www.instagram.com/reel/DhDsUhaNb9L/",
+  "media_id": "18125229539068319",
+  "publicado_em": "2026-12-17T14:16:13",
+  "status": "publicado",
   "tentativas": 1
  }
 }
