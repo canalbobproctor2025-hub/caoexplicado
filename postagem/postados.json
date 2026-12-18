@@ -179,5 +179,10 @@
   "publicado_em": "2026-12-18T08:17:10",
   "status": "publicado",
   "tentativas": 2
+ },
+ "lote02/22-salsicha": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
