@@ -170,5 +170,10 @@
   "media_id": "18102352805663123",
   "publicado_em": "2026-12-17T21:00:40",
   "status": "publicado"
+ },
+ "lote02/21-dalmata": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
