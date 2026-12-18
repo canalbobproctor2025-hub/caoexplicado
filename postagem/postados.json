@@ -172,8 +172,12 @@
   "status": "publicado"
  },
  "lote02/21-dalmata": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18071467862632637",
+  "container_em": 1797592619.30639,
+  "link": "https://www.instagram.com/reel/DhFoBecypWl/",
+  "media_id": "18119074871267987",
+  "publicado_em": "2026-12-18T08:17:10",
+  "status": "publicado",
   "tentativas": 2
  }
 }
