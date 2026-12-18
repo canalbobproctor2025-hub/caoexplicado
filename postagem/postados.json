@@ -181,8 +181,12 @@
   "tentativas": 2
  },
  "lote02/22-salsicha": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18071510972632637",
+  "container_em": 1797605167.0008647,
+  "link": "https://www.instagram.com/reel/DhF_9J6SITz/",
+  "media_id": "18140090755739836",
+  "publicado_em": "2026-12-18T11:46:15",
+  "status": "publicado",
   "tentativas": 1
  }
 }
