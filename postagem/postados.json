@@ -207,8 +207,12 @@
   "status": "publicado"
  },
  "lote02/25-husky": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18071625602632637",
+  "container_em": 1797639364.7938454,
+  "link": "https://www.instagram.com/reel/DhHBLwjsdYE/",
+  "media_id": "18120199772167091",
+  "publicado_em": "2026-12-18T21:16:14",
+  "status": "publicado",
   "tentativas": 1
  }
 }
