@@ -205,5 +205,10 @@
   "media_id": "18039380825907053",
   "publicado_em": "2026-12-18T18:00:42",
   "status": "publicado"
+ },
+ "lote02/25-husky": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
