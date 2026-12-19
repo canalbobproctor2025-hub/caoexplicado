@@ -222,5 +222,10 @@
   "media_id": "18394825105234966",
   "publicado_em": "2026-12-19T08:00:40",
   "status": "publicado"
+ },
+ "lote02/27-caramelo": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
