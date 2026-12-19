@@ -224,8 +224,12 @@
   "status": "publicado"
  },
  "lote02/27-caramelo": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18071783393632637",
+  "container_em": 1797691571.8365657,
+  "link": "https://www.instagram.com/reel/DhIkwSsCgJU/",
+  "media_id": "18140594143869627",
+  "publicado_em": "2026-12-19T11:46:22",
+  "status": "publicado",
   "tentativas": 1
  }
 }
