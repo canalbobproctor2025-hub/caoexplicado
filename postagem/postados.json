@@ -231,5 +231,10 @@
   "publicado_em": "2026-12-19T11:46:22",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote02/28-galgo": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
