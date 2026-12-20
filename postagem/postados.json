@@ -282,8 +282,12 @@
   "status": "publicado"
  },
  "lote02/34-ciumes": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18072147770632637",
+  "container_em": 1797801367.151673,
+  "link": "https://www.instagram.com/reel/DhL2LMjIJFY/",
+  "media_id": "18146248867619055",
+  "publicado_em": "2026-12-20T18:16:16",
+  "status": "publicado",
   "tentativas": 1
  }
 }
