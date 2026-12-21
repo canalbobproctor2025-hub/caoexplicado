@@ -323,8 +323,12 @@
   "status": "publicado"
  },
  "lote02/39-zoomies": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18072410603632637",
+  "container_em": 1797887765.075507,
+  "link": "https://www.instagram.com/reel/DhOa9-8BlGM/",
+  "media_id": "18127803067954402",
+  "publicado_em": "2026-12-21T18:16:15",
+  "status": "publicado",
   "tentativas": 1
  }
 }
