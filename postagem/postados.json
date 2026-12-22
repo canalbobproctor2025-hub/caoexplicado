@@ -362,5 +362,10 @@
   "media_id": "18137165047769790",
   "publicado_em": "2026-12-22T14:01:02",
   "status": "publicado"
+ },
+ "lote02/44-escovar-dentes": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
