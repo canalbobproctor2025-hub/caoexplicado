@@ -397,5 +397,10 @@
   "publicado_em": "2026-12-23T11:46:21",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote02/48-farejar": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
