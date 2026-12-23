@@ -379,5 +379,10 @@
   "media_id": "17875825506658296",
   "publicado_em": "2026-12-22T21:00:37",
   "status": "publicado"
+ },
+ "lote02/46-carro": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
