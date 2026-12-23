@@ -388,5 +388,10 @@
   "publicado_em": "2026-12-23T08:01:35",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote02/47-fogos": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
