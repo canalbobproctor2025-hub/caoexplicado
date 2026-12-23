@@ -381,8 +381,12 @@
   "status": "publicado"
  },
  "lote02/46-carro": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18072865985632637",
+  "container_em": 1798023686.0183692,
+  "link": "https://www.instagram.com/reel/DhSeOA0za0C/",
+  "media_id": "18449118709178285",
+  "publicado_em": "2026-12-23T08:01:35",
+  "status": "publicado",
   "tentativas": 1
  }
 }
