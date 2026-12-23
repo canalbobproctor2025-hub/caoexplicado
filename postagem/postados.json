@@ -401,6 +401,6 @@
  "lote02/48-farejar": {
   "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "status": "falhou",
-  "tentativas": 1
+  "tentativas": 2
  }
 }
