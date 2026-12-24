@@ -432,8 +432,12 @@
   "status": "publicado"
  },
  "lote03/02-abraco": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18073224008632637",
+  "container_em": 1798123573.9121118,
+  "link": "https://www.instagram.com/reel/DhVcuTCBjv2/",
+  "media_id": "18136874353769330",
+  "publicado_em": "2026-12-24T11:46:21",
+  "status": "publicado",
   "tentativas": 1
  }
 }
