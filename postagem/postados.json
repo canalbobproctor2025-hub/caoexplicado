@@ -439,5 +439,10 @@
   "publicado_em": "2026-12-24T11:46:21",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote03/03-porta": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
