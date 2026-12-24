@@ -441,8 +441,12 @@
   "tentativas": 1
  },
  "lote03/03-porta": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18073270745632637",
+  "container_em": 1798133516.0273185,
+  "link": "https://www.instagram.com/reel/DhVvseaiVPk/",
+  "media_id": "18122459722816690",
+  "publicado_em": "2026-12-24T14:32:05",
+  "status": "publicado",
   "tentativas": 2
  }
 }
