@@ -490,5 +490,10 @@
   "publicado_em": "2026-12-25T14:16:19",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote03/09-cheira-chegada": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
