@@ -483,8 +483,12 @@
   "tentativas": 2
  },
  "lote03/08-cama-tutor": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18073589495632637",
+  "container_em": 1798218969.167597,
+  "link": "https://www.instagram.com/reel/DhYSsN2SElS/",
+  "media_id": "18141191143773928",
+  "publicado_em": "2026-12-25T14:16:19",
+  "status": "publicado",
   "tentativas": 1
  }
 }
