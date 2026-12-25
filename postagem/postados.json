@@ -492,8 +492,12 @@
   "tentativas": 1
  },
  "lote03/09-cheira-chegada": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18073629224632637",
+  "container_em": 1798233375.2332134,
+  "link": "https://www.instagram.com/reel/DhYuJr_RgaK/",
+  "media_id": "17891037378506134",
+  "publicado_em": "2026-12-25T18:16:24",
+  "status": "publicado",
   "tentativas": 1
  }
 }
