@@ -481,5 +481,10 @@
   "publicado_em": "2026-12-25T12:01:51",
   "status": "publicado",
   "tentativas": 2
+ },
+ "lote03/08-cama-tutor": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
