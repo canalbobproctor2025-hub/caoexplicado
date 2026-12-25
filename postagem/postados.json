@@ -474,8 +474,12 @@
   "status": "publicado"
  },
  "lote03/07-bolinha": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18073555676632637",
+  "container_em": 1798210901.2062993,
+  "link": "https://www.instagram.com/reel/DhYDTYupQYw/",
+  "media_id": "18233259022339312",
+  "publicado_em": "2026-12-25T12:01:51",
+  "status": "publicado",
   "tentativas": 2
  }
 }
