@@ -525,8 +525,12 @@
   "status": "publicado"
  },
  "lote03/13-escada-mordida": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18073863380632637",
+  "container_em": 1798305367.6253364,
+  "link": "https://www.instagram.com/reel/Dha3e-euPGH/",
+  "media_id": "18063191294576761",
+  "publicado_em": "2026-12-26T14:16:15",
+  "status": "publicado",
   "tentativas": 1
  }
 }
