@@ -565,5 +565,10 @@
   "media_id": "18158634196518153",
   "publicado_em": "2026-12-27T11:30:38",
   "status": "publicado"
+ },
+ "lote03/18-pula-visita": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
