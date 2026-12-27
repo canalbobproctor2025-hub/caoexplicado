@@ -548,5 +548,10 @@
   "media_id": "18125148239093775",
   "publicado_em": "2026-12-26T21:00:37",
   "status": "publicado"
+ },
+ "lote03/16-puxa-guia": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
