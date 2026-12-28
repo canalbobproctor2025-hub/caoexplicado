@@ -606,5 +606,10 @@
   "media_id": "17923260894555434",
   "publicado_em": "2026-12-28T11:30:40",
   "status": "publicado"
+ },
+ "lote03/23-rola-fedor": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
