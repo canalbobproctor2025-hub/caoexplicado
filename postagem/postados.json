@@ -624,5 +624,10 @@
   "publicado_em": "2026-12-28T18:16:13",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote03/25-xixi-errado": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
