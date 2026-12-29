@@ -641,5 +641,10 @@
   "media_id": "17933722734441688",
   "publicado_em": "2026-12-29T08:00:47",
   "status": "publicado"
+ },
+ "lote03/27-ansiedade": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
