@@ -693,5 +693,10 @@
   "publicado_em": "2026-12-30T13:51:50",
   "status": "publicado",
   "tentativas": 10
+ },
+ "lote03/33-pensa-quando-sai": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
