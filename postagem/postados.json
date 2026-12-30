@@ -695,8 +695,12 @@
   "tentativas": 10
  },
  "lote03/33-pensa-quando-sai": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18074966864632637",
+  "container_em": 1798653671.3588912,
+  "link": "https://www.instagram.com/reel/DhlPzm4BxHX/",
+  "media_id": "18135958483858684",
+  "publicado_em": "2026-12-30T15:01:20",
+  "status": "publicado",
   "tentativas": 1
  }
 }
