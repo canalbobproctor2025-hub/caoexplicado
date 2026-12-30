@@ -704,8 +704,12 @@
   "tentativas": 1
  },
  "lote03/34-escava-cama": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075005189632637",
+  "container_em": 1798667243.3536775,
+  "link": "https://www.instagram.com/reel/DhlpsZVhUuv/",
+  "media_id": "18408369451167686",
+  "publicado_em": "2026-12-30T18:47:31",
+  "status": "publicado",
   "tentativas": 3
  }
 }
