@@ -669,8 +669,12 @@
   "status": "publicado"
  },
  "lote03/30-top-pequenos": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18074808386632637",
+  "container_em": 1798591635.4239266,
+  "link": "https://www.instagram.com/reel/DhjZfqEPZWN/",
+  "media_id": "18125243818759061",
+  "publicado_em": "2026-12-29T21:47:24",
+  "status": "publicado",
   "tentativas": 3
  }
 }
