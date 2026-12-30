@@ -684,5 +684,10 @@
   "media_id": "18097846607212189",
   "publicado_em": "2026-12-30T08:00:43",
   "status": "publicado"
+ },
+ "lote03/32-plaquinha": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
