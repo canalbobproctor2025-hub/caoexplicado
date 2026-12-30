@@ -702,5 +702,10 @@
   "publicado_em": "2026-12-30T15:01:20",
   "status": "publicado",
   "tentativas": 1
+ },
+ "lote03/34-escava-cama": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
