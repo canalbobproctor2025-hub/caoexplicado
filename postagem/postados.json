@@ -723,6 +723,6 @@
  "lote03/36-virada": {
   "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "status": "falhou",
-  "tentativas": 6
+  "tentativas": 7
  }
 }
