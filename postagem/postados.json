@@ -730,8 +730,12 @@
   "tentativas": 10
  },
  "lote03/37-encosta-peso": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075258923632637",
+  "container_em": 1798754583.0383358,
+  "link": "https://www.instagram.com/reel/DhoQSneIo8o/",
+  "media_id": "18671193394061556",
+  "publicado_em": "2026-12-31T19:03:11",
+  "status": "publicado",
   "tentativas": 31
  }
 }
