@@ -719,5 +719,10 @@
   "media_id": "18112213826321751",
   "publicado_em": "2026-12-30T21:00:41",
   "status": "publicado"
+ },
+ "lote03/36-virada": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
