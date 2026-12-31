@@ -728,5 +728,10 @@
   "publicado_em": "2026-12-31T10:22:04",
   "status": "publicado",
   "tentativas": 10
+ },
+ "lote03/37-encosta-peso": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
