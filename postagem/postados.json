@@ -721,8 +721,12 @@
   "status": "publicado"
  },
  "lote03/36-virada": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075148634632637",
+  "container_em": 1798723312.09833,
+  "link": "https://www.instagram.com/reel/DhnUo1yqIzq/",
+  "media_id": "18120457679027028",
+  "publicado_em": "2026-12-31T10:22:04",
+  "status": "publicado",
   "tentativas": 10
  }
 }
