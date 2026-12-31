@@ -737,5 +737,10 @@
   "publicado_em": "2026-12-31T19:03:11",
   "status": "publicado",
   "tentativas": 31
+ },
+ "lote03/38-raca-muda": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
