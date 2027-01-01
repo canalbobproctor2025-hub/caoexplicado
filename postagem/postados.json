@@ -763,5 +763,10 @@
   "publicado_em": "2026-12-31T23:48:50",
   "status": "publicado",
   "tentativas": 3
+ },
+ "lote03/41-metas-cao": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
