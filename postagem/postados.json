@@ -789,5 +789,10 @@
   "media_id": "18163346599464428",
   "publicado_em": "2027-01-01T14:00:39",
   "status": "publicado"
+ },
+ "lote03/44-barry": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
