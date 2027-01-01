@@ -758,6 +758,6 @@
  "lote03/40-retrospectiva": {
   "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "status": "falhou",
-  "tentativas": 2
+  "tentativas": 3
  }
 }
