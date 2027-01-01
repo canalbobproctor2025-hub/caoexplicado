@@ -765,8 +765,12 @@
   "tentativas": 3
  },
  "lote03/41-metas-cao": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075415856632637",
+  "container_em": 1798803154.1363902,
+  "link": "https://www.instagram.com/reel/Dhps6ycQEum/",
+  "media_id": "18029538095711970",
+  "publicado_em": "2027-01-01T08:32:43",
+  "status": "publicado",
   "tentativas": 3
  }
 }
