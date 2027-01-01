@@ -739,8 +739,12 @@
   "tentativas": 31
  },
  "lote03/38-raca-muda": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075275363632637",
+  "container_em": 1798761633.765736,
+  "link": "https://www.instagram.com/reel/Dhodu11QNhT/",
+  "media_id": "18126202132987322",
+  "publicado_em": "2026-12-31T21:00:44",
+  "status": "publicado",
   "tentativas": 4
  }
 }
