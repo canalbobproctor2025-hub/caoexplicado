@@ -800,8 +800,12 @@
   "tentativas": 2
  },
  "lote03/45-espelho": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075544061632637",
+  "container_em": 1798854594.1219213,
+  "link": "https://www.instagram.com/reel/DhrPCeeqWAO/",
+  "media_id": "18082526366775160",
+  "publicado_em": "2027-01-01T22:50:03",
+  "status": "publicado",
   "tentativas": 7
  }
 }
