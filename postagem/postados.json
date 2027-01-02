@@ -816,5 +816,10 @@
   "publicado_em": "2027-01-02T08:32:44",
   "status": "publicado",
   "tentativas": 3
+ },
+ "lote03/47-carta-caramelo": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
