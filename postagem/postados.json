@@ -802,6 +802,6 @@
  "lote03/45-espelho": {
   "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "status": "falhou",
-  "tentativas": 3
+  "tentativas": 4
  }
 }
