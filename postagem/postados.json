@@ -809,8 +809,12 @@
   "tentativas": 7
  },
  "lote03/46-entristece": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075620630632637",
+  "container_em": 1798889555.3809042,
+  "link": "https://www.instagram.com/reel/DhsRuN1SPGN/",
+  "media_id": "18111398213354206",
+  "publicado_em": "2027-01-02T08:32:44",
+  "status": "publicado",
   "tentativas": 3
  }
 }
