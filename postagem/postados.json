@@ -807,5 +807,10 @@
   "publicado_em": "2027-01-01T22:50:03",
   "status": "publicado",
   "tentativas": 7
+ },
+ "lote03/46-entristece": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
