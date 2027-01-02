@@ -818,8 +818,12 @@
   "tentativas": 3
  },
  "lote03/47-carta-caramelo": {
-  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "status": "falhou",
+  "container": "18075650744632637",
+  "container_em": 1798901169.6635268,
+  "link": "https://www.instagram.com/reel/Dhsn4HDymAr/",
+  "media_id": "18517940710100919",
+  "publicado_em": "2027-01-02T11:46:18",
+  "status": "publicado",
   "tentativas": 1
  }
 }
