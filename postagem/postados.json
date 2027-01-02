@@ -798,5 +798,10 @@
   "publicado_em": "2027-01-01T18:32:03",
   "status": "publicado",
   "tentativas": 2
+ },
+ "lote03/45-espelho": {
+  "erro": "upload do vídeo falhou: HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "status": "falhou",
+  "tentativas": 1
  }
 }
